@@ -164,6 +164,12 @@ def main() -> None:
         "test_labels_sha256": _sha256(DATA / "sealed" / "test_labels.csv"),
         "test_truth_sha256": _sha256(DATA / "sealed" / "test_truth.jsonl"),
         "rule": "Sealed before any extraction/decision code existed. Never used for tuning.",
+        "history": [
+            "v1 sealed in commit 0891eb2.",
+            "v2 re-sealed once, still before any extraction/decision code existed: the cab email-receipt layout "
+            "omitted the vendor name (a data defect that made R1.2 labels debatable). Only layout text changed; "
+            "claims, labels and the split are identical.",
+        ],
     }
     (DATA / "sealed" / "SEAL.json").write_text(json.dumps(seal, indent=2) + "\n", encoding="utf-8")
     print(

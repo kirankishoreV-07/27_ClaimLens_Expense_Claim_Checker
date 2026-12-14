@@ -1,5 +1,5 @@
 From: receipts@zipride.example
-Subject: Your trlp receipt
+Subject: Your trlp receipt from ZipRide Mobility Pvt Ltd
 
 Trip on 09 October 2026, started 10:34
 Trip ID CRN346935

@@ -1,5 +1,5 @@
 From: receipts@quickgo.example
-Subject: Your trip receipt
+Subject: Your trip receipt from QuickGo Taxi Services
 
 Trip on 03/10/2026, started 00:45
 Trip ID TRP506320

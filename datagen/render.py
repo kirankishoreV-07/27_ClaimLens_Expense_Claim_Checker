@@ -230,7 +230,11 @@ def render_cab(t: dict, layout: str, rng: random.Random, ms: str, ds: str) -> st
         L.append(f"Drop   : {t['drop']}")
         L.append(f"Distance: {t['km']} km")
     elif layout == "email_receipt":
-        L += [f"From: receipts@{t['vendor'].split()[0].lower()}.example", "Subject: Your trip receipt", ""]
+        L += [
+            f"From: receipts@{t['vendor'].split()[0].lower()}.example",
+            f"Subject: Your trip receipt from {t['vendor']}",
+            "",
+        ]
         if date_s:
             L.append(f"Trip on {date_s}" + (f", started {ts}" if ts else ""))
         if t.get("bill_no"):

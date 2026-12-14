@@ -20,3 +20,10 @@ Raw notes kept during the build; AI_USAGE.md is written from this.
 5. **Real brand name in synthetic data.** An alcohol item was called "Kingfisher-style Lager", which
    borrows a real brand, against the "no real companies" rule.
    *Caught by:* review. *Fix:* renamed to "Premium Lager".
+6. **Data defect found in a layout audit (led to a documented re-seal).** The cab "email receipt"
+   layout never printed the vendor name, only an email domain. That made "approve" labels debatable
+   under R1.2 ("bill must show the vendor name").
+   *Caught by:* auditing every layout against the R1.2 fields before writing extraction code.
+   *Fix:* the vendor name now appears in the subject line. Re-sealed once (SEAL.json `history`),
+   **before any extraction or decision code existed**. Labels and split are byte-identical; only 17
+   email-receipt bills changed.

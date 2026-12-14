@@ -1,5 +1,5 @@
 From: receipts@metrocabs.example
-Subject: Your trip receipt
+Subject: Your trip receipt from MetroCabs
 
 Trip on Nov 08, 2026
 Trip ID CRN192578

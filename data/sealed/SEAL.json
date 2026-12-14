@@ -5,5 +5,9 @@
   "n_test": 37,
   "test_labels_sha256": "7cd9e02de9e8d6d3bff8476e0ad275829df5686a015b1c167a63f1b4feb6cb72",
   "test_truth_sha256": "f888c0e607c6796e5cdca0055b6039600423453f8f20db80d768ed25927fc99b",
-  "rule": "Sealed before any extraction/decision code existed. Never used for tuning."
+  "rule": "Sealed before any extraction/decision code existed. Never used for tuning.",
+  "history": [
+    "v1 sealed in commit 0891eb2.",
+    "v2 re-sealed once, still before any extraction/decision code existed: the cab email-receipt layout omitted the vendor name (a data defect that made R1.2 labels debatable). Only layout text changed; claims, labels and the split are identical."
+  ]
 }

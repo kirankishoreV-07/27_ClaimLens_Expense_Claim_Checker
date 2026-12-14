@@ -1,5 +1,5 @@
 From: rcceipts@ quickgo.example
-Subjecf: Your trip receipt
+Subjecf: Your trip receipt from QuickGo Taxi Services
 
 Trip on 2026-10-l2, started 9:56 PM
 Trip ID RID-353500

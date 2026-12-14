@@ -1,5 +1,5 @@
 From: receipts@zipride.example
-Subject: Your trip receipt
+Subject: Your trip receipt from ZipRide Mobility Pvt Ltd
 
 Trip on 23 November 2026, started 17:01
 Trip ID RID-858171
