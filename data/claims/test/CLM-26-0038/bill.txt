@@ -1,0 +1,13 @@
+HOTEL SILVER OAK
+Kochi
+GSTIN: 32JTXCK7975M3Z1
+Folio No: HTL-339904
+Arrival: 20-Nov-2026   Departure: 21-Nov-2026
+Room Type: Standard Queen   Nights: 1
+Room Tariff / night                    3250.00
+Room Charges (1 N)                     3250.00
+CGST @6%                                195.00
+SGST @6%                                195.00
+Total                                  3640.00
+Balance Due                            5465.00
+Thank you for staying with us.

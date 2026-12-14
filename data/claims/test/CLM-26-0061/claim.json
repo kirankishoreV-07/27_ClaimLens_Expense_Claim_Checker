@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0061",
+  "employee_id": "EMP-1264",
+  "employee_name": "Sneha Pillai",
+  "grade": "E2",
+  "trip_purpose": "Client onboarding workshop",
+  "trip_start": "2026-11-11",
+  "trip_end": "2026-11-13",
+  "submitted_on": "2026-11-19",
+  "category": "hotel",
+  "amount_claimed": 2016.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

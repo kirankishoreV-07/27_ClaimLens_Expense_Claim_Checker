@@ -1,0 +1,4 @@
+Booking confirmed via RailConnect. PNR:1204666324,TRN:12951,DOJ:02 November 2026,CLS:1A,Mumbai-Chennai,Dep:16:20,TXN TXN2318144632
+Issuer: RailConnect e-Ticketing Services, GSTIN 07IDQCR0592C2ZV
+Fare 5176.00 + Conv 17.70
+Total Fare                       5193.70

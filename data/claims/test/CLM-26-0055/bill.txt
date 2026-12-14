@@ -1,0 +1,13 @@
+CityHop Rides
+Thanks for riding with us!
+Ride ID: TRP579385
+Date: Nov 25, 2026
+Pickup : Andheri East MIDC  (10:07)
+Drop   : Bandra West
+Distancc: 11.3 km
+Base fare                      Rs. 60.00
+Distancc fare                 Rs. 180.80
+Ride time fere                Rs. 111.54
+Texes (5%)                     Rs. 17.62
+Amount charged                Rs. 370.00
+Paid via UPI

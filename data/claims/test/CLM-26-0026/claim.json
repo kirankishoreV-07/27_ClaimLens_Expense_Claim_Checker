@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0026",
+  "employee_id": "EMP-1347",
+  "employee_name": "Gauri Joshi",
+  "grade": "M2",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-10-29",
+  "trip_end": "2026-10-31",
+  "submitted_on": "2026-11-06",
+  "category": "hotel",
+  "amount_claimed": 5936.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

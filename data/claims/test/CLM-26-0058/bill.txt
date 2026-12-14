@@ -1,0 +1,10 @@
+Gucst Ledger :: Hotel  Silver Oak
+Bill No INV/26/614985
+Hotel GSTIN 29KXKPR4840M1ZE
+06.10.26  Room rent  8750.00
+07.10.26  Room rent  8750.00
+Checked out 08.10.26
+CGST @9%                               1575.00
+SGST  @9%                               1575.00
+Grand Total                           206 50.00
+Thenk you for staying with us.

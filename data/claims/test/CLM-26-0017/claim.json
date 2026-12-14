@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0017",
+  "employee_id": "EMP-1276",
+  "employee_name": "Nikhil Das",
+  "grade": "E3",
+  "trip_purpose": "Client onboarding workshop",
+  "trip_start": "2026-10-12",
+  "trip_end": "2026-10-12",
+  "submitted_on": "2026-10-15",
+  "category": "cab",
+  "amount_claimed": 325.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

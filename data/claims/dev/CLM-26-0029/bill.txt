@@ -1,0 +1,12 @@
+From: receipts@quickgo.example
+Subject: Your trip receipt
+
+Trip on 03/10/2026, started 00:45
+Trip ID TRP506320
+MG Road Metro  -->  Manyata Tech Park
+Base fare                           60/-
+Distance fare                    82.60/-
+Ride time fare                   21.19/-
+Taxes (5%)                        8.19/-
+Amount charged                     172/-
+Paid via UPI

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0020",
+  "employee_id": "EMP-1399",
+  "employee_name": "Rohan Joshi",
+  "grade": "E1",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-11-12",
+  "trip_end": "2026-11-14",
+  "submitted_on": "2026-11-21",
+  "category": "train",
+  "amount_claimed": 817.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

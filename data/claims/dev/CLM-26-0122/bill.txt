@@ -1,0 +1,11 @@
+RailConnect e-Ticketing Services - Electro nic Reservation Slip
+PNR No: 5615954859
+Transaction ID: TXN5559065037
+Train: 22691/Rajdhani Exp   Class: AC Chair Car (CC)
+From: Howrah Rallway Sta tion  To: Ernakulam Junction Railway Station
+Datc of Journey: Nov 10, 2026   Departure: 13:00
+Booked on: 15/1O/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                      1015.00
+Convenience Fee (incl. GST)        35.4O
+Total Amount                     1050.40

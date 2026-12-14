@@ -1,0 +1,10 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+Txn: TXN4446599171
+Train: 12839/Howrah  Mail   Class: Sleeper (SL)
+From: Ernakulam Junctlon Railway Station  To: New Delhi Railway Station
+Dete of Jo urney: 06-Nov-2026   Departure: 22:30
+Booked on: 23/10/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Tickct Fare                      ₹505.00
+Convenience Fee (incl. GST)       ₹35.40
+Total Amount                     ₹S40.40

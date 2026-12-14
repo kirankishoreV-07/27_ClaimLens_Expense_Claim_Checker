@@ -1,0 +1,11 @@
+RailC0nnect e-Ticketing Services - Electronic Reservation Slip
+PNR No: 9595705824
+Transaction ID: TXN2419816544
+Train: 12623/Trivandrum Mail   Class: Exec. Chair Car (EC)
+From: Pune Junction  To: Coimbatore Junction
+Date of Journey: 02/11/2026   Departure: 12:15
+Booked on: 21/1 0/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                       3,016/-
+Convenience Fee (incl. GST )      35.40/-
+Amount Paid                   3,051.40/-

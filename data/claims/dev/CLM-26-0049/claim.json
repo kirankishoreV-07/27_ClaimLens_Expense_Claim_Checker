@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0049",
+  "employee_id": "EMP-1312",
+  "employee_name": "Divya Patel",
+  "grade": "M2",
+  "trip_purpose": "Hub team offsite",
+  "trip_start": "2026-11-16",
+  "trip_end": "2026-11-17",
+  "submitted_on": "2026-11-20",
+  "category": "meal",
+  "amount_claimed": 299.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

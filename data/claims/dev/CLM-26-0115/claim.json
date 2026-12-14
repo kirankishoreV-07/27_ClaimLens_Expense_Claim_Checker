@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0115",
+  "employee_id": "EMP-1375",
+  "employee_name": "Ananya Shetty",
+  "grade": "E1",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-11-21",
+  "trip_end": "2026-11-25",
+  "submitted_on": "2026-12-07",
+  "category": "train",
+  "amount_claimed": 954.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

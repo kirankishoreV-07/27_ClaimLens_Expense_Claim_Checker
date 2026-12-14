@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0010",
+  "employee_id": "EMP-1265",
+  "employee_name": "Diya Bose",
+  "grade": "M1",
+  "trip_purpose": "Quarterly business review",
+  "trip_start": "2026-11-07",
+  "trip_end": "2026-11-08",
+  "submitted_on": "2026-11-18",
+  "category": "meal",
+  "amount_claimed": 1049.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

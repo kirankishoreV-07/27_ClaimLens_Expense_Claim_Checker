@@ -1,0 +1,11 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+PNR No: 4493899052
+Txn: TXN1255217385
+Train: 12951/Rajdhani Exp   Class: AC 3 Economy (3E)
+From: Coimbatore Junction  To: Howrah Railway Station
+Date of Journey: 23 November 2026   Departure: 08:15
+Booked on: 06/11/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                        937/-
+Convenience Fee (incl. GST)      17.70/-
+Total Amount                    954.70/-

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0032",
+  "employee_id": "EMP-1064",
+  "employee_name": "Sneha Sharma",
+  "grade": "M1",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-10-28",
+  "trip_end": "2026-11-01",
+  "submitted_on": "2026-11-11",
+  "category": "meal",
+  "amount_claimed": 923.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

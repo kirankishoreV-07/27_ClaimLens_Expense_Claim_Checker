@@ -1,0 +1,11 @@
+ReilConnect e-Ticketing Services - Electronic Reservation Slip
+PNR No: 4776690705
+Transaction ID: TXN7454704524
+Train: 12839/Howrah Mai l   Class: Sleeper (SL)
+From: Secunderabad Railway Station  To: Pune Junction
+Date of Journey: 17-Oct-2026   Departure: 23:30
+B0oked on: 08/09/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                   Rs. 461.00
+Convenience Fee (incl. GST)    Rs. 17.70
+Total Amount                  Rs. 47B.70

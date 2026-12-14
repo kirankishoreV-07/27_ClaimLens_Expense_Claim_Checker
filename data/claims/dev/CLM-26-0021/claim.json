@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0021",
+  "employee_id": "EMP-1313",
+  "employee_name": "Aditi Reddy",
+  "grade": "E2",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-10-12",
+  "trip_end": "2026-10-13",
+  "submitted_on": "2026-12-15",
+  "category": "train",
+  "amount_claimed": 1757.4,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

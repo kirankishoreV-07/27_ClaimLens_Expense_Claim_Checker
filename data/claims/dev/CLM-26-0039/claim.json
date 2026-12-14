@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0039",
+  "employee_id": "EMP-1321",
+  "employee_name": "Aditi Iyer",
+  "grade": "M2",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-10-29",
+  "trip_end": "2026-11-02",
+  "submitted_on": "2026-11-11",
+  "category": "train",
+  "amount_claimed": 3051.4,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

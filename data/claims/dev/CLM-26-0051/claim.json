@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0051",
+  "employee_id": "EMP-1287",
+  "employee_name": "Saanvi Shetty",
+  "grade": "E2",
+  "trip_purpose": "Pharmacy partner audit",
+  "trip_start": "2026-10-01",
+  "trip_end": "2026-10-04",
+  "submitted_on": "2026-10-12",
+  "category": "cab",
+  "amount_claimed": 782.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

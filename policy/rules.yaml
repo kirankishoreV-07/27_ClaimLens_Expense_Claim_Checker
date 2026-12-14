@@ -1,0 +1,111 @@
+# Machine-readable companion to POLICY.md. Thresholds live here so a policy change is a config
+# edit + tests, not a code rewrite. Rule *logic* lives in src/claimlens/policy/engine.py, keyed by id.
+version: "1.0"
+effective_from: "2026-01-01"
+
+params:
+  submission_window_days: 30
+  gstin_required_from: 5000
+  meal_daily_cap:
+    E1: 800
+    E2: 800
+    E3: 800
+    M1: 1500
+    M2: 1500
+  cab_allowed_start: "21:00"
+  cab_allowed_end: "05:59"
+  hotel_approval_above: 4000
+  hotel_hard_cap: 9000
+  train_classes_allowed:
+    E1: [SL, 3E, 3A, 2A, CC]
+    E2: [SL, 3E, 3A, 2A, CC]
+    E3: [SL, 3E, 3A, 2A, CC]
+    M1: [SL, 3E, 3A, 2A, CC, 1A, EC]
+    M2: [SL, 3E, 3A, 2A, CC, 1A, EC]
+
+# Order of checks = POLICY.md section 8. The first failing rule decides.
+rules:
+  - id: R1.2
+    title: Complete bill
+    on_fail: needs_more_info
+    text: >-
+      The bill must clearly show the vendor name, the bill date, the bill or invoice number and one
+      identifiable total amount. Missing, unreadable or contradictory totals need more information.
+    next_action: Ask the employee for a clear, complete copy of the bill.
+  - id: R1.4
+    title: No duplicate bills
+    on_fail: reject
+    text: >-
+      A bill with the same vendor, bill number, bill date and amount as a bill already claimed is rejected.
+    next_action: Close the claim; flag the employee's history for audit if repeated.
+  - id: R1.1
+    title: Submission window
+    on_fail: reject
+    text: A bill must be submitted within 30 days of the bill date; older bills are rejected.
+    next_action: Inform the employee that the submission window has passed.
+  - id: R1.3
+    title: Within the trip
+    on_fail: reject
+    text: The bill date must fall within the travel dates on the claim form, inclusive.
+    next_action: Ask the employee to claim it under the correct trip or close it.
+  - id: R1.5
+    title: Claim matches the bill
+    on_fail: reject
+    text: The amount claimed must not exceed the bill total.
+    next_action: Ask the employee to resubmit for the bill total.
+  - id: R3.2
+    title: No alcohol
+    on_fail: reject
+    text: Alcoholic beverages are not reimbursable; a meal bill with an alcohol item is rejected.
+    next_action: Employee may resubmit the bill without the alcohol items.
+  - id: R3.1
+    title: Daily meal cap
+    on_fail: reject
+    text: >-
+      Meal spend is capped per employee per calendar day (E1-E3 Rs 800, M1-M2 Rs 1,500), counting all
+      reimbursed or approved meal bills that day plus the current bill.
+    next_action: Inform the employee the daily meal cap was exceeded.
+  - id: R4.1
+    title: When cabs are allowed
+    on_fail: reject
+    text: >-
+      Local cab rides are reimbursed only if the ride starts between 21:00 and 05:59, or the pickup or
+      drop is an airport or railway station.
+    next_action: Inform the employee that daytime local cabs are not reimbursable.
+  - id: R5.2
+    title: Hotel hard cap
+    on_fail: reject
+    text: A hotel room tariff above Rs 9,000 per night excluding taxes is rejected even with approval.
+    next_action: Inform the employee the hotel tariff exceeds the hard cap.
+  - id: R6.1
+    title: Train class entitlement
+    on_fail: reject
+    text: >-
+      Grades E1-E3 may travel up to AC 2-tier (SL, 3E, 3A, 2A, CC). First AC (1A) and Executive Chair Car
+      (EC) are allowed only for grades M1-M2.
+    next_action: Inform the employee the class is above their entitlement.
+  - id: R4.2
+    title: Ride time required
+    on_fail: needs_more_info
+    text: >-
+      A cab bill with no pickup time that is not an airport or railway trip needs more information.
+    next_action: Ask the employee for the trip receipt showing the pickup time.
+  - id: R5.1
+    title: Hotel prior approval above Rs 4,000
+    on_fail: needs_more_info
+    text: >-
+      A hotel room tariff above Rs 4,000 per night excluding taxes needs a prior approval reference on the
+      claim form.
+    next_action: Ask the employee for the prior approval reference.
+  - id: R6.2
+    title: PNR required
+    on_fail: needs_more_info
+    text: A train ticket must show its 10-digit PNR.
+    next_action: Ask the employee for the e-ticket showing the PNR.
+  - id: R2.1
+    title: GSTIN on high-value bills
+    on_fail: needs_more_info
+    text: >-
+      A bill with a total of Rs 5,000 or more must show the vendor's valid 15-character GSTIN, including a
+      correct check character.
+    next_action: Ask the employee for a GST-compliant invoice from the vendor.

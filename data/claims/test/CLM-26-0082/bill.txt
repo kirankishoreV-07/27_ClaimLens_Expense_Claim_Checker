@@ -1,0 +1,15 @@
+TAX INVOICE  |  Little Idli Co.
+New Delhi, India
+Invoice No: TKN406659   Invoice Date: 16 October 2026
+
+S.No  Description                  Qty   Rate     Amount
+1     Fish Curry Meals            1     349.00   349.00
+2     Mutton Pepper Fry           2     453.00   906.00
+----------------------------------------
+Sub Total                       1,255.00
+CGST @2.5%                         31.38
+SGST @2.5%                         31.38
+Round Off                          +0.24
+GRAND TOTAL                     1,318.00
+Suggested tip (not incl.)         132.00
+E&OE. Thank you for dining with us

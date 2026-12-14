@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0041",
+  "employee_id": "EMP-1128",
+  "employee_name": "Saanvi Nair",
+  "grade": "E2",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-11-28",
+  "trip_end": "2026-11-29",
+  "submitted_on": "2026-12-02",
+  "category": "meal",
+  "amount_claimed": 468.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

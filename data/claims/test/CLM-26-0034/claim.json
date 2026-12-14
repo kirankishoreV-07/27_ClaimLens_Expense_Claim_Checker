@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0034",
+  "employee_id": "EMP-1157",
+  "employee_name": "Manoj Mathew",
+  "grade": "E2",
+  "trip_purpose": "Payer integration review",
+  "trip_start": "2026-11-06",
+  "trip_end": "2026-11-07",
+  "submitted_on": "2026-11-12",
+  "category": "hotel",
+  "amount_claimed": 9971.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

@@ -1,0 +1,22 @@
+           COASTAL CURRY CO.            
+               New Delhi                
+         GSTIN: 07DGFCQ4884R2Z0         
+----------------------------------------
+Bill No: TKN953235
+Date: 2026-10-26  Time: 12:00
+Table: 20   Cover: 1
+----------------------------------------
+Item           Qty                Amount
+Curd Rice                1        117.00
+Butter Naan              1         41.00
+Idli Vada                1         63.00
+Parotta (2)              1         60.00
+Mineral Water            1         20.00
+Fresh Lime Soda          1        108.00
+----------------------------------------
+Sub Total                          409/-
+CGST @2.5%                       10.23/-
+SGST @2.5%                       10.23/-
+Round Off                          -0.46
+NET AMOUNT                         429/-
+Thank you! Visit again

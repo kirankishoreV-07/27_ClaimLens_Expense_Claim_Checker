@@ -1,0 +1,11 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+PNR No: 6590594364
+Transaction ID: TXN1502422367
+Train: 12007/Shatabdi Exp   Class: AC 2 Tier (2A)
+From: New Delhi Railway Station  To: Mumbai CSMT Station
+Date of Journey: 2026-10-12   Departure: 16:15
+Booked on: 06/10/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                    ₹1,722.00
+Convenience Fee (incl. GST)       ₹35.40
+Amount Paid                    ₹1,757.40

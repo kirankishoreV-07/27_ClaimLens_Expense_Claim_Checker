@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0054",
+  "employee_id": "EMP-1167",
+  "employee_name": "Kavya Kulkarni",
+  "grade": "E1",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-11-17",
+  "trip_end": "2026-11-20",
+  "submitted_on": "2026-11-23",
+  "category": "cab",
+  "amount_claimed": 342.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

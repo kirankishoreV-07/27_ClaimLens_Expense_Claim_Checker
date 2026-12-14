@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0098",
+  "employee_id": "EMP-1143",
+  "employee_name": "Revathi Krishnan",
+  "grade": "E3",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-10-19",
+  "trip_end": "2026-10-21",
+  "submitted_on": "2026-11-01",
+  "category": "cab",
+  "amount_claimed": 281.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

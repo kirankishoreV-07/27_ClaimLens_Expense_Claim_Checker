@@ -1,0 +1,14 @@
+Qulc kGo Taxi Services
+Thanks for riding with us!
+Ride ID: TRP405052
+Date: 202 6-11-26
+Pickup : Madhapur  (10:0 3 PM)
+Drop   : Banjara Hills Rd 12
+Distance: 11.1 km
+GSTIN 36RARHW2572B2ZD
+Base fare                      INR 60.00
+Distance fare                 INR 155.40
+Ride time fare                 INR 55.00
+Taxes (5%)                     INR 13.52
+T otal                         INR 284.00
+Paid via UPI

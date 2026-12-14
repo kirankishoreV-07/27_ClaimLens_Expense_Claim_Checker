@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0019",
+  "employee_id": "EMP-1017",
+  "employee_name": "Aditi Nair",
+  "grade": "E3",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-10-09",
+  "trip_end": "2026-10-13",
+  "submitted_on": "2026-10-23",
+  "category": "hotel",
+  "amount_claimed": 1228.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

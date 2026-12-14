@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0095",
+  "employee_id": "EMP-1112",
+  "employee_name": "Varun Menon",
+  "grade": "E2",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-11-11",
+  "trip_end": "2026-11-12",
+  "submitted_on": "2026-11-23",
+  "category": "train",
+  "amount_claimed": 937.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

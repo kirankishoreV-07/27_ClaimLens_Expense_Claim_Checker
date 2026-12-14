@@ -1,0 +1,11 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+PNR No: 1794239751
+Transaction ID: TXN7582651402
+Train: 12839/Howrah Mail   Class: AC 3 Tier (3A)
+From: Coimbatore Junction  To: Secunderabad Railway Station
+Date of Journey: 31.10.26   Departure: 05:15
+Booked on: 13/10/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                     1,206.00
+Convenience Fee (incl. GST)        17.70
+Amount Paid                     1,223.70

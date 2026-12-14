@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0025",
+  "employee_id": "EMP-1368",
+  "employee_name": "Rohan Das",
+  "grade": "M2",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-10-15",
+  "trip_end": "2026-10-17",
+  "submitted_on": "2026-10-19",
+  "category": "cab",
+  "amount_claimed": 691.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

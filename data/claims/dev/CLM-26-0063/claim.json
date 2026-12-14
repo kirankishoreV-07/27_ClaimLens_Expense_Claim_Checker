@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0063",
+  "employee_id": "EMP-1240",
+  "employee_name": "Kabir Sharma",
+  "grade": "E2",
+  "trip_purpose": "Hub team offsite",
+  "trip_start": "2026-10-17",
+  "trip_end": "2026-10-17",
+  "submitted_on": "2026-10-18",
+  "category": "cab",
+  "amount_claimed": 239.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

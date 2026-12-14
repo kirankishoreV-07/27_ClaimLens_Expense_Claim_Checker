@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0035",
+  "employee_id": "EMP-1311",
+  "employee_name": "Priya Sharma",
+  "grade": "E2",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-10-26",
+  "trip_end": "2026-10-29",
+  "submitted_on": "2026-11-04",
+  "category": "hotel",
+  "amount_claimed": 10752.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

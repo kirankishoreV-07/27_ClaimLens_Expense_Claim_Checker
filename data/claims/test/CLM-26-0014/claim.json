@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0014",
+  "employee_id": "EMP-1376",
+  "employee_name": "Aarav Sharma",
+  "grade": "E1",
+  "trip_purpose": "Payer integration review",
+  "trip_start": "2026-10-17",
+  "trip_end": "2026-10-18",
+  "submitted_on": "2026-10-30",
+  "category": "meal",
+  "amount_claimed": 272.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

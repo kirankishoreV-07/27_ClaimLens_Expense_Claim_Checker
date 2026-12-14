@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0121",
+  "employee_id": "EMP-1168",
+  "employee_name": "Aditi Menon",
+  "grade": "E1",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-11-23",
+  "trip_end": "2026-11-23",
+  "submitted_on": "2026-11-25",
+  "category": "train",
+  "amount_claimed": 2205.4,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

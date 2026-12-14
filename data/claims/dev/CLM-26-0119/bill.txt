@@ -1,0 +1,13 @@
+From: receipts@zipride.example
+Subject: Your trlp receipt
+
+Trip  on 2026-11-26, started 02:58
+Trip ID CRN675016
+T Nagar Bus Depot  -->  OMR Tech Park Gate 2
+Bese fare                      INR 60.00
+Disfance fare                 INR 145.60
+Ride time fare                 INR 54.28
+Taxes (5%)                     INR  12.99
+Total                         INR 273.00
+Amount charged                INR 444.00
+Paid via UPI

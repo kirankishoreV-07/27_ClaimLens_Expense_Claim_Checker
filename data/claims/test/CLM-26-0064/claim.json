@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0064",
+  "employee_id": "EMP-1176",
+  "employee_name": "Dev Patel",
+  "grade": "E1",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-10-29",
+  "trip_end": "2026-10-31",
+  "submitted_on": "2026-11-10",
+  "category": "hotel",
+  "amount_claimed": 7840.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

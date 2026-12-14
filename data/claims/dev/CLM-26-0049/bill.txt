@@ -1,0 +1,20 @@
+          CHETTINAD COURTYARD           
+                Chennai                 
+         GSTIN: 33UHVCK1172M1Z4         
+----------------------------------------
+Bill No: B450003
+Date: 17.11.26  Time: 16:30
+Table: 11   Cover: 1
+----------------------------------------
+Item           Qty                Amount
+Gulab Jamun              1         78.00
+Curd Rice                1        116.00
+Filter Coffee            1         30.00
+Parotta (2)              1         61.00
+----------------------------------------
+Sub Total                         285.00
+CGST @2.5%                          7.12
+SGST @2.5%                          7.12
+Round Off                          -0.24
+NET AMOUNT                        299.00
+Thank you! Visit again

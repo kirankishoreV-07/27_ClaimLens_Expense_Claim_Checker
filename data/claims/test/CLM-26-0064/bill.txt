@@ -1,0 +1,9 @@
+Guest Ledger :: Seashell Bay Hotel
+Bill No FOL/639985
+29 October 2026  Room rent  INR 3500.00
+30 October 2026  Room rent  INR 3500.00
+Checked out 31 October 2026
+CGST @6%                            INR 420.00
+SGST @6%                            INR 420.00
+Total Amount                       INR 7840.00
+Thank you for staying with us.

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0059",
+  "employee_id": "EMP-1189",
+  "employee_name": "Divya Bose",
+  "grade": "M1",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-10-17",
+  "trip_end": "2026-10-20",
+  "submitted_on": "2026-10-22",
+  "category": "hotel",
+  "amount_claimed": 10561.0,
+  "prior_approval_ref": "PA-2026-6248",
+  "bill_file": "bill.txt"
+}

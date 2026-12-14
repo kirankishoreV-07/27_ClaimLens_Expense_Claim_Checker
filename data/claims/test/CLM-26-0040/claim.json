@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0040",
+  "employee_id": "EMP-1376",
+  "employee_name": "Aarav Sharma",
+  "grade": "E1",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-10-04",
+  "trip_end": "2026-10-07",
+  "submitted_on": "2026-10-11",
+  "category": "meal",
+  "amount_claimed": 231.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

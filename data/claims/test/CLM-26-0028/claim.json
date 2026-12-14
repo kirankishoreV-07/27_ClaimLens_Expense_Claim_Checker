@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0028",
+  "employee_id": "EMP-1036",
+  "employee_name": "Varun Sharma",
+  "grade": "M1",
+  "trip_purpose": "Quarterly business review",
+  "trip_start": "2026-11-02",
+  "trip_end": "2026-11-02",
+  "submitted_on": "2026-11-08",
+  "category": "train",
+  "amount_claimed": 5193.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

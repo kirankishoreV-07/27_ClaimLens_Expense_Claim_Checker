@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0068",
+  "employee_id": "EMP-1323",
+  "employee_name": "Ananya Kulkarni",
+  "grade": "E1",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-11-10",
+  "trip_end": "2026-11-10",
+  "submitted_on": "2026-11-20",
+  "category": "meal",
+  "amount_claimed": 1200.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

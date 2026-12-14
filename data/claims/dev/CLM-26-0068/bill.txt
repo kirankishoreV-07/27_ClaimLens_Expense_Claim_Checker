@@ -1,0 +1,23 @@
+            GREEN BOWL CAFE             
+                Kolkat a                 
+         GSTIN: 19NFDPY7283C3ZL         
+----------------------------------------
+Bill No: B396637
+Date: l0-Nov-2026  Tlme: 4:56 PM
+Tablc: l4   Cover: 2
+------------------------ ----------------
+Item           Qty                Amount
+ Butter Naan              1         55.O0
+Mlneral Water            1          27.00
+Chicken Biryani          1        293.0O
+Chickcn Biryani           1        310.00
+Masala Dosa              1        132.00
+Curd Ricc                2        192.00
+Gulab Jamun              2        134.O0
+----------------------------------------
+Sub Total                    INR 11 43.00
+CG ST @2.5%                     INR 28.58
+SGST @2.5%                     INR 28.58
+Round Off                          -0.16
+NET AMOUNT                   INR 1200.00
+E&OE. Thank you for dining with us

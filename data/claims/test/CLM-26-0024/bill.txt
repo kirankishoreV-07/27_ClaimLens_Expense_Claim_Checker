@@ -1,0 +1,13 @@
+From: receipts@quickgo.exemple
+Subject:  Your trip receipt
+
+Trip on 10/10/2026, started 13:41
+Trip ID CRN214863
+Mumbai Airport T2  -->  Bandra West
+GSTIN 27IYGFJ0913W2Z4
+Base fare                          60.00
+Distance fare                     262.40
+Ride time fare                     77.50
+Taxes (5%)                         20.00
+Trip to tal                        420.00
+Paid via UPI

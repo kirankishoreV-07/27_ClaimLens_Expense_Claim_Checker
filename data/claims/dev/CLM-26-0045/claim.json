@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0045",
+  "employee_id": "EMP-1078",
+  "employee_name": "Tara Varghese",
+  "grade": "E1",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-11-04",
+  "trip_end": "2026-11-08",
+  "submitted_on": "2026-11-13",
+  "category": "train",
+  "amount_claimed": 540.4,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

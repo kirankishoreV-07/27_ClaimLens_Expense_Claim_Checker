@@ -1,0 +1,10 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+Txn: TXN8823826753
+Train: 12839/Howrah Mail   Class: AC 3 Tier (3A)
+From: New Delhi Railway Station  To: Secunderabad Railway Station
+Date of Journey: 28/10/2026   Departure: 20:45
+Booked on: 11/10/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                 Rs. 1,473.00
+Convenience Fee (incl. GST)    Rs. 35.40
+Total Fare                  Rs. 1,508.40

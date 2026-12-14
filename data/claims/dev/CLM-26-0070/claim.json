@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0070",
+  "employee_id": "EMP-1060",
+  "employee_name": "Imran Reddy",
+  "grade": "E3",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-10-03",
+  "trip_end": "2026-10-05",
+  "submitted_on": "2026-10-13",
+  "category": "cab",
+  "amount_claimed": 594.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

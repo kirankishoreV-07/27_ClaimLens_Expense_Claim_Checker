@@ -1,0 +1,13 @@
+ZipRide Mobility Pvt Ltd
+Thanks for riding with us!
+Ride ID: RID-359990
+Date: 2026-11-19
+Pickup : Andheri East MIDC
+Drop   : Powai Hiranandani
+Distance: 12.5 km
+Base fare                          60.00
+Distance fare                     200.00
+Ride time fare                     65.55
+Taxes (5%)                         16.28
+Total                             342.00
+Paid via UPI

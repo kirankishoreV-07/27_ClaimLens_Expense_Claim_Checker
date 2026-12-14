@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0031",
+  "employee_id": "EMP-1038",
+  "employee_name": "Imran Khan",
+  "grade": "E3",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-10-07",
+  "trip_end": "2026-10-09",
+  "submitted_on": "2026-10-18",
+  "category": "hotel",
+  "amount_claimed": 2520.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

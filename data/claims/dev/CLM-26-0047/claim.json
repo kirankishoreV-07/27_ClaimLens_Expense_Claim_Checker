@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0047",
+  "employee_id": "EMP-1024",
+  "employee_name": "Tara Nair",
+  "grade": "E3",
+  "trip_purpose": "Payer integration review",
+  "trip_start": "2026-11-29",
+  "trip_end": "2026-11-30",
+  "submitted_on": "2026-12-01",
+  "category": "cab",
+  "amount_claimed": 597.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

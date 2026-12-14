@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0027",
+  "employee_id": "EMP-1049",
+  "employee_name": "Rohan Iyer",
+  "grade": "M2",
+  "trip_purpose": "Pharmacy partner audit",
+  "trip_start": "2026-11-20",
+  "trip_end": "2026-11-22",
+  "submitted_on": "2026-11-24",
+  "category": "hotel",
+  "amount_claimed": 10089.0,
+  "prior_approval_ref": "PA-2026-2099",
+  "bill_file": "bill.pdf"
+}

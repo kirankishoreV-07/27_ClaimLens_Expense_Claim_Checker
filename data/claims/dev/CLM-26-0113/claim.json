@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0113",
+  "employee_id": "EMP-1302",
+  "employee_name": "Pooja Shetty",
+  "grade": "E3",
+  "trip_purpose": "Pharmacy partner audit",
+  "trip_start": "2026-10-15",
+  "trip_end": "2026-10-17",
+  "submitted_on": "2026-10-27",
+  "category": "train",
+  "amount_claimed": 478.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

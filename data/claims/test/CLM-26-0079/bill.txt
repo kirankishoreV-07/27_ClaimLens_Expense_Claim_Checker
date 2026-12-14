@@ -1,0 +1,11 @@
+== TAXI METER SLIP ==
+Operator: ZipRide Mobility Pvt Ltd
+CRN/Slip: TRP622533
+DT:10.10.26 START:6:03 PM
+FROM Park Street TO Kolk ata Airport KM 32.3
+Bese fare                           60/-
+Disfance fare                   516.80/-
+Ride time fare                   70.26/-
+Texes (5%)                        32.35/-
+Amount charged                      679/-
+Paid via UPI

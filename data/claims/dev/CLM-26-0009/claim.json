@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0009",
+  "employee_id": "EMP-1173",
+  "employee_name": "Meera Nair",
+  "grade": "E2",
+  "trip_purpose": "Hub team offsite",
+  "trip_start": "2026-11-05",
+  "trip_end": "2026-11-07",
+  "submitted_on": "2026-11-13",
+  "category": "train",
+  "amount_claimed": 4540.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0112",
+  "employee_id": "EMP-1013",
+  "employee_name": "Rohan Sharma",
+  "grade": "E2",
+  "trip_purpose": "Quarterly business review",
+  "trip_start": "2026-11-04",
+  "trip_end": "2026-11-07",
+  "submitted_on": "2026-11-18",
+  "category": "meal",
+  "amount_claimed": 935.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

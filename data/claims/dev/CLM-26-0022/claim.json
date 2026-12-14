@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0022",
+  "employee_id": "EMP-1222",
+  "employee_name": "Meera Sharma",
+  "grade": "E2",
+  "trip_purpose": "Hub team offsite",
+  "trip_start": "2026-10-06",
+  "trip_end": "2026-10-09",
+  "submitted_on": "2026-10-18",
+  "category": "hotel",
+  "amount_claimed": 21504.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

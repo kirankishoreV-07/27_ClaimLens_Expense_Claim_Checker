@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0003",
+  "employee_id": "EMP-1034",
+  "employee_name": "Arjun Shetty",
+  "grade": "E3",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-10-20",
+  "trip_end": "2026-10-20",
+  "submitted_on": "2026-12-14",
+  "category": "cab",
+  "amount_claimed": 618.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0090",
+  "employee_id": "EMP-1216",
+  "employee_name": "Varun Das",
+  "grade": "E3",
+  "trip_purpose": "Client onboarding workshop",
+  "trip_start": "2026-10-19",
+  "trip_end": "2026-10-20",
+  "submitted_on": "2026-10-24",
+  "category": "hotel",
+  "amount_claimed": 11682.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

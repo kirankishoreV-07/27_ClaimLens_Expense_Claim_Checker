@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0087",
+  "employee_id": "EMP-1334",
+  "employee_name": "Ananya Menon",
+  "grade": "E3",
+  "trip_purpose": "Pharmacy partner audit",
+  "trip_start": "2026-11-03",
+  "trip_end": "2026-11-05",
+  "submitted_on": "2026-11-07",
+  "category": "train",
+  "amount_claimed": 1223.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

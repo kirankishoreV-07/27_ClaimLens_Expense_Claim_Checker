@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0005",
+  "employee_id": "EMP-1224",
+  "employee_name": "Nikhil Shetty",
+  "grade": "E2",
+  "trip_purpose": "Client onboarding workshop",
+  "trip_start": "2026-10-30",
+  "trip_end": "2026-11-01",
+  "submitted_on": "2026-11-05",
+  "category": "hotel",
+  "amount_claimed": 7392.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

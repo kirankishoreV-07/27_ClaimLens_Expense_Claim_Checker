@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0079",
+  "employee_id": "EMP-1180",
+  "employee_name": "Gauri Rao",
+  "grade": "E2",
+  "trip_purpose": "Hub team offsite",
+  "trip_start": "2026-10-10",
+  "trip_end": "2026-10-10",
+  "submitted_on": "2026-10-18",
+  "category": "cab",
+  "amount_claimed": 679.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

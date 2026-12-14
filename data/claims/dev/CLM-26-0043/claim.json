@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0043",
+  "employee_id": "EMP-1141",
+  "employee_name": "Lakshmi Krishnan",
+  "grade": "E2",
+  "trip_purpose": "Client onboarding workshop",
+  "trip_start": "2026-10-20",
+  "trip_end": "2026-10-23",
+  "submitted_on": "2026-10-25",
+  "category": "hotel",
+  "amount_claimed": 7728.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

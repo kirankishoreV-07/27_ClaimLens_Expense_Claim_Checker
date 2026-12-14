@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0058",
+  "employee_id": "EMP-1236",
+  "employee_name": "Manoj Varghese",
+  "grade": "E1",
+  "trip_purpose": "Client onboarding workshop",
+  "trip_start": "2026-10-06",
+  "trip_end": "2026-10-10",
+  "submitted_on": "2026-10-16",
+  "category": "hotel",
+  "amount_claimed": 20650.0,
+  "prior_approval_ref": "PA-2026-2672",
+  "bill_file": "bill.txt"
+}

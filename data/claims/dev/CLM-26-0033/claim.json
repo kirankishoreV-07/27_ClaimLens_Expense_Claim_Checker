@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0033",
+  "employee_id": "EMP-1148",
+  "employee_name": "Nikhil Iyer",
+  "grade": "M1",
+  "trip_purpose": "Client onboarding workshop",
+  "trip_start": "2026-10-02",
+  "trip_end": "2026-10-05",
+  "submitted_on": "2026-10-08",
+  "category": "cab",
+  "amount_claimed": 531.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

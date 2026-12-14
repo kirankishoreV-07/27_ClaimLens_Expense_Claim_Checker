@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0076",
+  "employee_id": "EMP-1006",
+  "employee_name": "Pooja Kulkarni",
+  "grade": "E3",
+  "trip_purpose": "Pharmacy partner audit",
+  "trip_start": "2026-10-03",
+  "trip_end": "2026-10-07",
+  "submitted_on": "2026-10-12",
+  "category": "cab",
+  "amount_claimed": 316.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

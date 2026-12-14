@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0066",
+  "employee_id": "EMP-1059",
+  "employee_name": "Hari Pillai",
+  "grade": "E1",
+  "trip_purpose": "Payer integration review",
+  "trip_start": "2026-10-21",
+  "trip_end": "2026-10-22",
+  "submitted_on": "2026-10-30",
+  "category": "hotel",
+  "amount_claimed": 5264.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

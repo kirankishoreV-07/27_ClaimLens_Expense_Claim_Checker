@@ -1,0 +1,12 @@
+== TAXI METER SLIP ==
+Operator: ZipRide Mobility Pvt Ltd
+CRN/Slip: TRP558958
+DT:04 October 2026 START:12:16
+FROM MG Road Kochi TO Marine Drive KM 9.6
+GSTIN 32IIFHN0256C1Z4
+Base fare                      INR 60.00
+Distance fare                 INR 172.80
+Ride time fare                 INR 67.93
+Taxes (5%)                     INR 15.04
+Total                         INR 316.00
+Paid via UPI

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0012",
+  "employee_id": "EMP-1028",
+  "employee_name": "Imran Menon",
+  "grade": "M1",
+  "trip_purpose": "Pharmacy partner audit",
+  "trip_start": "2026-10-08",
+  "trip_end": "2026-10-12",
+  "submitted_on": "2026-10-21",
+  "category": "hotel",
+  "amount_claimed": 8960.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

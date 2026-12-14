@@ -1,0 +1,44 @@
+[project]
+name = "claimlens"
+version = "0.1.0"
+description = "ClaimLens: AI-led, human-assured expense claim adjudication (ValueHealth hackathon, Track A)"
+readme = "README.md"
+authors = [
+    { name = "Kiran Kishore V", email = "kirankishorew07@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "google-genai>=1.0",
+    "httpx>=0.27",
+    "psycopg[binary,pool]>=3.2",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "pypdf>=5.1",
+    "python-multipart>=0.0.12",
+    "pyyaml>=6.0",
+    "reportlab>=4.2",
+    "uvicorn[standard]>=0.32",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E741", "E501"]  # line length is owned by `ruff format`

@@ -1,0 +1,13 @@
+From: receipts@zipride.example
+Subject: Your trlp receipt
+
+Trip on 09 October 2026, started 10:34
+Trip ID CRN346935
+Gachibowli DLF  -->  Rajiv Gandhi Intl Airpo rt
+GSTIN 36ZJQPG4927R2ZM
+Base fare                            60/-
+Distance fare                   425.6 0/-
+Ride time fare                   114.03/-
+Ta xes (5%)                       29.98/-
+TOTAL FARE                         630/-
+Paid via UPI

@@ -1,0 +1,12 @@
+From: receipts@quickgo.example
+Subject: Your trip receipt
+
+Trip on 04-Oct-2026, started 9:59 AM
+Trip ID TRP823943
+Bandra West  -->  Mumbai Airport T2
+Base fare                      Rs. 60.00
+Distance fare                 Rs. 262.80
+Ride time fare                 Rs. 25.93
+Taxes (5%)                     Rs. 17.44
+Trip total                    Rs. 366.00
+Paid via UPI

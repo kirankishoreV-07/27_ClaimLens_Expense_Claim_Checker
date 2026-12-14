@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0080",
+  "employee_id": "EMP-1258",
+  "employee_name": "Revathi Krishnan",
+  "grade": "M1",
+  "trip_purpose": "Client onboarding workshop",
+  "trip_start": "2026-11-28",
+  "trip_end": "2026-11-30",
+  "submitted_on": "2026-12-10",
+  "category": "hotel",
+  "amount_claimed": 7952.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

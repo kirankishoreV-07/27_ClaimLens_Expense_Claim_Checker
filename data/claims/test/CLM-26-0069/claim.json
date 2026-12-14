@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0069",
+  "employee_id": "EMP-1329",
+  "employee_name": "Farhan Iyer",
+  "grade": "E2",
+  "trip_purpose": "Client onboarding workshop",
+  "trip_start": "2026-11-30",
+  "trip_end": "2026-12-02",
+  "submitted_on": "2026-12-10",
+  "category": "hotel",
+  "amount_claimed": 4200.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

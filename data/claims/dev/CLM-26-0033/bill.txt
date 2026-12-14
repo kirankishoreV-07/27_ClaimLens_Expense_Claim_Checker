@@ -1,0 +1,14 @@
+ZipRide Mobility Pvt Ltd
+Thanks for riding with us!
+Ride ID: CRN375125
+Date: 02.10.26
+Pickup : Peelamedu  (1:05 PM)
+Drop   : Coimbatore Airport
+Distance: 22.4 km
+GSTIN 33MKSTE5704H1ZO
+Base fare                          60.00
+Distance fare                     403.20
+Ride time fare                     42.25
+Taxes (5%)                         25.27
+TOTAL FARE                        531.00
+Paid via UPI

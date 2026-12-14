@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0056",
+  "employee_id": "EMP-1065",
+  "employee_name": "Ishaan Mathew",
+  "grade": "E3",
+  "trip_purpose": "Hub team offsite",
+  "trip_start": "2026-11-10",
+  "trip_end": "2026-11-10",
+  "submitted_on": "2026-11-18",
+  "category": "meal",
+  "amount_claimed": 519.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

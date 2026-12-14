@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0099",
+  "employee_id": "EMP-1192",
+  "employee_name": "Dev Sen",
+  "grade": "E2",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-11-24",
+  "trip_end": "2026-11-25",
+  "submitted_on": "2026-11-30",
+  "category": "meal",
+  "amount_claimed": 630.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

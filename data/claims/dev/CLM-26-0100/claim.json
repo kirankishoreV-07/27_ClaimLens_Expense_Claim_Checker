@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0100",
+  "employee_id": "EMP-1260",
+  "employee_name": "Pooja Krishnan",
+  "grade": "E2",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-11-22",
+  "trip_end": "2026-11-24",
+  "submitted_on": "2026-11-30",
+  "category": "meal",
+  "amount_claimed": 665.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

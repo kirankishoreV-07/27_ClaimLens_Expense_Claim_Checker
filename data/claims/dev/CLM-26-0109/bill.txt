@@ -1,0 +1,10 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+Transaction ID: TXN3151699296
+Train: 16525/Island Exp   Class: Sleeper (SL)
+From: Chennai Central Railway Station  To: KSR Bengaluru City Rly Stn
+Date of Journey: 21/11/2026   Departure: 22:50
+Booked on: 16/11/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Tickct  Fare                      ₹638.00
+Convenience Fee (incl. GST)        ₹17.70
+Total Amount                     ₹655.70

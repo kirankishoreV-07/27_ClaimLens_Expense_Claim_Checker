@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0055",
+  "employee_id": "EMP-1239",
+  "employee_name": "Lakshmi Gupta",
+  "grade": "E2",
+  "trip_purpose": "Payer integration review",
+  "trip_start": "2026-11-25",
+  "trip_end": "2026-11-27",
+  "submitted_on": "2026-12-01",
+  "category": "cab",
+  "amount_claimed": 370.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

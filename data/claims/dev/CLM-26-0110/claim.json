@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0110",
+  "employee_id": "EMP-1258",
+  "employee_name": "Revathi Krishnan",
+  "grade": "M1",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-11-06",
+  "trip_end": "2026-11-09",
+  "submitted_on": "2026-11-16",
+  "category": "hotel",
+  "amount_claimed": 23364.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

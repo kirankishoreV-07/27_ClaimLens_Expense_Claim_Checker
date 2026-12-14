@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0052",
+  "employee_id": "EMP-1390",
+  "employee_name": "Arjun Pillai",
+  "grade": "E3",
+  "trip_purpose": "Quarterly business review",
+  "trip_start": "2026-10-30",
+  "trip_end": "2026-11-03",
+  "submitted_on": "2026-11-06",
+  "category": "train",
+  "amount_claimed": 4978.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

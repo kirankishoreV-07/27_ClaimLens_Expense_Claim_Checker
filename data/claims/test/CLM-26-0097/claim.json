@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0097",
+  "employee_id": "EMP-1149",
+  "employee_name": "Diya Mathew",
+  "grade": "E2",
+  "trip_purpose": "Payer integration review",
+  "trip_start": "2026-11-28",
+  "trip_end": "2026-11-29",
+  "submitted_on": "2026-12-02",
+  "category": "meal",
+  "amount_claimed": 1449.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

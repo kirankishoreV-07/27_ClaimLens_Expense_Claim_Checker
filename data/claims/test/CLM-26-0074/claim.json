@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0074",
+  "employee_id": "EMP-1185",
+  "employee_name": "Meera Chandran",
+  "grade": "E2",
+  "trip_purpose": "Hub team offsite",
+  "trip_start": "2026-10-28",
+  "trip_end": "2026-10-28",
+  "submitted_on": "2026-11-08",
+  "category": "train",
+  "amount_claimed": 1508.4,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

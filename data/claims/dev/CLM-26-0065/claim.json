@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0065",
+  "employee_id": "EMP-1291",
+  "employee_name": "Saanvi Shetty",
+  "grade": "M1",
+  "trip_purpose": "Client onboarding workshop",
+  "trip_start": "2026-10-03",
+  "trip_end": "2026-10-06",
+  "submitted_on": "2026-10-10",
+  "category": "cab",
+  "amount_claimed": 366.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

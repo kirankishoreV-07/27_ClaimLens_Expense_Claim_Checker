@@ -1,0 +1,13 @@
+CifyHop Rides
+Thanks for riding wifh us!
+Ride ID: TRP948394
+Datc: 2026-10-17
+Pickup : Lower Parel Station Rd  (01:30)
+Drop   : Andheri East MIDC
+Disfance:  11.7 km
+Base fare                      INR 60.00
+Distance fare                  INR 187.20
+Ride time fere                 INR 32.05
+Taxes (5%)                     INR 13.96
+Total                         INR 293.00
+Paid via UPI

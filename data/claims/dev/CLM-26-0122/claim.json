@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0122",
+  "employee_id": "EMP-1241",
+  "employee_name": "Kavya Gupta",
+  "grade": "E1",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-11-08",
+  "trip_end": "2026-11-10",
+  "submitted_on": "2026-11-20",
+  "category": "train",
+  "amount_claimed": 1631.4,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0060",
+  "employee_id": "EMP-1344",
+  "employee_name": "Divya Menon",
+  "grade": "M2",
+  "trip_purpose": "Pharmacy partner audit",
+  "trip_start": "2026-10-29",
+  "trip_end": "2026-10-29",
+  "submitted_on": "2026-10-30",
+  "category": "train",
+  "amount_claimed": 5394.4,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0105",
+  "employee_id": "EMP-1183",
+  "employee_name": "Revathi Patel",
+  "grade": "E2",
+  "trip_purpose": "Hub team offsite",
+  "trip_start": "2026-11-12",
+  "trip_end": "2026-11-14",
+  "submitted_on": "2026-11-15",
+  "category": "cab",
+  "amount_claimed": 638.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

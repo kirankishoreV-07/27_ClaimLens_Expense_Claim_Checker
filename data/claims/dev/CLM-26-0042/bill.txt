@@ -1,0 +1,11 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+PNR No: 7674995292
+Transaction ID: TXN9812953479
+Train: 12163/Dadar Express   Class: Sleeper (SL)
+From: Coimbatore Junction  To: KSR Bengaluru City Rly Stn
+Date of Journey: 25/10/2026   Departure: 14:45
+Booked on: 15/09/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                        552/-
+Convenience Fee (incl. GST)      35.40/-
+Total Amount                    587.40/-

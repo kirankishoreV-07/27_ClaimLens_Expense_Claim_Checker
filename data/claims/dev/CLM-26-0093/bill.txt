@@ -1,0 +1,19 @@
+        THE FILTER COFFEE HOUSE         
+                Chennai                 
+         GSTIN: 33WVOTG9245O1Z3         
+----------------------------------------
+Bill No: TKN376618
+Date: 13 October 2026  Time: 4:26 PM
+Table: 4   Cover: 1
+----------------------------------------
+Item           Qty                Amount
+Whisky 60ml              1        475.00
+Mineral Water            1         28.00
+Mineral Water            2         68.00
+Gulab Jamun              1         69.00
+----------------------------------------
+Sub Total                     Rs. 640.00
+CGST @2.5%                     Rs. 16.00
+SGST @2.5%                     Rs. 16.00
+NET AMOUNT                    Rs. 672.00
+** Thank You **

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0085",
+  "employee_id": "EMP-1100",
+  "employee_name": "Ishaan Bose",
+  "grade": "M2",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-10-14",
+  "trip_end": "2026-10-18",
+  "submitted_on": "2026-10-30",
+  "category": "hotel",
+  "amount_claimed": 12936.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

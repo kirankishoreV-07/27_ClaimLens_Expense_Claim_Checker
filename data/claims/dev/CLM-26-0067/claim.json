@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0067",
+  "employee_id": "EMP-1374",
+  "employee_name": "Nila Mathew",
+  "grade": "E1",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-11-23",
+  "trip_end": "2026-11-23",
+  "submitted_on": "2026-12-05",
+  "category": "cab",
+  "amount_claimed": 612.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

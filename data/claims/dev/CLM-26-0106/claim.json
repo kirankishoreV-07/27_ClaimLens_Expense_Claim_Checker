@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0106",
+  "employee_id": "EMP-1296",
+  "employee_name": "Farhan Kulkarni",
+  "grade": "E3",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-11-21",
+  "trip_end": "2026-11-23",
+  "submitted_on": "2026-11-27",
+  "category": "cab",
+  "amount_claimed": 346.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

@@ -1,0 +1,10 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+Txn: TXN3737375087
+Train: 12839/Howrah Mail   Class: Sleeper (SL)
+From: Secunderabad Railway Station  To: Pune Junction
+Date of Journey: 14-Nov-2026   Departure: 15:20
+Booked on: 10/11/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                      ₹463.00
+Convenience Fee (incl. GST)       ₹17.70
+Total Amount                     ₹480.70

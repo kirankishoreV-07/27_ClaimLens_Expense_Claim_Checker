@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0057",
+  "employee_id": "EMP-1208",
+  "employee_name": "Arjun Joshi",
+  "grade": "E1",
+  "trip_purpose": "Quarterly business review",
+  "trip_start": "2026-11-10",
+  "trip_end": "2026-11-14",
+  "submitted_on": "2026-11-16",
+  "category": "train",
+  "amount_claimed": 480.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

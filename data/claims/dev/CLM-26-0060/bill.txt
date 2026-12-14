@@ -1,0 +1,11 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+PNR No: 1600753519
+Transaction ID: TXN2133190411
+Train: 16525/Island Exp   Class: First AC (1A)
+From: Secunderabad Railway Station  To: Mumbai CSMT Station
+Date of Journey: 29-Oct-2026   Departure: 07:20
+Booked on: 30/09/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                 Rs. 5,359.00
+Convenience Fee (incl. GST)    Rs. 35.40
+Total Amount                Rs. 5,394.40

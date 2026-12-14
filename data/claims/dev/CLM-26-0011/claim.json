@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0011",
+  "employee_id": "EMP-1232",
+  "employee_name": "Joseph Kulkarni",
+  "grade": "E3",
+  "trip_purpose": "Pharmacy partner audit",
+  "trip_start": "2026-11-18",
+  "trip_end": "2026-11-20",
+  "submitted_on": "2026-11-23",
+  "category": "train",
+  "amount_claimed": 1359.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

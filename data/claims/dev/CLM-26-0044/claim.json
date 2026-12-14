@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0044",
+  "employee_id": "EMP-1102",
+  "employee_name": "Kavya Sen",
+  "grade": "E3",
+  "trip_purpose": "Client onboarding workshop",
+  "trip_start": "2026-10-21",
+  "trip_end": "2026-10-24",
+  "submitted_on": "2026-10-31",
+  "category": "cab",
+  "amount_claimed": 451.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

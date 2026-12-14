@@ -1,0 +1,13 @@
+From: receipts@ quickgo.example
+Subject: Your trip receipt
+
+Trip on 01 Octobcr 2026, started 11:32 AM
+Trip ID TRP346503
+Kempegowde Intl Airport T2  -->  Manyata Tech Park
+GSTIN 29CYSFK3291C2ZL
+Base fare                          60.00
+Distance fare                     480.60
+Ride time fare                     24.83
+Taxes (5%)                         28.27
+TOTAL FARE                        594.00
+Paid via UPI

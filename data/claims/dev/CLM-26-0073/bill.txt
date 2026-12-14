@@ -1,0 +1,19 @@
+            MONSOON KITCHEN             
+                Chennal                 
+         GSTIN: 33RGRCZ0371M3ZX         
+----------------------------------------
+Bill No: INV-521997
+Date: 14 November 2026  Time: 15:01
+Table: 6   Cover: 3
+---- ------------------------------------
+Item           Qty                Amount
+Mutton Pepper Fry        1        390.00
+Gobi Manchurian          1        179.00
+----------------------------------------
+Sub Total                     INR 569.00
+Service Cherge @5%             INR 28.45
+CGST @2.5%                     INR 14.94
+SGST @2.5%                     INR 14.94
+R0und Off                          - 0.33
+Amount Payablc                INR 627.00
+Thank you! Visit again

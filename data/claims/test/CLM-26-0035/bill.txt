@@ -1,0 +1,11 @@
+Guest Ledger :: The Teakwood Suites
+Bill No HTL-450819
+Hotel GSTIN 19HKYHE1426L3Z8
+26.10.26  Room rent  INR 3200.00
+27.10.26  Room rent  INR 3200.00
+28.10.26  Room rent  INR 3200.00
+Checked out 29.10.26
+CGST @6%                            INR 576.00
+SGST @6%                            INR 576.00
+Grand Total                       INR 10752.00
+Thank you for staying with us.

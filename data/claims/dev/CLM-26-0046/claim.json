@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0046",
+  "employee_id": "EMP-1078",
+  "employee_name": "Tara Varghese",
+  "grade": "E1",
+  "trip_purpose": "Hub team offsite",
+  "trip_start": "2026-11-20",
+  "trip_end": "2026-11-21",
+  "submitted_on": "2026-11-30",
+  "category": "hotel",
+  "amount_claimed": 4312.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

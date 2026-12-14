@@ -1,0 +1,11 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+PNR No: 4725503984
+Transaction ID: TXN7291429665
+Train: 12623/Trivandrum Mail   Class: Exec. Chair Car (EC)
+From: Howrah Railway Station  To: Mumbai CSMT Station
+Date of Journey: 22-Nov-2026   Departure: 21:15
+Booked on: 21/10/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                 Rs. 2,927.00
+Convenience Fee (incl. GST)    Rs. 35.40
+Total Amount                Rs. 2,962.40

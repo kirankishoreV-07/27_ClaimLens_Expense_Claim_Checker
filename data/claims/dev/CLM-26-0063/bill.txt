@@ -1,0 +1,13 @@
+ZipRide Mobility Pvt Ltd
+Thanks for riding with us!
+Ride ID: TRP572887
+Date: 2026-10-17
+Pickup : MG Road Kochi  (23:57)
+Drop   : Kakkanad Infopark
+Distance: 4.9 km
+Base fare                      Rs. 60.00
+Distance fare                  Rs. 68.60
+Ride time fare                 Rs. 99.08
+Taxes (5%)                     Rs. 11.38
+Total                         Rs. 239.00
+Paid via UPI

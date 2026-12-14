@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0123",
+  "employee_id": "EMP-1359",
+  "employee_name": "Aarav Rao",
+  "grade": "E1",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-10-25",
+  "trip_end": "2026-10-29",
+  "submitted_on": "2026-11-01",
+  "category": "meal",
+  "amount_claimed": 429.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

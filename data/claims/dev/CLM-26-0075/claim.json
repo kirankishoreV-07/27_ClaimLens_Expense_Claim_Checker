@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0075",
+  "employee_id": "EMP-1293",
+  "employee_name": "Divya Gupta",
+  "grade": "E1",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-11-22",
+  "trip_end": "2026-11-23",
+  "submitted_on": "2026-12-02",
+  "category": "train",
+  "amount_claimed": 2962.4,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

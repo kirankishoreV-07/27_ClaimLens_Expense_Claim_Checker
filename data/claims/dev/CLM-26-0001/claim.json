@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0001",
+  "employee_id": "EMP-1142",
+  "employee_name": "Aarav Pillai",
+  "grade": "E3",
+  "trip_purpose": "Quarterly business review",
+  "trip_start": "2026-10-27",
+  "trip_end": "2026-10-29",
+  "submitted_on": "2026-11-02",
+  "category": "hotel",
+  "amount_claimed": 2408.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

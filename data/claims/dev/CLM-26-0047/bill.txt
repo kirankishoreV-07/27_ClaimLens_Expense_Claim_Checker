@@ -1,0 +1,14 @@
+CityHop Rides
+Thanks for riding with us!
+Ride ID: TRP556271
+Date: 29-Nov-2026
+Pickup : IGI Airport T3
+Drop   : Connaught Place
+Distance: 28.3 km
+GSTIN 07FJYCI3917L1Z5
+Base fare                          60.00
+Distance fare                     452.80
+Ride time fare                     55.62
+Taxes (5%)                         28.42
+Trip total                        597.00
+Paid via UPI

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0038",
+  "employee_id": "EMP-1368",
+  "employee_name": "Rohan Das",
+  "grade": "M2",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-11-20",
+  "trip_end": "2026-11-21",
+  "submitted_on": "2026-11-30",
+  "category": "hotel",
+  "amount_claimed": 5465,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

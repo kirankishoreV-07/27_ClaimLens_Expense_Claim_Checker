@@ -1,0 +1,11 @@
+RailC0nnect e-Ticketing Services - Electronic Reservation Slip
+PNR No: 2867383624
+Txn: TXN9195018765
+Train: 22691/Rajdhani Exp   Class: Exec. Chair Car (EC)
+From: Chennai Central Railway Station  To: Coimbatore Junction
+Date of Journey: 27/11/2026   Departure: 11:45
+Booked on: 03/11/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                      2,625/-
+Convenience Fee (incl. GST)      17.70/-
+Total Amount                  2,642.70/-

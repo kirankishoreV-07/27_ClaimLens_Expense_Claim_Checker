@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0092",
+  "employee_id": "EMP-1269",
+  "employee_name": "Aarav Das",
+  "grade": "E2",
+  "trip_purpose": "Hub team offsite",
+  "trip_start": "2026-10-18",
+  "trip_end": "2026-10-21",
+  "submitted_on": "2026-10-29",
+  "category": "train",
+  "amount_claimed": 624.4,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

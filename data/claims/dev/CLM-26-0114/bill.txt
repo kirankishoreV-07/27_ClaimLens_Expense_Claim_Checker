@@ -1,0 +1,11 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+PNR No: 7560446700
+Transaction ID: TXN4783613589
+Train: 12839/Howrah Mail   Class: AC 3 Economy (3E)
+From: Pune Junction  To: New Delhi Railway Station
+Dafe of Journey: 07/11/2026   Departure: 23:45
+Booked on: 24/10/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                        917.00
+Convenience Fee (incl. GST)        17.70
+Total Amount                      934.70

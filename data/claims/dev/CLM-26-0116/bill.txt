@@ -1,0 +1,12 @@
+From:  receipfs@metrocabs.example
+Subject: Y0u r trip receipt
+
+Trip on 2O26-10-02, started 1:13 PM
+Trip ID CRN713675
+B enjara Hills Rd 12  -->  Madhapur
+Base fare                      Rs. 60.00
+Distancc fare                 Rs. 126.00
+Ride time fare                 Rs. 33.32
+Taxes (S%)                      Rs. 10.97
+TO TAL FARE                    Rs. 230.0O
+Paid via UPI

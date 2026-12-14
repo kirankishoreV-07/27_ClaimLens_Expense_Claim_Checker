@@ -1,0 +1,11 @@
+RailConnect e-Ticketing Services - Electronic Reservation Slip
+PNR No: 2862176122
+Transaction ID: TXN4248161183
+Train: 12657/Bangalore Mail   Class: AC 2 Tier (2A)
+From: Mumbai CSMT Station  To: Secunderabad Railway Station
+Date of Journey: 26 October 2026   Departure: 22:00
+Booked on: 27/09/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                     1,871.00
+Convenience Fee (incl. GST)        35.40
+(fare summary not printed)

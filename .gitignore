@@ -1,0 +1,17 @@
+# secrets
+.env
+.env.*
+!.env.example
+# organiser PDFs (not ours to redistribute)
+/*.pdf
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+# generated large data (recreated by scripts)
+data/generated/
+*.log
+.DS_Store

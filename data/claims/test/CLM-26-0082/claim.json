@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0082",
+  "employee_id": "EMP-1262",
+  "employee_name": "Kavya Menon",
+  "grade": "E2",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-10-16",
+  "trip_end": "2026-10-18",
+  "submitted_on": "2026-10-27",
+  "category": "meal",
+  "amount_claimed": 1318.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

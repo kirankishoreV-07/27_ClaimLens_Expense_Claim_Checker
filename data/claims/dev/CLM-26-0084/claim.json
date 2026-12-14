@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0084",
+  "employee_id": "EMP-1253",
+  "employee_name": "Imran Mathew",
+  "grade": "E1",
+  "trip_purpose": "Data platform go-live support",
+  "trip_start": "2026-10-18",
+  "trip_end": "2026-10-18",
+  "submitted_on": "2026-10-26",
+  "category": "meal",
+  "amount_claimed": 530.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

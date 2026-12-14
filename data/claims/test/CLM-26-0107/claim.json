@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0107",
+  "employee_id": "EMP-1049",
+  "employee_name": "Rohan Iyer",
+  "grade": "M2",
+  "trip_purpose": "Quarterly business review",
+  "trip_start": "2026-10-14",
+  "trip_end": "2026-10-15",
+  "submitted_on": "2026-10-21",
+  "category": "cab",
+  "amount_claimed": 331.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

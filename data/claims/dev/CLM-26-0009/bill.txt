@@ -1,0 +1,11 @@
+RailConncct e-Ticketing Services - Electronic Reservation  Slip
+PNR No: 4787748332
+Txn: TXN8300591006
+ Train: l2839/Howrah Mail   Class: Firsf AC (1A)
+From: KSR Bengaluru Clty Rly Stn  To: New Delhi Railway Station
+Dafe of Journey: 2O2 6-11-07   Departure: 15:20
+Booked on: 23/10/2026
+GSTIN of service provider: 07IDQCR0592C2ZV
+Ticket Fare                      4,523/-
+C0nvenience  Fee (incl. GST)      l7.70/-
+Amount Paid                   4,540.70/-

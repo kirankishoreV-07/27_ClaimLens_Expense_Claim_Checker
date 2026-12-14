@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0101",
+  "employee_id": "EMP-1147",
+  "employee_name": "Lakshmi Das",
+  "grade": "M2",
+  "trip_purpose": "Quarterly business review",
+  "trip_start": "2026-11-26",
+  "trip_end": "2026-11-30",
+  "submitted_on": "2026-12-06",
+  "category": "train",
+  "amount_claimed": 2642.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

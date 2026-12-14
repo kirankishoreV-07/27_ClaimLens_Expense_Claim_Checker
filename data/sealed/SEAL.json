@@ -1,0 +1,9 @@
+{
+  "seed": 20261215,
+  "split_seed": 41,
+  "n_dev": 87,
+  "n_test": 37,
+  "test_labels_sha256": "7cd9e02de9e8d6d3bff8476e0ad275829df5686a015b1c167a63f1b4feb6cb72",
+  "test_truth_sha256": "f888c0e607c6796e5cdca0055b6039600423453f8f20db80d768ed25927fc99b",
+  "rule": "Sealed before any extraction/decision code existed. Never used for tuning."
+}

@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0093",
+  "employee_id": "EMP-1191",
+  "employee_name": "Kabir Mathew",
+  "grade": "E2",
+  "trip_purpose": "Annual reverification training",
+  "trip_start": "2026-10-13",
+  "trip_end": "2026-10-17",
+  "submitted_on": "2026-10-29",
+  "category": "meal",
+  "amount_claimed": 672.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

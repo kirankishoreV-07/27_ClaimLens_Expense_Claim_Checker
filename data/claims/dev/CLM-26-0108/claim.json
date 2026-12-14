@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0108",
+  "employee_id": "EMP-1224",
+  "employee_name": "Nikhil Shetty",
+  "grade": "E2",
+  "trip_purpose": "Quarterly business review",
+  "trip_start": "2026-11-13",
+  "trip_end": "2026-11-17",
+  "submitted_on": "2026-11-27",
+  "category": "cab",
+  "amount_claimed": 274.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.pdf"
+}

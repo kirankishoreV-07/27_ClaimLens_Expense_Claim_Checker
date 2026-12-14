@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0036",
+  "employee_id": "EMP-1048",
+  "employee_name": "Vihaan Pillai",
+  "grade": "E2",
+  "trip_purpose": "Field visit: specialty clinic",
+  "trip_start": "2026-10-30",
+  "trip_end": "2026-11-03",
+  "submitted_on": "2026-11-12",
+  "category": "hotel",
+  "amount_claimed": 6272.0,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

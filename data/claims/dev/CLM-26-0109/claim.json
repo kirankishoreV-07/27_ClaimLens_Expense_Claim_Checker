@@ -1,0 +1,14 @@
+{
+  "claim_id": "CLM-26-0109",
+  "employee_id": "EMP-1144",
+  "employee_name": "Rohan Bose",
+  "grade": "E2",
+  "trip_purpose": "Quarterly business review",
+  "trip_start": "2026-11-21",
+  "trip_end": "2026-11-22",
+  "submitted_on": "2026-12-01",
+  "category": "train",
+  "amount_claimed": 655.7,
+  "prior_approval_ref": null,
+  "bill_file": "bill.txt"
+}

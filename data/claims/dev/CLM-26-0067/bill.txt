@@ -1,0 +1,12 @@
+From: receipts@zipride.example
+Subject: Your trip receipt
+
+Trip on 23 November 2026, started 17:01
+Trip ID RID-858171
+Pune Airport  -->  Baner Road
+Base fare                           60/-
+Distance fare                   449.60/-
+Ride time fare                   73.57/-
+Taxes (5%)                       29.16/-
+Amount charged                     612/-
+Paid via UPI

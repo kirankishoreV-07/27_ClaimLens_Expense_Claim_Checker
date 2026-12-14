@@ -1,0 +1,13 @@
+From: rcceipts@ quickgo.example
+Subjecf: Your trip receipt
+
+Trip on 2026-10-l2, started 9:56 PM
+Trip ID RID-353500
+Whitefield ITPL Gate  -->  K0ramangala  Sth Block
+GSTIN 29HJIPO3436C2Z0
+Base fare                          60.00
+Disfance fare                     184.B0
+Rlde time fare                     64.70
+Taxes (5 %)                         15.48
+Trip t0tal                        325.00
+Paid via UPI
