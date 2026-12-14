@@ -13,6 +13,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from datagen import world
+from datagen.gstin import random_gstin
 
 N_RANDOM = 50_000
 START, END = date(2025, 1, 1), date(2026, 9, 30)
@@ -37,7 +38,10 @@ def _vendor_pool(rng: random.Random) -> dict[str, list[str]]:
 
 
 def generate_history(rng: random.Random, employees: list[world.Employee], anchors: list[dict]) -> list[dict]:
+    """Each vendor has one GSTIN (as on its invoices); ~25% of small bills carried none."""
     vendors = _vendor_pool(rng)
+    states = list(world.STATE_CODES.values())
+    vendor_gstin = {v: random_gstin(rng, rng.choice(states)) for vs in vendors.values() for v in vs}
     days = (END - START).days
     rows = []
     for i in range(N_RANDOM):
@@ -53,12 +57,15 @@ def generate_history(rng: random.Random, employees: list[world.Employee], anchor
                 "category": cat,
             }
         )
-    return rows + anchors
+        rows[-1]["gstin"] = vendor_gstin[rows[-1]["vendor"]] if (cat != "meal" or rng.random() < 0.75) else ""
+    return rows + [{**a, "gstin": a.get("gstin") or ""} for a in anchors]
 
 
 def write_history(rows: list[dict], path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=["employee_id", "expense_date", "vendor", "bill_no", "amount", "category"])
+        w = csv.DictWriter(
+            fh, fieldnames=["employee_id", "expense_date", "vendor", "bill_no", "amount", "category", "gstin"]
+        )
         w.writeheader()
         w.writerows(rows)
