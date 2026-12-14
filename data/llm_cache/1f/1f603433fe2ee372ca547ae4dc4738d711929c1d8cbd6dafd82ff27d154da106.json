@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-07",
+ "bill_date_quote": "Invoice Date: 07-Nov-2026",
+ "bill_no": "B170169",
+ "bill_no_quote": "Invoice No: B170169",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "36LRGCH1157M1Z3",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 935.0,
+ "total_quote": "TOTAL                            Rs.935.00",
+ "travel_class": null,
+ "vendor": "Malabar Spice Route",
+ "vendor_quote": "Malabar Spice Route"
+}

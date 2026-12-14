@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-19",
+ "bill_date_quote": "Date: 2026-11-19",
+ "bill_no": "RID-359990",
+ "bill_no_quote": "Ride ID: RID-359990",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 342.0,
+ "total_quote": "Total                             342.00",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "ZipRide Mobility Pvt Ltd"
+}

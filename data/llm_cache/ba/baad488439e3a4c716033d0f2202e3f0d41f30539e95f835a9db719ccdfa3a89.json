@@ -1,0 +1,23 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [
+  "Whisky 60ml"
+ ],
+ "bill_date": "2026-10-13",
+ "bill_date_quote": "Date: 13 October 2026",
+ "bill_no": "TKN376618",
+ "bill_no_quote": "Bill No: TKN376618",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "33WVOTG9245O1Z3",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "16:26",
+ "start_time_quote": "Time: 4:26 PM",
+ "total": 672.0,
+ "total_quote": "NET AMOUNT                    Rs. 672.00",
+ "travel_class": null,
+ "vendor": "The Filter Coffee House",
+ "vendor_quote": "THE FILTER COFFEE HOUSE"
+}

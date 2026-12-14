@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-17",
+ "bill_date_quote": "Date: 17.11.26",
+ "bill_no": "B450003",
+ "bill_no_quote": "Bill No: B450003",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "33UHVCK1172M1Z4",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "16:30",
+ "start_time_quote": "Time: 16:30",
+ "total": 299.0,
+ "total_quote": "NET AMOUNT                        299.00",
+ "travel_class": null,
+ "vendor": "Chettinad Courtyard",
+ "vendor_quote": "CHETTINAD COURTYARD"
+}

@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-07",
+ "bill_date_quote": "Dafe of Journey: 2O2 6-11-07",
+ "bill_no": "TXN8300591006",
+ "bill_no_quote": "Txn: TXN8300591006",
+ "category": "train",
+ "conflicting_totals": false,
+ "gstin": "07IDQCR0592C2ZV",
+ "nights": null,
+ "pnr": "4787748332",
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 4540.7,
+ "total_quote": "Amount Paid                   4,540.70/-",
+ "travel_class": "1A",
+ "vendor": "RailConncct e-Ticketing Services",
+ "vendor_quote": "RailConncct e-Ticketing Services - Electronic Reservation  Slip"
+}

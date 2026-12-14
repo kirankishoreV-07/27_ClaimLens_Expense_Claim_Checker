@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-19",
+ "bill_date_quote": "19/10/ 2026",
+ "bill_no": "TKN596087",
+ "bill_no_quote": "Bill#TKN596087",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "33QVQHI3917X3ZJ",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "14:35",
+ "start_time_quote": "14.35 hrs",
+ "total": 252.0,
+ "total_quote": "Rs.252.00",
+ "travel_class": null,
+ "vendor": "The Filter Coffee House",
+ "vendor_quote": "The Filter Coffee House"
+}

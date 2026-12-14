@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-26",
+ "bill_date_quote": "Date: 2026-10-26",
+ "bill_no": "TKN953235",
+ "bill_no_quote": "Bill No: TKN953235",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "07DGFCQ4884R2Z0",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "12:00",
+ "start_time_quote": "Time: 12:00",
+ "total": 429.0,
+ "total_quote": "NET AMOUNT                         429/-",
+ "travel_class": null,
+ "vendor": "Coastal Curry Co",
+ "vendor_quote": "COASTAL CURRY CO.            "
+}

@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-09",
+ "bill_date_quote": "Arrivel: 09 October 2 O26",
+ "bill_no": "INV/26/581707",
+ "bill_no_quote": "Folio No: INV/26/581707",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "07BSPTQ6171D1Z6",
+ "nights": 4,
+ "pnr": null,
+ "room_tariff_per_night": 3200.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 14896.0,
+ "total_quote": "Room Charges (4 N)                  \u20b9l2,800.00\nCGST @6%                               \u20b9768.0O\nSGST @6%                               \u20b9768.00",
+ "travel_class": null,
+ "vendor": "SEASHELL BAY HOTEL",
+ "vendor_quote": "SEASHELL BAY HOTEL"
+}

@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-27",
+ "bill_date_quote": "Arrival: 27 October 2026",
+ "bill_no": "INV/26/733429",
+ "bill_no_quote": "Folio No: INV/26/733429",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "32MJLCX8424R1ZN",
+ "nights": 1,
+ "pnr": null,
+ "room_tariff_per_night": 2150.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 2408.0,
+ "total_quote": "TOTAL                                  2408.00",
+ "travel_class": null,
+ "vendor": "GRAND BANYAN INN",
+ "vendor_quote": "GRAND BANYAN INN"
+}

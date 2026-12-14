@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-20",
+ "bill_date_quote": "Arrival: 2026-11-20",
+ "bill_no": "HTL-432004",
+ "bill_no_quote": "Folio No: HTL-432004",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "29PKLHH5913D1Z8",
+ "nights": 1,
+ "pnr": null,
+ "room_tariff_per_night": 3850.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 4312.0,
+ "total_quote": "Total Amount                          4,312.00",
+ "travel_class": null,
+ "vendor": "The Teakwood Suites",
+ "vendor_quote": "THE TEAKWOOD SUITES"
+}

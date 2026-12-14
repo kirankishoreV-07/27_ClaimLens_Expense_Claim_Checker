@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-08",
+ "bill_date_quote": "Invoice Dete 2026-10-08",
+ "bill_no": "FOL/828868",
+ "bill_no_quote": "Invoice No FOL/828868",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "33HWNTY6351Q3Z0",
+ "nights": 1,
+ "pnr": null,
+ "room_tariff_per_night": 2250.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 2520.0,
+ "total_quote": "TOTAL                              INR 2520.00",
+ "travel_class": null,
+ "vendor": "The Teakwood Suites",
+ "vendor_quote": "The Teakwood Suites - TAX INVOICE"
+}

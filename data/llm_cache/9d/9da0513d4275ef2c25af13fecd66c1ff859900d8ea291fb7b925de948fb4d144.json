@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-10",
+ "bill_date_quote": "10-Nov-2026",
+ "bill_no": "B570747",
+ "bill_no_quote": "B570747",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "33DEMFY4227D3ZV",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 903.0,
+ "total_quote": "903.00",
+ "travel_class": null,
+ "vendor": "Tandoor Tales",
+ "vendor_quote": "Tandoor Tales"
+}

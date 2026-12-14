@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-01",
+ "bill_date_quote": "Invoice Date 01/11/20 26",
+ "bill_no": "FOL/122441",
+ "bill_no_quote": "Invoice No FOL/122441",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": 2,
+ "pnr": null,
+ "room_tariff_per_night": 3300.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 7392.0,
+ "total_quote": "Tofal Amount                       Rs. 7,392.00",
+ "travel_class": null,
+ "vendor": "Hotel Lotus Residency",
+ "vendor_quote": "Hotel Lotus Residency - TAX INVOICE"
+}

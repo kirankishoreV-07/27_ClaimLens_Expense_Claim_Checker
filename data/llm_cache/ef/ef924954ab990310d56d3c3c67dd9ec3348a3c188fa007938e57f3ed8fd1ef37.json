@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-17",
+ "bill_date_quote": "2026-10-17",
+ "bill_no": "TRP948394",
+ "bill_no_quote": "TRP948394",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "01:30",
+ "start_time_quote": "01:30",
+ "total": 293.0,
+ "total_quote": "INR 293.00",
+ "travel_class": null,
+ "vendor": "CifyHop Rides",
+ "vendor_quote": "CifyHop Rides"
+}

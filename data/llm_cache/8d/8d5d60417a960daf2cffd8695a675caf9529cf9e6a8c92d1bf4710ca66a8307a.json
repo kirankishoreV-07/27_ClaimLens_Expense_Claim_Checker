@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-11-29",
+ "bill_date_quote": "Date: 29-Nov-2026",
+ "bill_no": "TRP556271",
+ "bill_no_quote": "Ride ID: TRP556271",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "07FJYCI3917L1Z5",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 597.0,
+ "total_quote": "Trip total                        597.00",
+ "travel_class": null,
+ "vendor": "CityHop Rides",
+ "vendor_quote": "CityHop Rides"
+}

@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-17",
+ "bill_date_quote": "Invoice Date 17 November 2026",
+ "bill_no": "FOL/299310",
+ "bill_no_quote": "Invoice No FOL/299310",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "07WMLCY5724Z1ZM",
+ "nights": 2,
+ "pnr": null,
+ "room_tariff_per_night": 5200.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 11648.0,
+ "total_quote": "Grand Total                          11,648.00",
+ "travel_class": null,
+ "vendor": "Hotel Silver Oak",
+ "vendor_quote": "Hotel Silver Oak - TAX INVOICE"
+}

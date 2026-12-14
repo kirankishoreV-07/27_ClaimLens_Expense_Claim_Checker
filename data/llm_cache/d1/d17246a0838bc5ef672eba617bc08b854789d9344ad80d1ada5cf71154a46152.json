@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-11-23",
+ "bill_date_quote": "Date of Journey: 23 November 2026",
+ "bill_no": "TXN1255217385",
+ "bill_no_quote": "Txn: TXN1255217385",
+ "category": "train",
+ "conflicting_totals": false,
+ "gstin": "07IDQCR0592C2ZV",
+ "nights": null,
+ "pnr": "4493899052",
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 954.7,
+ "total_quote": "Total Amount                    954.70/-",
+ "travel_class": "3E",
+ "vendor": "RailConnect e-Ticketing Services",
+ "vendor_quote": "RailConnect e-Ticketing Services - Electronic Reservation Slip"
+}

@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-26",
+ "bill_date_quote": "Trip on 2026-11-26",
+ "bill_no": "CRN675016",
+ "bill_no_quote": "Trip ID CRN675016",
+ "category": "cab",
+ "conflicting_totals": true,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "02:58",
+ "start_time_quote": "started 02:58",
+ "total": null,
+ "total_quote": "Total                         INR 273.00",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "Trip ID CRN675016"
+}

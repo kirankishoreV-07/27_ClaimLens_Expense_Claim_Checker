@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-04",
+ "bill_date_quote": "04-Oct-2026",
+ "bill_no": "TRP823943",
+ "bill_no_quote": "TRP823943",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "09:59",
+ "start_time_quote": "9:59 AM",
+ "total": 366.0,
+ "total_quote": "Rs. 366.00",
+ "travel_class": null,
+ "vendor": "QuickGo Taxi Services",
+ "vendor_quote": "QuickGo Taxi Services"
+}

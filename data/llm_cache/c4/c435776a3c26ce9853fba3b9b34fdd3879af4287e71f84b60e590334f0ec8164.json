@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-08",
+ "bill_date_quote": "08.11.26",
+ "bill_no": null,
+ "bill_no_quote": null,
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "29KOMHO9847E1ZE",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 1049.0,
+ "total_quote": "Rs. 1,049.00",
+ "travel_class": null,
+ "vendor": "Monsoon Kitchen",
+ "vendor_quote": "Monsoon Kitchen"
+}

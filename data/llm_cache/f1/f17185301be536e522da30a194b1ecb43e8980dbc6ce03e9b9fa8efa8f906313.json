@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-20",
+ "bill_date_quote": "Arrival: Nov 20, 2026",
+ "bill_no": "HTL-161648",
+ "bill_no_quote": "Folio No: HTL-161648",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "32IOSCT4337A1ZH",
+ "nights": 1,
+ "pnr": null,
+ "room_tariff_per_night": 8550.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 10089.0,
+ "total_quote": "Grand Total                         Rs.10,089.00",
+ "travel_class": null,
+ "vendor": "GRAND BANYAN INN",
+ "vendor_quote": "GRAND BANYAN INN"
+}

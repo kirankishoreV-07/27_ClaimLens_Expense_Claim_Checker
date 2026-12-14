@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-22",
+ "bill_date_quote": "22-Oct-2026",
+ "bill_no": "TKN322432",
+ "bill_no_quote": "Bill#TKN322432",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "17:45",
+ "start_time_quote": "17.45 hrs",
+ "total": 348.0,
+ "total_quote": "NET AMOUNT                        348.00",
+ "travel_class": null,
+ "vendor": "Tandoor Tales",
+ "vendor_quote": "Tandoor Tales"
+}

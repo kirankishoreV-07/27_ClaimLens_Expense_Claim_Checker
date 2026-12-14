@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-14",
+ "bill_date_quote": "Arrival: 14/10/2026",
+ "bill_no": "HTL-506176",
+ "bill_no_quote": "Folio No: HTL-506176",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "19OHYCV3617H2ZS",
+ "nights": 3,
+ "pnr": null,
+ "room_tariff_per_night": 3850,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 12936,
+ "total_quote": "Total Amount                          12,936/-",
+ "travel_class": null,
+ "vendor": "HOTEL LOTUS RE SIDENCY",
+ "vendor_quote": "HOTEL LOTUS RE SIDENCY"
+}

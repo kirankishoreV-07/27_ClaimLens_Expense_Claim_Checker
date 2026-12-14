@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-04",
+ "bill_date_quote": "04 October 2026",
+ "bill_no": "RID-195103",
+ "bill_no_quote": "RID-195103",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "00:03",
+ "start_time_quote": "12:03 AM",
+ "total": 246,
+ "total_quote": "246/-",
+ "travel_class": null,
+ "vendor": "CityHop Rides",
+ "vendor_quote": "CityHop Rides"
+}

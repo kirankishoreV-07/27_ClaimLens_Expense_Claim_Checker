@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-20",
+ "bill_date_quote": "Date of Journey: Nov 20, 2026",
+ "bill_no": "TXN2065357289",
+ "bill_no_quote": "Transaction ID: TXN2065357289",
+ "category": "train",
+ "conflicting_totals": false,
+ "gstin": "07IDQCR0592C2ZV",
+ "nights": null,
+ "pnr": "8565325939",
+ "room_tariff_per_night": null,
+ "start_time": "11:20",
+ "start_time_quote": "Departure: 11:20",
+ "total": 1359.7,
+ "total_quote": "Amount Paid                 Rs. 1,359.70",
+ "travel_class": "3A",
+ "vendor": "RallConnect e-Ticketing Services",
+ "vendor_quote": "RallConnect e-Ticketing Services - Electronic Reservation Slip"
+}

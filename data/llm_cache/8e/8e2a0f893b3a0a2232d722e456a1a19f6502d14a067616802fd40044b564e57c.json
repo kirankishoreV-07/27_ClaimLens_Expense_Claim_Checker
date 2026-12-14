@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-16",
+ "bill_date_quote": "2026-11-16",
+ "bill_no": "TKN362161",
+ "bill_no_quote": "TKN362161",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 499.0,
+ "total_quote": "Rs.499.00",
+ "travel_class": null,
+ "vendor": "Malabar Spice Route",
+ "vendor_quote": "Malabar Spice Route"
+}

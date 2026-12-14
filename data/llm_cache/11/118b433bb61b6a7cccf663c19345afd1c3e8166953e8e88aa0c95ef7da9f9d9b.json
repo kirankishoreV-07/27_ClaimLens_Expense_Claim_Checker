@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-01",
+ "bill_date_quote": "01 Octobcr 2026",
+ "bill_no": "TRP346503",
+ "bill_no_quote": "TRP346503",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "29CYSFK3291C2ZL",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "11:32",
+ "start_time_quote": "11:32 AM",
+ "total": 594.0,
+ "total_quote": "594.00",
+ "travel_class": null,
+ "vendor": "QuickGo Taxi Services",
+ "vendor_quote": "QuickGo Taxi Services"
+}

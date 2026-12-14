@@ -10,6 +10,7 @@ from __future__ import annotations
 import re
 from datetime import date, datetime, time
 from decimal import Decimal, InvalidOperation
+from difflib import get_close_matches
 from pathlib import Path
 
 from pypdf import PdfReader
@@ -74,11 +75,12 @@ _DATE_FORMATS = [
     "%d/%m/%y",
     "%B %d, %Y",
 ]
+_D = r"[0-9OolI]"  # a digit, or a letter OCR often prints instead of one
 _DATE_PATTERN = re.compile(
-    r"\b(?:\d{1,2}\s*[/.-]\s*\d{1,2}\s*[/.-]\s*\d{2,4}"  # 14/11/2026, 14.11.26, 14 /11/2026
-    r"|\d{4}-\d{2}-\d{2}"  # 2026-11-14
-    r"|\d{1,2}[- ][A-Za-z]{3,9}[- ]\d{2,4}"  # 14-Nov-2026, 14 November 2026
-    r"|[A-Za-z]{3,9}\.? \d{1,2},? \d{4})\b"  # Nov 14, 2026
+    rf"\b(?:\d{{1,2}}\s*[/.-]\s*\d{{1,2}}\s*[/.-]\s*(?:20 \d{{2}}|\d{{2,4}})"  # 14/11/2026, 14.11.26, 14/11/20 26
+    rf"|{_D}{{4}}-{_D}{{2}}-{_D}{{2}}"  # 2026-11-14, 2O26-11-14
+    rf"|{_D}{{1,2}}[- ][A-Za-z]{{3,9}}[- ]{_D}{{2,4}}"  # 14-Nov-2026, 14 November 2026, l0-Nov-2O26
+    rf"|[A-Za-z]{{3,9}}\.? {_D}{{1,2}},? {_D}{{4}})\b"  # Nov 14, 2026
 )
 
 
@@ -93,10 +95,44 @@ def _repair_date_token(s: str) -> str:
     return re.sub(r"\s*([/.-])\s*", r"\1", s)
 
 
+_MONTHS = [
+    "january",
+    "february",
+    "march",
+    "april",
+    "may",
+    "june",
+    "july",
+    "august",
+    "september",
+    "october",
+    "november",
+    "december",
+]
+_MONTH_ABBR = [m[:3] for m in _MONTHS]
+
+
+def _repair_month(s: str) -> str:
+    """OCR-damaged month names ('Octobcr', 'Ncv') -> the closest real month, only when unambiguous."""
+
+    def fix(m: re.Match) -> str:
+        w = m.group(0).lower()
+        if w in _MONTHS or w in _MONTH_ABBR:
+            return m.group(0)
+        pool = _MONTHS if len(w) > 3 else _MONTH_ABBR
+        best = get_close_matches(w, pool, n=2, cutoff=0.75)
+        if len(best) == 1 or (best and len(w) > 3):
+            return best[0].capitalize()
+        return m.group(0)
+
+    return re.sub(r"[A-Za-z]{3,9}", fix, s)
+
+
 def parse_date(raw: str | None) -> date | None:
     if not raw:
         return None
-    s = _repair_date_token(str(raw))
+    s = _repair_month(_repair_date_token(str(raw)))
+    s = re.sub(r"(?<=[/.-])(20) (\d{2})\b", r"\1\2", s)  # year split by OCR spacing: '01/11/20 26'
     for fmt in _DATE_FORMATS:
         try:
             return datetime.strptime(s, fmt).date()
@@ -119,7 +155,7 @@ def dates_in(text: str) -> list[date]:
     return out
 
 
-_TIME_PATTERN = re.compile(r"\b([0-9OolI]{1,2})[:.]([0-9OolIS]{2})\s*(AM|PM|am|pm|hrs)?")
+_TIME_PATTERN = re.compile(r"\b([0-9OolI]{1,2})[:.]([0-9OolIS] ?[0-9OolIS])\s*(AM|PM|am|pm|hrs)?")
 
 
 def parse_time(raw: str | None) -> time | None:
@@ -129,7 +165,7 @@ def parse_time(raw: str | None) -> time | None:
     if not m:
         return None
     try:
-        h, mi = int(fix_ocr_number(m.group(1))), int(fix_ocr_number(m.group(2)))
+        h, mi = int(fix_ocr_number(m.group(1))), int(fix_ocr_number(m.group(2).replace(" ", "")))
     except ValueError:
         return None
     suffix = (m.group(3) or "").lower()

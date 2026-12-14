@@ -1,0 +1,23 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [
+  "Rum"
+ ],
+ "bill_date": "2026-11-23",
+ "bill_date_quote": "N ov 23, 2026",
+ "bill_no": "INV-29655",
+ "bill_no_quote": "INV-29655",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "13:28",
+ "start_time_quote": "1:28 PM",
+ "total": 582.0,
+ "total_quote": "582.00",
+ "travel_class": null,
+ "vendor": "GREEN BOWL CAFE",
+ "vendor_quote": "GREEN BOWL CAFE"
+}

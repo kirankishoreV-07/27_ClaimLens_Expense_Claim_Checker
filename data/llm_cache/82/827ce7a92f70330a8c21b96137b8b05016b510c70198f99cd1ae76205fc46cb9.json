@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-28",
+ "bill_date_quote": "Arrival: 28.11.26",
+ "bill_no": "HTL-741218",
+ "bill_no_quote": "Folio No: HTL-741218",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": 2,
+ "pnr": null,
+ "room_tariff_per_night": 3550.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 7952.0,
+ "total_quote": "Net Payable                        INR 7952.00",
+ "travel_class": null,
+ "vendor": "PALMGROVE BUSINESS HOTEL",
+ "vendor_quote": "PALMGROVE BUSINESS HOTEL"
+}

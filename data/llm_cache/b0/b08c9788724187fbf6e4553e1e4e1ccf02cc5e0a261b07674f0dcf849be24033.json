@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-13",
+ "bill_date_quote": "Inv0ice Date 2026-11-13",
+ "bill_no": "INV/26/544720",
+ "bill_no_quote": "Invoice No INV/26/544720",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "33KJMPU3431U1Z3",
+ "nights": 4,
+ "pnr": null,
+ "room_tariff_per_night": 2950.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 13216.0,
+ "total_quote": "Total Amount                         13,216.O0",
+ "travel_class": null,
+ "vendor": "Grand Banyan Inn",
+ "vendor_quote": "Grand Banyan Inn - TAX INVOICE"
+}

@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-07",
+ "bill_date_quote": "Invoice Date 07-Nov-2026",
+ "bill_no": "INV/26/179682",
+ "bill_no_quote": "Invoice No INV/26/179682",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "27CQUTW0663F2ZY",
+ "nights": 1,
+ "pnr": null,
+ "room_tariff_per_night": 7250.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 8120.0,
+ "total_quote": "Grand Total                           8,120.00",
+ "travel_class": null,
+ "vendor": "Seashell Bay Hotel",
+ "vendor_quote": "Seashell Bay Hotel - TAX INVOICE"
+}

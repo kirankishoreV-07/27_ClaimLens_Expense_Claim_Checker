@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-02",
+ "bill_date_quote": "Date of Journey: 02/11/2026",
+ "bill_no": "TXN2419816544",
+ "bill_no_quote": "Transaction ID: TXN2419816544",
+ "category": "train",
+ "conflicting_totals": false,
+ "gstin": "07IDQCR0592C2ZV",
+ "nights": null,
+ "pnr": "9595705824",
+ "room_tariff_per_night": null,
+ "start_time": "12:15",
+ "start_time_quote": "Departure: 12:15",
+ "total": 3051.4,
+ "total_quote": "Amount Paid                   3,051.40/-",
+ "travel_class": "EC",
+ "vendor": "RailC0nnect e-Ticketing Services",
+ "vendor_quote": "RailC0nnect e-Ticketing Services - Electronic Reservation Slip"
+}

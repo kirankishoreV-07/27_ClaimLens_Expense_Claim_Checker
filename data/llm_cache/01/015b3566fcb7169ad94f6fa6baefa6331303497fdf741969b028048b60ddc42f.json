@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-17",
+ "bill_date_quote": "Date of Journey: 17-Oct-2026",
+ "bill_no": "TXN7454704524",
+ "bill_no_quote": "Transaction ID: TXN7454704524",
+ "category": "train",
+ "conflicting_totals": false,
+ "gstin": "07IDQCR0592C2ZV",
+ "nights": null,
+ "pnr": "4776690705",
+ "room_tariff_per_night": null,
+ "start_time": "23:30",
+ "start_time_quote": "Departure: 23:30",
+ "total": 478.7,
+ "total_quote": "Total Amount                  Rs. 47B.70",
+ "travel_class": "SL",
+ "vendor": "ReilConnect e-Ticketing Services",
+ "vendor_quote": "ReilConnect e-Ticketing Services - Electronic Reservation Slip"
+}

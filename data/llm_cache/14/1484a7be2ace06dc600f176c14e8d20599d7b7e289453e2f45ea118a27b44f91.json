@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-10",
+ "bill_date_quote": "Nov 10, 2026",
+ "bill_no": "FOL/675840",
+ "bill_no_quote": "FOL/675840",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "32IZNCB0503X2ZL",
+ "nights": 3,
+ "pnr": null,
+ "room_tariff_per_night": 2850.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 9576.0,
+ "total_quote": "INR 9576.00",
+ "travel_class": null,
+ "vendor": "GRAND BANYAN INN",
+ "vendor_quote": "GRAND BANYAN INN"
+}

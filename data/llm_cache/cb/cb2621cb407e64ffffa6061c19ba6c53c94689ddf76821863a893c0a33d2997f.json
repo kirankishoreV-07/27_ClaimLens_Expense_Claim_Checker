@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-08",
+ "bill_date_quote": "08-Oct-2026",
+ "bill_no": "FOL/860614",
+ "bill_no_quote": "FOL/860614",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "27GPTHN3819Y2ZO",
+ "nights": 2,
+ "pnr": null,
+ "room_tariff_per_night": 4000,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 8960,
+ "total_quote": "Nct Payable                            8,960/-",
+ "travel_class": null,
+ "vendor": "HOTEL LOTUS RESI DENCY",
+ "vendor_quote": "HOTEL LOTUS RESI DENCY"
+}

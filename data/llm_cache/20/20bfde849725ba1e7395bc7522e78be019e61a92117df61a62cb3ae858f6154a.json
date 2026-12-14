@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-26",
+ "bill_date_quote": "Date: 202 6-11-26",
+ "bill_no": "TRP405052",
+ "bill_no_quote": "Ride ID: TRP405052",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "36RARHW2572B2ZD",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "10:03",
+ "start_time_quote": "Pickup : Madhapur  (10:0 3 PM)",
+ "total": 284.0,
+ "total_quote": "T otal                         INR 284.00",
+ "travel_class": null,
+ "vendor": "Qulc kGo Taxi Services",
+ "vendor_quote": "Qulc kGo Taxi Services"
+}

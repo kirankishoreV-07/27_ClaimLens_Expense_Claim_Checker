@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-10",
+ "bill_date_quote": "Date: l0-Nov-2026",
+ "bill_no": "B396637",
+ "bill_no_quote": "Bill No: B396637",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "19NFDPY7283C3ZL",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "16:56",
+ "start_time_quote": "Tlme: 4:56 PM",
+ "total": 1200.0,
+ "total_quote": "NET AMOUNT                   INR 1200.00",
+ "travel_class": null,
+ "vendor": "GREEN BOWL CAFE",
+ "vendor_quote": "GREEN BOWL CAFE"
+}

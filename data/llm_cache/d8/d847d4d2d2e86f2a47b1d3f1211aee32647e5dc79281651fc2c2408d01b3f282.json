@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-16",
+ "bill_date_quote": "Trip on 16/10/2026",
+ "bill_no": "CRN392449",
+ "bill_no_quote": "Trip ID CRN392449",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "33PXNFA0597A1Z2",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "00:09",
+ "start_time_quote": "started 00:09",
+ "total": 191.0,
+ "total_quote": "TOTAL FARE                       \u20b9191.00",
+ "travel_class": null,
+ "vendor": "MetroCabs",
+ "vendor_quote": "Trip ID CRN392449"
+}

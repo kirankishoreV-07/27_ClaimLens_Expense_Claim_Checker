@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-02",
+ "bill_date_quote": "Date: 02.10.26",
+ "bill_no": "CRN375125",
+ "bill_no_quote": "Ride ID: CRN375125",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "33MKSTE5704H1ZO",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "13:05",
+ "start_time_quote": "Pickup : Peelamedu  (1:05 PM)",
+ "total": 531.0,
+ "total_quote": "TOTAL FARE                        531.00",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "ZipRide Mobility Pvt Ltd"
+}

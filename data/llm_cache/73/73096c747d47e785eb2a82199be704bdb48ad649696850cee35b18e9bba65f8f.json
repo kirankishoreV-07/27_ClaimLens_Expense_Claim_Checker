@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-26",
+ "bill_date_quote": "Date of Journey: 26 October 2026",
+ "bill_no": "TXN4248161183",
+ "bill_no_quote": "Transaction ID: TXN4248161183",
+ "category": "train",
+ "conflicting_totals": false,
+ "gstin": "07IDQCR0592C2ZV",
+ "nights": null,
+ "pnr": "2862176122",
+ "room_tariff_per_night": null,
+ "start_time": "22:00",
+ "start_time_quote": "Departure: 22:00",
+ "total": 1906.4,
+ "total_quote": "Ticket Fare                     1,871.00\nConvenience Fee (incl. GST)        35.40",
+ "travel_class": "2A",
+ "vendor": "RailConnect e-Ticketing Services",
+ "vendor_quote": "RailConnect e-Ticketing Services - Electronic Reservation Slip"
+}

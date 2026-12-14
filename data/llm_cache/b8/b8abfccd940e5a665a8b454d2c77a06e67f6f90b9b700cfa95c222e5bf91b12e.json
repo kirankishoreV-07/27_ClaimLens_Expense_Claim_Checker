@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-22",
+ "bill_date_quote": "Invoice Date 2026-10-22",
+ "bill_no": "HTL-679993",
+ "bill_no_quote": "Invoice No HTL-679993",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "07ZBVPQ8553G3Z5",
+ "nights": 2,
+ "pnr": null,
+ "room_tariff_per_night": 3450.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 7728.0,
+ "total_quote": "TOTAL                                Rs.7,728.00",
+ "travel_class": null,
+ "vendor": "Palmgrove Business Hotel",
+ "vendor_quote": "Palmgrove Business Hotel - TAX INVOICE"
+}

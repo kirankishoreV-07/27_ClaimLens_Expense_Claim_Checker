@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-11-23",
+ "bill_date_quote": "Trip on 23 November 2026",
+ "bill_no": "RID-858171",
+ "bill_no_quote": "Trip ID RID-858171",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "17:01",
+ "start_time_quote": "started 17:01",
+ "total": 612,
+ "total_quote": "Amount charged                     612/-",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "Trip ID RID-858171"
+}

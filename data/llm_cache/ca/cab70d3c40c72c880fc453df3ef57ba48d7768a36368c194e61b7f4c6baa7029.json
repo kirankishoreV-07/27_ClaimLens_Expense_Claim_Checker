@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-29",
+ "bill_date_quote": "Dafe: 29/10/2026",
+ "bill_no": "INV-608379",
+ "bill_no_quote": "Bill No: INV-608379",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "14:21",
+ "start_time_quote": "Time: 2:21 PM",
+ "total": 923.0,
+ "total_quote": "TOTAL                         Rs. 923.O0",
+ "travel_class": null,
+ "vendor": "Biryani Junction",
+ "vendor_quote": "BIRYANI JUNCTION"
+}

@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-06",
+ "bill_date_quote": "Oct 06, 2026",
+ "bill_no": "TRP110062",
+ "bill_no_quote": "Trip ID TRP110062",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "33WBUHS6700E3ZC",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "21:54",
+ "start_time_quote": "started 21:54",
+ "total": 370,
+ "total_quote": "TOTAL FARE                          370/-",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "Trip on Oct 06, 2026, started 21:54"
+}

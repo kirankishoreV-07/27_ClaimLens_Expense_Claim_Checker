@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-13",
+ "bill_date_quote": "Date: 13 October 2026",
+ "bill_no": "TRP629810",
+ "bill_no_quote": "Ride ID: TRP629810",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "29SYYCY1688X3ZE",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "10:52",
+ "start_time_quote": "Pickup : KSR Bengaluru City Rly Stn  (10:52)",
+ "total": 691.0,
+ "total_quote": "Trip total                        691.00",
+ "travel_class": null,
+ "vendor": "QuickGo Taxi Services",
+ "vendor_quote": "Quic kGo Taxi Services"
+}

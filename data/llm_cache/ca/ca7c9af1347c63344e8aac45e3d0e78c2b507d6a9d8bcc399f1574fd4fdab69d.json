@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-23",
+ "bill_date_quote": "Date: 23-Nov-2026",
+ "bill_no": "RID-962666",
+ "bill_no_quote": "Ride ID: RID-962666",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "11:31",
+ "start_time_quote": "Pickup : Anna Nagar 2nd Ave  (11:31)",
+ "total": 346.0,
+ "total_quote": "Trip total                       Rs.346.00",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "ZipRide Mobility Pvt Ltd"
+}

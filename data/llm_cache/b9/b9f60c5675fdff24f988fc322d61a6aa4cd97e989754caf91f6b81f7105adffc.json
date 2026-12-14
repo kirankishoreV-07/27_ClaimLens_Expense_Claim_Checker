@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-06",
+ "bill_date_quote": "Dete of Jo urney: 06-Nov-2026",
+ "bill_no": "TXN4446599171",
+ "bill_no_quote": "Txn: TXN4446599171",
+ "category": "train",
+ "conflicting_totals": true,
+ "gstin": "07IDQCR0592C2ZV",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": null,
+ "total_quote": "Total Amount                     \u20b9S40.40",
+ "travel_class": "SL",
+ "vendor": "RailConnect e-Ticketing Services",
+ "vendor_quote": "RailConnect e-Ticketing Services - Electronic Reservation Slip"
+}

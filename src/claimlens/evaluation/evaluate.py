@@ -80,5 +80,6 @@ def evaluate(split: str) -> dict:
         )
     print("\n".join(lines))
     out = ROOT / "predictions" / f"metrics_{split}.json"
+    out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
     return results

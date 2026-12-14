@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": null,
+ "bill_date_quote": null,
+ "bill_no": "TRP503886",
+ "bill_no_quote": "Trip ID TRP503886",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 473.0,
+ "total_quote": "Amount charged                Rs. 473.00",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "From: receipts@zipride.example\nSubjcct: Your trip receipt from ZipRide Mobility Pvt Ltd"
+}

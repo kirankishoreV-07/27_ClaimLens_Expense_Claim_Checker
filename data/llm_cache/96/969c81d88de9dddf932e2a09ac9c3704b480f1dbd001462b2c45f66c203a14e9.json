@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-14",
+ "bill_date_quote": "Date: 14 November 2026",
+ "bill_no": "INV-521997",
+ "bill_no_quote": "Bill No: INV-521997",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "33RGRCZ0371M3ZX",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "15:01",
+ "start_time_quote": "Time: 15:01",
+ "total": 627.0,
+ "total_quote": "Amount Payablc                INR 627.00",
+ "travel_class": null,
+ "vendor": "Monsoon Kitchen",
+ "vendor_quote": "MONSOON KITCHEN"
+}

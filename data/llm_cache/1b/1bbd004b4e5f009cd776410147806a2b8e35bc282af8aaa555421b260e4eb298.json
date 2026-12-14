@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-17",
+ "bill_date_quote": "Date: 2026-10-17",
+ "bill_no": "TRP572887",
+ "bill_no_quote": "Ride ID: TRP572887",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "23:57",
+ "start_time_quote": "Pickup : MG Road Kochi  (23:57)",
+ "total": 239.0,
+ "total_quote": "Total                         Rs. 239.00",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "ZipRide Mobility Pvt Ltd"
+}

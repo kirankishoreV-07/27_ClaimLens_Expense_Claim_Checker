@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-23",
+ "bill_date_quote": "Date: 23-Nov-2026",
+ "bill_no": "B974168",
+ "bill_no_quote": "Bill No: B974168",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "32LRGFE4402T2ZZ",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "16:35",
+ "start_time_quote": "Time: 4:35 PM",
+ "total": 665,
+ "total_quote": "NET AMOUNT                         665/-",
+ "travel_class": null,
+ "vendor": "LITTLE IDLI CO.",
+ "vendor_quote": "LITTLE IDLI CO.             "
+}

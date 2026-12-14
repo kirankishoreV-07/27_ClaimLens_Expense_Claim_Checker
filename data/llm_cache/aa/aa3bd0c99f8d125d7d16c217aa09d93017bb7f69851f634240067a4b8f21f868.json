@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-24",
+ "bill_date_quote": "Date: 2026-10-24",
+ "bill_no": "TRP485775",
+ "bill_no_quote": "Ride ID: TRP485775",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "16:17",
+ "start_time_quote": "Pickup : Rajiv Gandhi Intl Airport  (4:17 PM)",
+ "total": 451.0,
+ "total_quote": "Total                             451.00",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "ZipRide Mobility Pvt Ltd"
+}

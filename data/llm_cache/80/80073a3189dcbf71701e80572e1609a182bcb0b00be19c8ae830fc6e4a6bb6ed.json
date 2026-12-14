@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-22",
+ "bill_date_quote": "Oct 22, 2026",
+ "bill_no": "TKN230843",
+ "bill_no_quote": "Bill#TKN230843",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "20:56",
+ "start_time_quote": "20.56 hrs",
+ "total": 721.0,
+ "total_quote": "NET AMOUNT                    INR 721.00",
+ "travel_class": null,
+ "vendor": "Annapoorna Bhavan",
+ "vendor_quote": "Annapoorna Bhavan"
+}

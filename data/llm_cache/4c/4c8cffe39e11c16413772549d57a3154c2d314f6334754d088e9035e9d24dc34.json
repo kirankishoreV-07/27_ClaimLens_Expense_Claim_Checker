@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-02",
+ "bill_date_quote": "2O26-10-02",
+ "bill_no": "CRN713675",
+ "bill_no_quote": "Trip ID CRN713675",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "13:13",
+ "start_time_quote": "started 1:13 PM",
+ "total": 230.0,
+ "total_quote": "TO TAL FARE                    Rs. 230.0O",
+ "travel_class": null,
+ "vendor": "MetroCabs",
+ "vendor_quote": "Trip on 2O26-10-02, started 1:13 PM\nTrip ID CRN713675\nB enjara Hills Rd 12  -->  Madhapur"
+}

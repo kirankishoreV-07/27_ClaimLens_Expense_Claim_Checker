@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-21",
+ "bill_date_quote": "21/10/2026",
+ "bill_no": "FOL/990305",
+ "bill_no_quote": "FOL/990305",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "19LCSPU6378I1Z5",
+ "nights": 1,
+ "pnr": null,
+ "room_tariff_per_night": 6800.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 7616.0,
+ "total_quote": "INR 7616.00",
+ "travel_class": null,
+ "vendor": "PALMGROVE BUSINESS HOTEL",
+ "vendor_quote": "PALMGROVE BUSINESS HOTEL"
+}

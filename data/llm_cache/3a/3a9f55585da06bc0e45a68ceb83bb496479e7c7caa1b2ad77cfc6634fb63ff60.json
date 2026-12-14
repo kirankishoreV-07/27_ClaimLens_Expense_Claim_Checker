@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-22",
+ "bill_date_quote": "Invoice Date Oct 22, 2026",
+ "bill_no": "FOL/549410",
+ "bill_no_quote": "Invoice No FOL/549410",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "36VNXFZ4042S2ZL",
+ "nights": 1,
+ "pnr": null,
+ "room_tariff_per_night": 4700.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 5264.0,
+ "total_quote": "Net Payable                        INR 5264.00",
+ "travel_class": null,
+ "vendor": "Hotel Silver Oak",
+ "vendor_quote": "Hotel Silver Oak - TAX INVOICE"
+}

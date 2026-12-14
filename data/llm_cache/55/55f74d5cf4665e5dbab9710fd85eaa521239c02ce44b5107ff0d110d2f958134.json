@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-11-17",
+ "bill_date_quote": "17-Nov-2026",
+ "bill_no": "RID-827027",
+ "bill_no_quote": "RID-827027",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "33LOPCZ2002U3ZK",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 274.0,
+ "total_quote": "Rs. 274.00",
+ "travel_class": null,
+ "vendor": "CityHop Rides",
+ "vendor_quote": "CityHop Rides"
+}

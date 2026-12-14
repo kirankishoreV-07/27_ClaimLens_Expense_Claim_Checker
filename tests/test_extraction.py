@@ -151,3 +151,79 @@ def test_llm_failure_falls_back_to_regex_and_flags_review(fake):
     llm.set_provider(llm.FakeProvider({}))  # no canned answer -> LLMError
     e = extract_bill(BILL, mode="llm")
     assert e.source == "regex(fallback)" and e.flags == ["llm_unavailable"]
+
+
+# ---- OCR robustness and verification rules added during dev error analysis (docs/evaluation.md)
+@pytest.mark.parametrize(
+    "raw,val",
+    [
+        ("01 Octobcr 2026", date(2026, 10, 1)),
+        ("l0-Nov-2026", date(2026, 11, 10)),
+        ("01/11/20 26", date(2026, 11, 1)),
+        ("2O26-11-07", date(2026, 11, 7)),
+    ],
+)
+def test_ocr_damaged_dates(raw, val):
+    assert parse_date(raw) == val
+
+
+def test_spaced_minutes():
+    assert parse_time("(10:0 3 PM)") == time(22, 3)
+
+
+@pytest.mark.parametrize(
+    "text,expected",
+    [
+        ("Kempegowda Intl Airport T2", True),
+        ("Lower Parel Station Rd", False),
+        ("Edappally Junction", False),
+        ("Ernakulam Junctlon Railway Station", True),
+        ("Rajiv Chowk Metro Station", False),
+        ("Kempegowda Intl Alrport", True),
+    ],
+)
+def test_airport_or_station_keyword(text, expected):
+    from claimlens.extraction.regex_parser import mentions_airport_or_station
+
+    assert mentions_airport_or_station(text) is expected
+
+
+HOTEL = """GRAND TEST INN
+Folio No: F-100
+Arrival: 27 October 2026   Departure: 28 October 2026
+Room Tariff / night   2150.00
+TOTAL   2408.00"""
+
+
+def test_hotel_arrival_date_is_replaced_by_checkout(fake):
+    llm.set_provider(
+        llm.FakeProvider(
+            {
+                "GRAND TEST INN": {
+                    **GOOD,
+                    "category": "hotel",
+                    "vendor": "Grand Test Inn",
+                    "bill_no": "F-100",
+                    "bill_date": "2026-10-27",
+                    "bill_date_quote": "Arrival: 27 October 2026",
+                    "total": 2408,
+                    "gstin": None,
+                    "room_tariff_per_night": 2150,
+                    "nights": 1,
+                }
+            }
+        )
+    )
+    e = extract_bill(HOTEL, mode="llm")
+    assert e.fields.bill_date == date(2026, 10, 28)
+
+
+def test_total_recovered_from_quote_when_number_left_null(fake):
+    fake({**GOOD, "total": None, "total_quote": "GRAND TOTAL Rs. 294.00"})
+    assert extract_bill(BILL, mode="llm").fields.total == Decimal("294.00")
+
+
+def test_llm_airport_claim_on_a_road_name_is_rejected(fake):
+    bill = BILL.replace("Veg Thali", "Lower Parel Station Rd --> Powai\nVeg Thali")
+    fake({**GOOD, "category": "cab", "airport_or_station": True})
+    assert extract_bill(bill, mode="llm").fields.airport_or_station is False

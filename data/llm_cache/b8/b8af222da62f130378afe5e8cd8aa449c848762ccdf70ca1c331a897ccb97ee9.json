@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-12",
+ "bill_date_quote": "Arrival: l2-Nov-2026",
+ "bill_no": "INV/26/457414",
+ "bill_no_quote": "Folio No: INV/26/457414",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": 2,
+ "pnr": null,
+ "room_tariff_per_night": 2800.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 6272.0,
+ "total_quote": "TOTAL                                   6272.00",
+ "travel_class": null,
+ "vendor": "SEASHELL BAY HOTEL",
+ "vendor_quote": "SEASHELL BAY HOTEL"
+}

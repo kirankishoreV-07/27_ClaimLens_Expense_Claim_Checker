@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-20",
+ "bill_date_quote": "Date: 20-Oct-2026",
+ "bill_no": "TRP530930",
+ "bill_no_quote": "Ride ID: TRP530930",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "15:27",
+ "start_time_quote": "Pickup : IGI Airport T3  (3:27 PM)",
+ "total": 618.0,
+ "total_quote": "Total                             618.00",
+ "travel_class": null,
+ "vendor": "QuickGo Taxi Services",
+ "vendor_quote": "QuickGo Taxi Services"
+}

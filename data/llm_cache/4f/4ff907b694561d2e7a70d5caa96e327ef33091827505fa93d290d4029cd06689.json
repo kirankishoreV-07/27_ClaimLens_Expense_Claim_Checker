@@ -1,0 +1,23 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [
+  "Whisky"
+ ],
+ "bill_date": "2026-11-14",
+ "bill_date_quote": "14/11/2026",
+ "bill_no": "TKN298281",
+ "bill_no_quote": "Bill#TKN298281",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 458,
+ "total_quote": "Amount Payable                     458/-",
+ "travel_class": null,
+ "vendor": "Biryani Junction",
+ "vendor_quote": "Biryani Junction"
+}

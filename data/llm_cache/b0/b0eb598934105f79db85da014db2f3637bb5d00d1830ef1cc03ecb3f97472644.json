@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-25",
+ "bill_date_quote": "Datc: 25 November 2026",
+ "bill_no": null,
+ "bill_no_quote": null,
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "27CRCPJ4972B2ZV",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": null,
+ "total_quote": "NET AMOUNT                         63O/-",
+ "travel_class": null,
+ "vendor": "GREEN BOWL CAFE",
+ "vendor_quote": "GREEN BOWL CAFE"
+}

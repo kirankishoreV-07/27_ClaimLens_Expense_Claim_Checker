@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-06",
+ "bill_date_quote": "Invoice Date 0B.11.26",
+ "bill_no": "INV/26/932298",
+ "bill_no_quote": "Invoice No INV/26/932298",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "27IBZFH6219V3ZO",
+ "nights": 2,
+ "pnr": null,
+ "room_tariff_per_night": 9900,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 23364,
+ "total_quote": "Total Amount                          23,364/-",
+ "travel_class": null,
+ "vendor": "The Teakwood Suites",
+ "vendor_quote": "The Teakwood Suites - TAX INVOICE"
+}
