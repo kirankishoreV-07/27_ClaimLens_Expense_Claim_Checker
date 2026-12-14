@@ -49,7 +49,8 @@ reimbursable. A meal bill with any alcohol item is **rejected**. The employee ma
 
 **R4.1 When cabs are allowed.** Local cab rides are reimbursed only if the ride **starts between 21:00 and
 05:59**, or the pickup or drop location is an **airport or railway station**. Other cab rides are **rejected**.
-A cab bill that meets this rule is approved under it.
+A cab bill that meets this rule is approved under it. Only airports and railway stations count:
+metro stations, bus stands and roads named after a station (e.g. "Station Rd") do not.
 
 **R4.2 Ride time required.** If a cab bill shows **no pickup time** and is **not** an airport/railway trip,
 R4.1 cannot be checked, and the claim needs **more information** (the trip receipt showing the time).

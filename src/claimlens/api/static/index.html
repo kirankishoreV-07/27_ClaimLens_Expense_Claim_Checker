@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimLens — reviewer console</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e3e1dc;
+    --approve: #1f7a4d; --approve-bg: #e6f3ec; --reject: #b3261e; --reject-bg: #fbe9e7;
+    --info: #8a5a00; --info-bg: #fdf3dc; --accent: #23466e; --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.5 -apple-system, "Segoe UI", Inter, sans-serif; color: var(--ink); background: var(--bg); }
+  header { display: flex; align-items: baseline; gap: 16px; padding: 18px 28px; border-bottom: 1px solid var(--line); background: var(--panel); }
+  header h1 { font-size: 18px; margin: 0; letter-spacing: -0.01em; }
+  header .tag { color: var(--muted); }
+  header .meta { margin-left: auto; font: 12px var(--mono); color: var(--muted); }
+  nav { display: flex; gap: 4px; padding: 0 28px; background: var(--panel); border-bottom: 1px solid var(--line); }
+  nav button { border: 0; background: none; padding: 10px 14px; font: inherit; color: var(--muted); cursor: pointer; border-bottom: 2px solid transparent; }
+  nav button.on { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+  main { padding: 24px 28px; max-width: 1280px; margin: 0 auto; }
+  .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 20px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px; }
+  .panel h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 0 0 12px; }
+  label { display: block; font-size: 12px; color: var(--muted); margin: 8px 0 3px; }
+  input, select, textarea { width: 100%; font: inherit; padding: 7px 9px; border: 1px solid var(--line); border-radius: 5px; background: #fff; }
+  textarea { font: 12px/1.45 var(--mono); min-height: 260px; resize: vertical; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+  .btn { border: 0; background: var(--accent); color: #fff; padding: 9px 16px; border-radius: 5px; font: inherit; font-weight: 600; cursor: pointer; }
+  .btn.ghost { background: none; color: var(--accent); border: 1px solid var(--line); font-weight: 500; }
+  .btn:disabled { opacity: .5; cursor: wait; }
+  .actions { display: flex; gap: 8px; margin-top: 14px; align-items: center; }
+  .verdict { border-radius: 8px; padding: 16px 18px; margin-bottom: 14px; }
+  .verdict.approve { background: var(--approve-bg); color: var(--approve); }
+  .verdict.reject { background: var(--reject-bg); color: var(--reject); }
+  .verdict.needs_more_info { background: var(--info-bg); color: var(--info); }
+  .verdict .big { font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; }
+  .verdict .rule { font: 600 13px var(--mono); margin-left: 8px; }
+  .verdict p { color: var(--ink); margin: 6px 0 0; }
+  .pill { display: inline-block; font: 11px var(--mono); padding: 2px 8px; border-radius: 99px; background: #eceae5; color: var(--ink); margin: 2px 4px 2px 0; }
+  .pill.warn { background: var(--info-bg); color: var(--info); }
+  .pill.auto { background: var(--approve-bg); color: var(--approve); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; font-weight: 600; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  td { padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td.mono, .mono { font-family: var(--mono); font-size: 12px; }
+  .pass { color: var(--approve); } .fail { color: var(--reject); font-weight: 600; }
+  .ev { font: 12px var(--mono); background: #f3f2ee; padding: 1px 5px; border-radius: 3px; }
+  .muted { color: var(--muted); }
+  .err { color: var(--reject); margin-top: 8px; }
+  .hidden { display: none; }
+  .kpis { display: flex; gap: 12px; margin-bottom: 16px; }
+  .kpi { flex: 1; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+  .kpi b { display: block; font-size: 22px; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>ClaimLens</h1><span class="tag">Expense claims, decided by policy, confirmed by people</span>
+  <span class="meta" id="ver">…</span>
+</header>
+<nav>
+  <button class="on" data-tab="submit">Decide a claim</button>
+  <button data-tab="queue">Review queue <span id="qcount" class="pill">0</span></button>
+  <button data-tab="claims">All claims</button>
+  <button data-tab="policy">Policy</button>
+</nav>
+<main>
+  <!-- submit -->
+  <section id="tab-submit" class="grid">
+    <div class="panel">
+      <h2>Claim</h2>
+      <label>Load a sample claim (dev split)</label>
+      <select id="sample"><option value="">— choose —</option></select>
+      <div class="row">
+        <div><label>Claim ID</label><input id="f_claim_id"></div>
+        <div><label>Employee ID</label><input id="f_employee_id" placeholder="EMP-1001"></div>
+      </div>
+      <label>Trip purpose</label><input id="f_trip_purpose">
+      <div class="row3">
+        <div><label>Trip start</label><input id="f_trip_start" type="date"></div>
+        <div><label>Trip end</label><input id="f_trip_end" type="date"></div>
+        <div><label>Submitted on</label><input id="f_submitted_on" type="date"></div>
+      </div>
+      <div class="row">
+        <div><label>Amount claimed (Rs)</label><input id="f_amount_claimed" type="number" step="0.01"></div>
+        <div><label>Prior approval ref (hotels &gt; Rs 4,000)</label><input id="f_prior_approval_ref"></div>
+      </div>
+      <label>Bill text (or upload a .txt / .pdf)</label>
+      <textarea id="f_bill_text" spellcheck="false"></textarea>
+      <input id="f_file" type="file" accept=".txt,.pdf" style="margin-top:6px">
+      <div class="actions">
+        <button class="btn" id="go">Decide</button>
+        <span class="muted" id="busy"></span>
+      </div>
+      <div class="err" id="err"></div>
+    </div>
+    <div class="panel" id="result"><h2>Decision</h2><p class="muted">Submit a claim to see the decision, the rule it rests on, the evidence read from the bill, and every check the engine ran.</p></div>
+  </section>
+
+  <!-- queue -->
+  <section id="tab-queue" class="hidden">
+    <div class="panel">
+      <h2>Claims waiting for a person</h2>
+      <p class="muted" style="margin-top:-6px">The engine proposes a decision; these claims carry a verification flag (a value it could not confirm on the bill, or two readings that disagree), so a reviewer confirms or overrides.</p>
+      <table id="qtable"><thead><tr><th>Claim</th><th>Employee</th><th>Proposed</th><th>Why it needs you</th><th>Resolve</th></tr></thead><tbody></tbody></table>
+    </div>
+  </section>
+
+  <!-- claims -->
+  <section id="tab-claims" class="hidden">
+    <div class="kpis" id="kpis"></div>
+    <div class="panel">
+      <h2>Recent claims</h2>
+      <table id="ctable"><thead><tr><th>Claim</th><th>Employee</th><th>Amount</th><th>Decision</th><th>Rule</th><th>Route</th><th>Reason</th></tr></thead><tbody></tbody></table>
+    </div>
+  </section>
+
+  <!-- policy -->
+  <section id="tab-policy" class="hidden">
+    <div class="panel">
+      <h2>Search the policy</h2>
+      <div class="actions" style="margin-top:0"><input id="pq" placeholder="e.g. late night cab, alcohol, GST"><button class="btn" id="psearch">Search</button></div>
+      <table id="ptable" style="margin-top:12px"><thead><tr><th>Rule</th><th>Title</th><th>Text</th></tr></thead><tbody></tbody></table>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const FIELDS = ["claim_id","employee_id","trip_purpose","trip_start","trip_end","submitted_on","amount_claimed","prior_approval_ref"];
+const LABEL = {approve: "Approve", reject: "Reject", needs_more_info: "Needs more info"};
+let samples = [];
+
+async function api(path, opts) {
+  const r = await fetch(path, opts);
+  const body = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(typeof body.detail === "string" ? body.detail : JSON.stringify(body.detail || body));
+  return body;
+}
+
+document.querySelectorAll("nav button").forEach((b) => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach((x) => x.classList.toggle("on", x === b));
+  document.querySelectorAll("main > section").forEach((s) => s.classList.add("hidden"));
+  $("#tab-" + b.dataset.tab).classList.remove("hidden");
+  ({queue: loadQueue, claims: loadClaims, policy: () => {}, submit: () => {}})[b.dataset.tab]();
+});
+
+async function init() {
+  try {
+    const v = await api("/version");
+    $("#ver").textContent = `policy v${v.policy_version} · engine ${v.engine_version} · ${v.model} · ${v.commit_sha.slice(0, 7)}`;
+  } catch (e) { $("#ver").textContent = "API unreachable"; }
+  samples = await api("/samples").catch(() => []);
+  $("#sample").innerHTML += samples.map((s, i) =>
+    `<option value="${i}">${esc(s.form.claim_id)} · ${esc(s.form.category)} · Rs ${esc(s.form.amount_claimed)}</option>`).join("");
+  loadQueue();
+}
+
+$("#sample").onchange = (e) => {
+  const s = samples[e.target.value]; if (!s) return;
+  FIELDS.forEach((k) => $("#f_" + k).value = s.form[k] ?? "");
+  $("#f_claim_id").value = s.form.claim_id + "-DEMO-" + Date.now().toString(36).slice(-4).toUpperCase();
+  $("#f_bill_text").value = s.bill_text; $("#f_file").value = "";
+};
+
+$("#go").onclick = async () => {
+  $("#err").textContent = ""; $("#go").disabled = true; $("#busy").textContent = "Reading the bill and checking the policy…";
+  const form = {}; FIELDS.forEach((k) => { const v = $("#f_" + k).value.trim(); form[k] = v === "" ? null : v; });
+  try {
+    let res;
+    const file = $("#f_file").files[0];
+    if (file) {
+      const fd = new FormData(); fd.append("form_json", JSON.stringify(form)); fd.append("bill", file);
+      res = await api("/claims/upload", {method: "POST", body: fd});
+    } else {
+      res = await api("/claims", {method: "POST", headers: {"Content-Type": "application/json"},
+                                  body: JSON.stringify({...form, bill_text: $("#f_bill_text").value})});
+    }
+    renderResult(res); loadQueue();
+  } catch (e) { $("#err").textContent = e.message; }
+  finally { $("#go").disabled = false; $("#busy").textContent = ""; }
+};
+
+function renderResult(r) {
+  const f = r.extraction.fields, ev = r.extraction.evidence || {};
+  const rows = [["Category", f.category], ["Vendor", f.vendor, ev.vendor], ["Bill no", f.bill_no, ev.bill_no],
+    ["Bill date", f.bill_date, ev.bill_date], ["Total", f.total ?? (f.conflicting_totals ? "two different totals" : null), ev.total],
+    ["Start time", f.start_time, ev.start_time], ["GSTIN", f.gstin ? `${f.gstin} (${r.extraction.gstin_valid ? "checksum ok" : "checksum fails"})` : null],
+    ["Alcohol", (f.alcohol_items || []).join(", ") || null], ["Airport/railway", f.category === "cab" ? (f.airport_or_station ? "yes" : "no") : null],
+    ["Tariff/night", f.room_tariff_per_night], ["Nights", f.nights], ["Class", f.travel_class], ["PNR", f.pnr]]
+    .filter((x) => x[1] !== null && x[1] !== undefined && x[1] !== "");
+  const flags = r.extraction.flags || [];
+  $("#result").innerHTML = `<h2>Decision · ${esc(r.claim_id)}</h2>
+    <div class="verdict ${r.decision}"><span class="big">${LABEL[r.decision]}</span><span class="rule">${esc(r.rule_id)}</span>
+      <p>${esc(r.reason)}</p><p class="muted"><b>Next step:</b> ${esc(r.next_action)}</p></div>
+    <p>${r.route === "auto" ? '<span class="pill auto">decided automatically</span>' : '<span class="pill warn">sent to a reviewer</span>'}
+       ${(r.review_reasons || []).map((x) => `<span class="pill warn">${esc(x)}</span>`).join("")}
+       <span class="pill">${esc(r.model)}</span></p>
+    <h2 style="margin-top:18px">What was read from the bill</h2>
+    <table><tbody>${rows.map(([k, v, q]) => `<tr><td class="muted">${k}</td><td><b>${esc(v)}</b>${q ? ` <span class="ev" title="evidence quote">“${esc(q)}”</span>` : ""}</td></tr>`).join("")}</tbody></table>
+    ${flags.length ? `<p style="margin-top:8px">${flags.map((x) => `<span class="pill">${esc(x)}</span>`).join("")}</p>` : ""}
+    <h2 style="margin-top:18px">Checks, in policy order</h2>
+    <table><tbody>${r.trace.map((t) => `<tr><td class="mono">${esc(t.rule)}</td><td class="${t.result}">${t.result}</td><td class="muted">${esc(t.detail)}</td></tr>`).join("")}</tbody></table>`;
+}
+
+async function loadQueue() {
+  const q = await api("/review-queue").catch(() => []);
+  $("#qcount").textContent = q.length;
+  $("#qtable tbody").innerHTML = q.length ? q.map((c) => `<tr>
+    <td class="mono">${esc(c.claim_id)}</td><td class="mono">${esc(c.employee_id)}</td>
+    <td><b>${LABEL[c.proposed_decision]}</b> <span class="mono">${esc(c.proposed_rule)}</span><br><span class="muted">${esc(c.reason)}</span></td>
+    <td>${(c.review_reasons || []).map((x) => `<span class="pill warn">${esc(x)}</span>`).join("")}</td>
+    <td style="white-space:nowrap"><button class="btn ghost" data-ok="${esc(c.claim_id)}" data-d="${c.proposed_decision}" data-r="${esc(c.proposed_rule)}">Confirm</button>
+        <button class="btn ghost" data-view="${esc(c.claim_id)}">Open</button></td></tr>`).join("")
+    : `<tr><td colspan="5" class="muted">Nothing waiting. Every decided claim passed verification.</td></tr>`;
+  document.querySelectorAll("[data-ok]").forEach((b) => b.onclick = async () => {
+    const reviewer = prompt("Your name (recorded in the audit log)"); if (!reviewer) return;
+    const note = prompt("One-line note", "Checked the bill; proposed decision is correct.") || "confirmed";
+    try { await api(`/review-queue/${encodeURIComponent(b.dataset.ok)}/resolve`, {method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({decision: b.dataset.d, rule_id: b.dataset.r, reviewer, note})}); loadQueue(); }
+    catch (e) { alert(e.message); }
+  });
+  document.querySelectorAll("[data-view]").forEach((b) => b.onclick = () => openClaim(b.dataset.view));
+}
+
+async function openClaim(id) {
+  const c = await api(`/claims/${encodeURIComponent(id)}`);
+  const d = c.decisions[c.decisions.length - 1], a = c.audit.find((x) => x.event === "decided");
+  document.querySelector('nav button[data-tab="submit"]').click();
+  renderResult({claim_id: id, ...d, trace: (a && a.detail.trace) || [], extraction: c.claim.extraction});
+  $("#f_bill_text").value = c.claim.bill_text;
+}
+
+async function loadClaims() {
+  const [rows, stats] = await Promise.all([api("/claims?limit=200").catch(() => []), api("/stats").catch(() => [])]);
+  const tot = (pred) => stats.filter(pred).reduce((s, x) => s + x.n, 0);
+  const all = tot(() => true);
+  $("#kpis").innerHTML = [["Claims", all], ["Approved", tot((x) => x.decision === "approve")], ["Rejected", tot((x) => x.decision === "reject")],
+    ["Needs more info", tot((x) => x.decision === "needs_more_info")], ["Decided automatically", all ? Math.round(100 * tot((x) => x.route === "auto") / all) + "%" : "–"]]
+    .map(([k, v]) => `<div class="kpi"><span class="muted">${k}</span><b>${v}</b></div>`).join("");
+  $("#ctable tbody").innerHTML = rows.map((c) => `<tr data-id="${esc(c.claim_id)}" style="cursor:pointer">
+    <td class="mono">${esc(c.claim_id)}</td><td class="mono">${esc(c.employee_id)}</td><td>Rs ${esc(c.amount_claimed)}</td>
+    <td><b>${LABEL[c.decision] || "–"}</b></td><td class="mono">${esc(c.rule_id)}</td>
+    <td>${c.route === "auto" ? '<span class="pill auto">auto</span>' : '<span class="pill warn">review</span>'}</td><td class="muted">${esc(c.reason)}</td></tr>`).join("");
+  document.querySelectorAll("#ctable tr[data-id]").forEach((tr) => tr.onclick = () => openClaim(tr.dataset.id));
+}
+
+$("#psearch").onclick = async () => {
+  const q = $("#pq").value.trim(); if (q.length < 2) return;
+  const rows = await api(`/policy/search?q=${encodeURIComponent(q)}&limit=5`).catch((e) => { alert(e.message); return []; });
+  $("#ptable tbody").innerHTML = rows.map((r) => `<tr><td class="mono">${esc(r.rule_id)}</td><td><b>${esc(r.title)}</b></td><td>${esc(r.body)}</td></tr>`).join("")
+    || `<tr><td colspan="3" class="muted">No rule matches.</td></tr>`;
+};
+$("#pq").onkeydown = (e) => { if (e.key === "Enter") $("#psearch").click(); };
+init();
+</script>
+</body>
+</html>
