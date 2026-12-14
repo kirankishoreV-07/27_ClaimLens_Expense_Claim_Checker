@@ -218,7 +218,11 @@ def call_json(
     if use_cache and path.exists():
         return json.loads(path.read_text(encoding="utf-8")), provider.name
     t0 = time.perf_counter()
-    out = provider.extract_json(system, user, schema)
+    try:
+        out = provider.extract_json(system, user, schema)
+    except LLMError as exc:  # one repair retry, then the caller falls back / routes to review
+        log.warning("llm %s %s failed once (%s); retrying", provider.name, tag, exc)
+        out = provider.extract_json(system, user + "\n\nReturn ONLY valid JSON matching the schema.", schema)
     log.info("llm %s %s in %.1fs", provider.name, tag, time.perf_counter() - t0)
     if use_cache and not provider.name.startswith("fake"):
         path.parent.mkdir(parents=True, exist_ok=True)

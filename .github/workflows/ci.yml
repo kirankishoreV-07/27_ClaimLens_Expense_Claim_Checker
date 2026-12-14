@@ -1,0 +1,38 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: claimlens
+          POSTGRES_PASSWORD: ci-only-password
+          POSTGRES_DB: claimlens
+        ports: ["5433:5432"]
+        options: >-
+          --health-cmd "pg_isready -U claimlens" --health-interval 3s --health-timeout 3s --health-retries 20
+    env:
+      DATABASE_URL: postgresql://claimlens:ci-only-password@localhost:5433/claimlens
+      LLM_PROVIDER: ollama   # no Ollama in CI: committed cache answers known bills, others fall back to regex
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.15"
+      - run: uv sync --frozen
+      - run: uv run ruff check src tests datagen
+      - run: uv run ruff format --check src tests datagen
+      - run: uv run claimlens setup
+      - run: uv run pytest -q
+      - name: Re-score committed predictions (no LLM needed)
+        run: uv run claimlens evaluate --split dev
+      - name: Reproduce ClaimLens dev predictions from the committed LLM cache
+        run: |
+          uv run claimlens predict --split dev --system claimlens
+          git diff --exit-code predictions/claimlens_dev.csv

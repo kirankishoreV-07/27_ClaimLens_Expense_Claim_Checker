@@ -20,6 +20,7 @@ from claimlens.extraction.schema import Extraction
 from claimlens.extraction.verify import REVIEW_FLAGS
 
 ENGINE_VERSION = "1.0.0"
+APPROVE_ACTION = "Reimburse the amount claimed."
 APPROVE_RULE = {"meal": "R3.1", "cab": "R4.1", "hotel": "R5.1", "train": "R6.1"}
 
 
@@ -82,11 +83,15 @@ def decide(form: dict, grade: str, ex: Extraction, facts: Facts, policy: Policy)
 
     def out(decision: str, rule_id: str, reason: str) -> Decision:
         route = "human_review" if review else "auto"
+        # a rule's next_action says what to do when it FAILS; an approval pays out
+        nxt = APPROVE_ACTION if decision == "approve" else policy.rules[rule_id]["next_action"]
+        if route == "human_review":
+            nxt = f"Reviewer to confirm the flagged values ({', '.join(review)}), then: {nxt}"
         return Decision(
             decision,
             rule_id,
             reason[:400],
-            policy.rules[rule_id]["next_action"],
+            nxt,
             route,
             review,
             policy.version,

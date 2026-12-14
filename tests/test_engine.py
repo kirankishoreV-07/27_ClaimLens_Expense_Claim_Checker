@@ -162,3 +162,10 @@ def test_review_flags_route_to_human_but_keep_decision():
 def test_reason_is_one_line_and_cites_rule():
     d = decide(FORM, "E2", ex(), Facts(meal_day_total=Decimal("950")), POLICY)
     assert "\n" not in d.reason and "(R3.1)" in d.reason and len(d.reason) <= 400
+
+
+def test_next_action_on_approve_is_reimburse_and_on_fail_is_the_rules():
+    ok = decide(FORM, "E2", ex(), Facts(meal_day_total=Decimal("500")), POLICY)
+    bad = decide(FORM, "E2", ex(), Facts(meal_day_total=Decimal("950")), POLICY)
+    assert ok.next_action == "Reimburse the amount claimed."
+    assert bad.next_action == POLICY.rules["R3.1"]["next_action"]

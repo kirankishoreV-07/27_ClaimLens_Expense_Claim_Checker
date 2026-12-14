@@ -11,8 +11,6 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .coverage
-# generated large data (recreated by scripts)
-data/generated/
 *.log
 .DS_Store
 data/uploads/

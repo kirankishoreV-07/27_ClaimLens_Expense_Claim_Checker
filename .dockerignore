@@ -1,0 +1,12 @@
+.git
+.venv
+.env
+.env.*
+*.pdf
+!data/**/*.pdf
+**/__pycache__
+.pytest_cache
+.ruff_cache
+predictions
+docs
+data/uploads

@@ -19,4 +19,6 @@ CREATE INDEX IF NOT EXISTS bills_extraction_gin
 
 -- Deliberately NOT indexed (see docs/data_model.md):
 --   policy_rules.search : 14 rows; a GIN index is never chosen over a seq scan at this size.
---   claims / decisions  : hundreds of rows per day; primary keys cover every lookup we make.
+--   claims / decisions  : hundreds of rows per day. Lookups by claim_id on decisions/audit_log and by
+--                         status on claims are seq scans today; docs/data_model.md lists the indexes
+--                         we would add (with the write cost) once these tables reach ~1M rows.

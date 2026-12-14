@@ -6,7 +6,7 @@ Outputs
   data/claims/{dev,test}/<claim_id>/claim.json + bill.txt|bill.pdf   <- what the product sees
   data/labels/dev_labels.csv, dev_truth.jsonl                          <- dev labels (for tuning)
   data/sealed/test_labels.csv, test_truth.jsonl, SEAL.json             <- sealed, never used to tune
-  data/generated/history/claims_history.csv                            <- 50k+ rows, not in git
+  data/generated/history/claims_history.csv                            <- 50k+ rows, committed (4 MB) so setup needs no generator run
 """
 
 from __future__ import annotations
