@@ -1,4 +1,4 @@
-Built **ClaimLens** at the **ValueHealth AI/ML Intern Hiring Hackathon** 🙂
+Built **ClaimLens** as **Team 27** at the **ValueHealth AI/ML Intern Hiring Hackathon** 🙂
 
 Our track was the **Expense Claim Checker**: decide whether a bill should be approved, rejected or sent back. It sounded simple. But the costly part of expense review isn't the decision. It's the **messy claim**: missing bill numbers, blurry totals, duplicates, and verdicts that come with no reason.
 

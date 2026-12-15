@@ -1,6 +1,6 @@
 # ClaimLens
 
-**AI-led, human-assured expense claim checking.** ValueHealth AI/ML hackathon, Track A (Expense Claim Checker).
+**AI-led, human-assured expense claim checking.** ValueHealth AI/ML hackathon, Track A (Expense Claim Checker), **Team 27**.
 
 ClaimLens reads an expense bill (text or PDF), checks it against a numbered company policy, and returns
 **approve / reject / needs more info**. Every answer comes with:
@@ -179,8 +179,10 @@ Full list: [`docs/limitations.md`](docs/limitations.md).
 
 ## Who built what
 
-| Member | Contribution |
-|---|---|
-| _(fill in)_ | |
-| _(fill in)_ | |
-| _(fill in)_ | |
+**Team 27.** Everything in this repository (research, policy, data generator and sealed split, data layer,
+extraction and verification, policy engine, API and console, evaluation, docs, deployment, report and video)
+was built by one member, working with AI coding assistants as described in [`AI_USAGE.md`](AI_USAGE.md).
+
+| Member | GitHub | Contribution |
+|---|---|---|
+| Kiran Kishore V | [@kirankishoreV-07](https://github.com/kirankishoreV-07) | all of the above (sole contributor) |

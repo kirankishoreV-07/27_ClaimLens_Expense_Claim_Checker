@@ -59,7 +59,7 @@
   <div class="top"><img src="../assets/logos/amrita.svg" alt="Amrita Vishwa Vidyapeetham"><img src="../assets/logos/valuehealth.png" alt="Value Health"></div>
   <div class="hero">
     <svg class="lens" viewBox="0 0 32 32"><circle cx="14" cy="14" r="9" fill="none" stroke="#FE602F" stroke-width="3.6"/><path d="M21 21l7 7" stroke="#FE602F" stroke-width="3.6" stroke-linecap="round"/><path d="M10 14l3 3 5-6" fill="none" stroke="#0F172A" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <div class="k">Hackathon project report · Track A: Expense Claim Checker</div>
+    <div class="k">Hackathon project report · Track A: Expense Claim Checker · Team 27</div>
     <h1>Claim<span style="color:#FE602F">Lens</span></h1>
     <p class="lead" style="font-size:15pt;margin-top:4mm;max-width:150mm;color:#0F172A;font-weight:600">Expense claims decided in seconds, with the policy rule that decided them.</p>
     <p class="lead" style="max-width:155mm">An AI-led, human-assured claim checker. A local LLM reads the bill, a verification layer proves every value is printed on it, a rules-as-code engine decides, and PostgreSQL enforces duplicates and keeps an audit record of every decision. Claims the system cannot fully verify go to a person, with the reason.</p>
@@ -77,7 +77,7 @@
   <div class="band">
     <div class="who">
       <div>
-        <div class="k">Submitted by</div>
+        <div class="k">Submitted by · Team 27</div>
         <div style="font-size:17pt;font-weight:800;color:#fff;letter-spacing:-.02em">Kiran Kishore V</div>
         <div style="font-size:10pt;margin-top:1mm">AI Developer · agentic AI, computer vision and cloud systems</div>
         <div style="font-size:10pt">B.Tech student, Amrita Vishwa Vidyapeetham, Coimbatore</div>
@@ -86,6 +86,7 @@
         <div><span>GitHub</span><a href="https://github.com/kirankishoreV-07">github.com/kirankishoreV-07</a></div>
         <div><span>Portfolio</span><a href="https://kiran-s-portfolio-theta.vercel.app/">kiran-s-portfolio-theta.vercel.app</a></div>
         <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/v-kiran-kishore-370069317">linkedin.com/in/v-kiran-kishore-370069317</a></div>
+        <div><span>Team</span>Team 27 (sole contributor)</div>
         <div><span>Event</span>ValueHealth AI/ML Intern Hiring Hackathon, Amrita campus</div>
         <div><span>Date</span>December 2026</div>
       </div>
@@ -137,7 +138,7 @@
       <tr><td><b>R6 Train</b></td><td>class allowed for the grade; 10-digit PNR shown</td><td>reject / needs more info</td></tr></table>
     <p class="muted" style="font-size:8.4pt">Rules run in a fixed order and the first failing rule decides, so the same claim always gets the same answer and cites exactly one rule.</p>
   </div>
-  <div class="foot"><span>ClaimLens · Kiran Kishore V</span><span>2</span></div>
+  <div class="foot"><span>ClaimLens · Team 27 · Kiran Kishore V</span><span>2</span></div>
 </section>
 
 <!-- ======================================================== PAGE 3: ARCHITECTURE -->
@@ -166,7 +167,7 @@
         <tr><td>Confidence from checks</td><td>A model's self-reported confidence is not calibrated; verified checks are.</td></tr></table>
     </div>
   </div>
-  <div class="foot"><span>ClaimLens · Kiran Kishore V</span><span>3</span></div>
+  <div class="foot"><span>ClaimLens · Team 27 · Kiran Kishore V</span><span>3</span></div>
 </section>
 
 <!-- ======================================================== PAGE 4: STACK + DATABASE -->
@@ -203,7 +204,7 @@
       <tr><td>Vendor investigation by GSTIN</td><td class="mono">bills_extraction_gin</td><td>3.601 ms</td><td>0.174 ms</td><td>21×</td></tr>
       <tr><td>Monthly spend report</td><td>range partitions</td><td>2.166 ms</td><td>0.341 ms</td><td>6× (pruning)</td></tr></table>
   </div>
-  <div class="foot"><span>ClaimLens · Kiran Kishore V</span><span>4</span></div>
+  <div class="foot"><span>ClaimLens · Team 27 · Kiran Kishore V</span><span>4</span></div>
 </section>
 
 <!-- ======================================================== PAGE 5: RESULTS -->
@@ -237,7 +238,7 @@
       <tr class="me"><td>ClaimLens</td><td>LLM reading + code deciding + DB guarantees + a person for the uncertain</td><td>needs a policy written as rules (a one-time effort)</td><td>91.9%; 1 wrong approval</td></tr></table>
     <p>The gain does not come from a bigger model: it is a 4B model on a laptop. It comes from the <b>division of labour</b>, and from refusing to let any part of the system guess.</p>
   </div>
-  <div class="foot"><span>ClaimLens · Kiran Kishore V</span><span>5</span></div>
+  <div class="foot"><span>ClaimLens · Team 27 · Kiran Kishore V</span><span>5</span></div>
 </section>
 
 <!-- ======================================================== PAGE 6: PROTOTYPE, JOURNEY, NEXT -->
@@ -287,6 +288,6 @@
       <p style="font-size:8.4pt">Docs: <span class="mono">docs/architecture.md</span>, <span class="mono">evaluation.md</span>, <span class="mono">query_plans.md</span>, <span class="mono">DATA.md</span>, <span class="mono">AI_USAGE.md</span>.</p>
     </div>
   </div>
-  <div class="foot"><span>ClaimLens · Kiran Kishore V · github.com/kirankishoreV-07/VALUE_HEALTH</span><span>6</span></div>
+  <div class="foot"><span>ClaimLens · Team 27 · Kiran Kishore V · github.com/kirankishoreV-07/VALUE_HEALTH</span><span>6</span></div>
 </section>
 </body></html>
