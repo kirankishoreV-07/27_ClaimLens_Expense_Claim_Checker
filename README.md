@@ -15,7 +15,7 @@ Every decision is stored with its audit record in one database transaction.
 
 ![ClaimLens architecture](docs/assets/architecture.png)
 
-- **Live demo:** deployment in progress (Render blueprint: [`render.yaml`](render.yaml)). Or run it locally with one command (below).
+- **Live demo:** <https://claimlens-j64n.onrender.com> (free hosting: the first visit can take about a minute to wake up). Or run it locally with one command (below).
 - **Demo video (1:51, narrated):** [`docs/media/ClaimLens-demo.mp4`](docs/media/ClaimLens-demo.mp4)
 - **Project report (6-page PDF):** [`docs/ClaimLens-Project-Report.pdf`](docs/ClaimLens-Project-Report.pdf)
 - **Results:** [`docs/evaluation.md`](docs/evaluation.md)

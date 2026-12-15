@@ -37,7 +37,7 @@ def get_settings() -> Settings:
 @lru_cache
 def git_sha() -> str:
     s = get_settings()
-    if s.git_sha:
+    if s.git_sha and s.git_sha != "unknown":  # the Docker image defaults GIT_SHA to "unknown"
         return s.git_sha
     if os.environ.get("RENDER_GIT_COMMIT"):  # set by Render at build/run time
         return os.environ["RENDER_GIT_COMMIT"]

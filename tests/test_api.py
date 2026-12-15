@@ -93,3 +93,17 @@ def test_demo_scenarios_and_metrics():
     m = client.get("/metrics").json()
     assert m["test"]["claimlens"]["n"] == 37
     assert "llm_live" in client.get("/version").json()
+
+
+def test_git_sha_prefers_render_commit_over_placeholder(monkeypatch):
+    from claimlens import config
+
+    monkeypatch.setenv("GIT_SHA", "unknown")
+    monkeypatch.setenv("RENDER_GIT_COMMIT", "abc1234")
+    config.get_settings.cache_clear()
+    config.git_sha.cache_clear()
+    try:
+        assert config.git_sha() == "abc1234"
+    finally:
+        config.get_settings.cache_clear()
+        config.git_sha.cache_clear()
