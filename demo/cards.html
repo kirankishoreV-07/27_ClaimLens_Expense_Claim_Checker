@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html { zoom: 0.833333; } /* designed at 1920x1080, recorded in a 1600x900 viewport at 1.2x */
+  body { width: 1920px; height: 1080px; overflow: hidden; font-family: "Plus Jakarta Sans", sans-serif; color: #0F172A; background: #FAFAF9; }
+  .card { display: none; width: 1920px; height: 1080px; padding: 110px 140px; position: relative; }
+  .card.on { display: flex; flex-direction: column; justify-content: center; }
+  .k { color: #FE602F; font-weight: 800; letter-spacing: .16em; font-size: 24px; text-transform: uppercase; margin-bottom: 26px; }
+  h1 { font-size: 112px; letter-spacing: -.04em; line-height: 1; font-weight: 800; }
+  h1 em, h2 em { color: #FE602F; font-style: normal; }
+  h2 { font-size: 72px; letter-spacing: -.03em; line-height: 1.08; font-weight: 800; max-width: 1500px; }
+  p.l { font-size: 36px; color: #475569; margin-top: 30px; max-width: 1400px; line-height: 1.4; }
+  .logos { position: absolute; left: 140px; right: 140px; bottom: 80px; display: flex; align-items: center; gap: 44px; color: #64748B; font-size: 22px; }
+  .logos img { height: 52px; } .logos span:last-child { margin-left: auto; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin-top: 60px; }
+  .s { background: #fff; border: 2px solid #E2E8F0; border-radius: 26px; padding: 40px; opacity: 0; transform: translateY(24px); animation: up .6s forwards; }
+  .s:nth-child(2) { animation-delay: 1.8s; } .s:nth-child(3) { animation-delay: 3.6s; } .s:nth-child(1) { animation-delay: .3s; }
+  .s b { display: block; font-size: 86px; color: #FE602F; letter-spacing: -.04em; line-height: 1; }
+  .s span { display: block; font-size: 28px; color: #475569; margin-top: 16px; line-height: 1.35; }
+  .src { position: absolute; bottom: 80px; left: 140px; font-size: 20px; color: #94A3B8; }
+  @keyframes up { to { opacity: 1; transform: none; } }
+  #arch { padding: 40px 160px; background: #FAFAF9; align-items: center; }
+  #arch img { width: 1600px; animation: zoom 10s ease-in-out forwards; }
+  @keyframes zoom { from { transform: scale(1); } to { transform: scale(1.06); } }
+  #close { background: #0F172A; color: #fff; }
+  #close h2 { color: #fff; font-size: 84px; }
+  #close .links { margin-top: 56px; font: 32px/1.7 "JetBrains Mono", monospace; color: #CBD5E1; }
+  #close .links b { color: #FE602F; font-family: "Plus Jakarta Sans"; font-weight: 800; display: inline-block; width: 210px; }
+  .lens { position: absolute; right: 150px; top: 150px; width: 260px; height: 260px; }
+</style></head>
+<body>
+<section class="card" id="title">
+  <svg class="lens" viewBox="0 0 32 32"><circle cx="14" cy="14" r="9" fill="none" stroke="#FE602F" stroke-width="3.4"/><path d="M21 21l7 7" stroke="#FE602F" stroke-width="3.4" stroke-linecap="round"/><path d="M10 14l3 3 5-6" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="k">ValueHealth AI/ML Intern Hackathon · Track A</div>
+  <h1>Claim<em>Lens</em></h1>
+  <p class="l">Expense claims decided in seconds, with the policy rule that decided them.<br>AI reads. Code decides. A person approves.</p>
+  <div class="logos"><img src="../docs/assets/logos/amrita.svg"><img src="../docs/assets/logos/valuehealth.png"><span>Kiran Kishore V · Amrita Vishwa Vidyapeetham, Coimbatore</span></div>
+</section>
+<section class="card" id="problem">
+  <div class="k">The problem</div>
+  <h2>Most of the cost is the <em>messy claim</em>, not the decision.</h2>
+  <div class="grid">
+    <div class="s"><b>$58</b><span>and 20 minutes to process one expense report by hand</span></div>
+    <div class="s"><b>19%</b><span>of reports have errors or missing information, which costs another $52 each</span></div>
+    <div class="s"><b>10 / 10</b><span>correct AI duplicate flags still cleared by human auditors</span></div>
+  </div>
+  <div class="src">Sources: GBTA expense-management study; AppZen. See the project report for references.</div>
+</section>
+<section class="card" id="arch"><img src="../docs/assets/architecture.png"></section>
+<section class="card" id="close">
+  <div class="k">ClaimLens</div>
+  <h2>Let AI read. Let rules decide.<br>Let a <em>human</em> approve.</h2>
+  <div class="links">
+    <div><b>Code</b>github.com/kirankishoreV-07/VALUE_HEALTH</div>
+    <div><b>Live demo</b><span id="demo">link in the post</span></div>
+    <div><b>Report</b>docs/ClaimLens-Project-Report.pdf</div>
+  </div>
+  <div class="logos" style="color:#94A3B8"><span>Hackathon prototype on synthetic data · not an official ValueHealth product</span><span>Kiran Kishore V</span></div>
+</section>
+<script>
+  const q = new URLSearchParams(location.search);
+  document.getElementById(q.get("s") || "title").classList.add("on");
+  if (q.get("demo")) document.getElementById("demo").textContent = q.get("demo");
+</script>
+</body></html>

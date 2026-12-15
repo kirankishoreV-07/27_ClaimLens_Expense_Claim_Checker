@@ -13,7 +13,11 @@ Every decision is stored with its audit record in one database transaction.
 
 > **The LLM reads; code decides; the database remembers.**
 
-- **Live demo:** not deployed. Run it locally with one command (below).
+![ClaimLens architecture](docs/assets/architecture.png)
+
+- **Live demo:** deployment in progress (Render blueprint: [`render.yaml`](render.yaml)). Or run it locally with one command (below).
+- **Demo video (1:51, narrated):** [`docs/media/ClaimLens-demo.mp4`](docs/media/ClaimLens-demo.mp4)
+- **Project report (6-page PDF):** [`docs/ClaimLens-Project-Report.pdf`](docs/ClaimLens-Project-Report.pdf)
 - **Results:** [`docs/evaluation.md`](docs/evaluation.md)
 - **Design and research:** [`docs/architecture.md`](docs/architecture.md), [`docs/planning/03_RESEARCH_AND_DESIGN.md`](docs/planning/03_RESEARCH_AND_DESIGN.md)
 

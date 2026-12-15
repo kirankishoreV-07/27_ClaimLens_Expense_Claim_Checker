@@ -1,0 +1,13 @@
+[
+  {"id": "01_title",     "text": "This is ClaimLens: our build for the ValueHealth A.I. and M.L. intern hackathon. Track A, the expense claim checker."},
+  {"id": "02_problem",   "text": "Checking one expense report by hand costs about fifty-eight dollars and twenty minutes. One in five comes back incomplete, and duplicates slip through on busy days."},
+  {"id": "03_overview",  "text": "ClaimLens reads the bill, checks it against a numbered policy, and answers approve, reject, or needs more info. Always with the rule, a reason, and the next step."},
+  {"id": "04_business",  "text": "The business case is simple. A team handling three thousand claims a month saves roughly five hundred reviewer hours, every month."},
+  {"id": "05_scenarios", "text": "Here are eleven claims from our development set, each testing a different rule. One click runs them all, and every decision matches the expected label."},
+  {"id": "06_decide",    "text": "Open one: a dinner bill that includes alcohol. The model reads the bill, every value is checked against the printed text, and the policy engine rejects it under rule R three point two, with the evidence shown."},
+  {"id": "07_duplicate", "text": "Submit the same bill again, and a PostgreSQL unique constraint catches the duplicate. A rule, not a suggestion."},
+  {"id": "08_queue",     "text": "When a value can't be verified, the claim goes to a person, with the reason. The reviewer confirms, and the audit log records who decided."},
+  {"id": "09_arch",      "text": "The design: the L.L.M. reads, code decides, and the database remembers. Every claim is one transaction: insert, check, decide, audit."},
+  {"id": "10_results",   "text": "On a test set sealed before we wrote any code, ClaimLens scored almost ninety-two percent, with one wrong approval. The same model judging alone scored forty-three percent, with twenty."},
+  {"id": "11_close",     "text": "Let A.I. read, let rules decide, and let a human approve. The code, the report, and the live demo are linked below."}
+]

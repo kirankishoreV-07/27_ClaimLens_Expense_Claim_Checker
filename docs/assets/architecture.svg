@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" font-family="Plus Jakarta Sans, Google Sans, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+    <marker id="aro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#FE602F"/></marker>
+    <style>
+      .t{font-size:19px;font-weight:800;fill:#0F172A}
+      .s{font-size:14px;fill:#475569}
+      .m{font-family:JetBrains Mono, Menlo, monospace;font-size:12.5px;fill:#334155}
+      .k{font-size:12px;font-weight:800;letter-spacing:.12em;fill:#FE602F}
+      .box{fill:#fff;stroke:#E2E8F0;stroke-width:2}
+      .hl{fill:#FFF4F0;stroke:#FE602F;stroke-width:2.5}
+      .db{fill:#F8FAFC;stroke:#334155;stroke-width:2}
+      .ln{stroke:#475569;stroke-width:2.2;fill:none}
+      .lo{stroke:#FE602F;stroke-width:2.6;fill:none}
+      .lab{font-size:13px;font-weight:700;fill:#475569}
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="#FAFAF9"/>
+  <!-- title -->
+  <text x="48" y="58" font-size="32" font-weight="800" fill="#0F172A">ClaimLens <tspan fill="#FE602F">architecture</tspan></text>
+  <text x="48" y="88" class="s" font-size="17">The LLM reads · code decides · the database remembers. One claim = one bill = one PostgreSQL transaction.</text>
+
+  <!-- column labels -->
+  <text x="48" y="140" class="k">1 · INPUT</text>
+  <text x="330" y="140" class="k">2 · READ (TWO INDEPENDENT READERS)</text>
+  <text x="770" y="140" class="k">3 · VERIFY</text>
+  <text x="1080" y="140" class="k">4 · DECIDE (ONE TRANSACTION)</text>
+
+  <!-- input -->
+  <rect x="48" y="160" width="240" height="250" rx="16" class="box"/>
+  <text x="70" y="196" class="t">Claim + bill</text>
+  <text x="70" y="224" class="s">Claim form (JSON): employee,</text>
+  <text x="70" y="244" class="s">trip dates, amount, approval</text>
+  <text x="70" y="276" class="s">Bill: pasted text, .txt or</text>
+  <text x="70" y="296" class="s">.pdf (pypdf text layer)</text>
+  <text x="70" y="328" class="m">POST /claims</text>
+  <text x="70" y="348" class="m">POST /claims/upload</text>
+  <text x="70" y="384" class="s">FastAPI · Pydantic 2</text>
+
+  <!-- readers -->
+  <rect x="330" y="160" width="390" height="140" rx="16" class="hl"/>
+  <text x="352" y="196" class="t">LLM reader</text>
+  <text x="352" y="222" class="s">Ollama qwen3:4b, local (Gemini optional)</text>
+  <text x="352" y="244" class="s">JSON-schema output + an evidence quote per field</text>
+  <text x="352" y="266" class="s">temperature 0 · 1 repair retry · on-disk cache</text>
+  <text x="352" y="288" class="m">extraction/llm.py</text>
+
+  <rect x="330" y="320" width="390" height="120" rx="16" class="box"/>
+  <text x="352" y="356" class="t">Regex reader (baseline B1)</text>
+  <text x="352" y="382" class="s">labels + patterns, OCR-tolerant dates &amp; digits</text>
+  <text x="352" y="404" class="s">always runs; fallback when the LLM is down</text>
+  <text x="352" y="426" class="m">extraction/regex_parser.py · text.py</text>
+
+  <!-- verify -->
+  <rect x="770" y="160" width="270" height="280" rx="16" class="hl"/>
+  <text x="792" y="196" class="t">Verification layer</text>
+  <text x="792" y="224" class="s">• every value must be printed</text>
+  <text x="792" y="244" class="s">   on the bill (grounding)</text>
+  <text x="792" y="268" class="s">• ungrounded → regex value</text>
+  <text x="792" y="288" class="s">   or dropped, never guessed</text>
+  <text x="792" y="312" class="s">• readers disagree → flag</text>
+  <text x="792" y="336" class="s">• GSTIN: state code + mod-36</text>
+  <text x="792" y="356" class="s">   checksum, computed</text>
+  <text x="792" y="382" class="s">• flags decide the route</text>
+  <text x="792" y="420" class="m">extraction/verify.py</text>
+
+  <!-- decide -->
+  <rect x="1080" y="160" width="472" height="280" rx="16" class="box"/>
+  <text x="1102" y="196" class="t">Policy engine: rules as code</text>
+  <text x="1102" y="222" class="s">POLICY.md §8 order, first failing rule decides.</text>
+  <text x="1102" y="242" class="s">Thresholds in a versioned rules.yaml.</text>
+  <g font-size="12.5" font-weight="700">
+    <rect x="1102" y="258" width="62" height="26" rx="13" fill="#FFF4F0"/><text x="1114" y="276" fill="#D9481C">R1 doc</text>
+    <rect x="1170" y="258" width="66" height="26" rx="13" fill="#FFF4F0"/><text x="1180" y="276" fill="#D9481C">R2 GST</text>
+    <rect x="1242" y="258" width="74" height="26" rx="13" fill="#FFF4F0"/><text x="1252" y="276" fill="#D9481C">R3 meal</text>
+    <rect x="1322" y="258" width="64" height="26" rx="13" fill="#FFF4F0"/><text x="1332" y="276" fill="#D9481C">R4 cab</text>
+    <rect x="1392" y="258" width="74" height="26" rx="13" fill="#FFF4F0"/><text x="1401" y="276" fill="#D9481C">R5 hotel</text>
+    <rect x="1472" y="258" width="66" height="26" rx="13" fill="#FFF4F0"/><text x="1480" y="276" fill="#D9481C">R6 train</text>
+  </g>
+  <text x="1102" y="316" class="s">Output: <tspan font-weight="700" fill="#0F172A">approve / reject / needs more info</tspan></text>
+  <text x="1102" y="338" class="s">+ rule id, one-line reason, next step, full trace</text>
+  <text x="1102" y="368" class="s">Cross-claim facts come from SQL (step 5):</text>
+  <text x="1102" y="388" class="s">duplicate bill, the day's meal total</text>
+  <text x="1102" y="420" class="m">policy/engine.py · service.py</text>
+
+  <!-- arrows top row -->
+  <path class="ln" d="M288 230 H315 V230 H328" marker-end="url(#ar)"/>
+  <path class="ln" d="M300 230 V380 H328" marker-end="url(#ar)"/>
+  <path class="lo" d="M720 230 H768" marker-end="url(#aro)"/>
+  <path class="ln" d="M720 380 H745 V300 H768" marker-end="url(#ar)"/>
+  <path class="lo" d="M1040 300 H1078" marker-end="url(#aro)"/>
+
+  <!-- database -->
+  <text x="48" y="500" class="k">5 · POSTGRESQL 17: THE SYSTEM OF RECORD</text>
+  <rect x="48" y="516" width="1010" height="300" rx="18" class="db"/>
+  <g>
+    <rect x="72" y="540" width="230" height="118" rx="12" fill="#fff" stroke="#CBD5E1"/>
+    <text x="88" y="566" font-weight="800" font-size="15" fill="#0F172A">bills</text>
+    <text x="88" y="588" class="m">monthly partitions 2025–27</text>
+    <text x="88" y="606" class="m">UNIQUE(vendor,bill_no,</text>
+    <text x="88" y="622" class="m">  date,amount) → duplicate</text>
+    <text x="88" y="642" class="m">50,014 history rows</text>
+
+    <rect x="318" y="540" width="230" height="118" rx="12" fill="#fff" stroke="#CBD5E1"/>
+    <text x="334" y="566" font-weight="800" font-size="15" fill="#0F172A">daily meal cap</text>
+    <text x="334" y="588" class="m">SUM(amount) OVER</text>
+    <text x="334" y="606" class="m">(PARTITION BY employee,</text>
+    <text x="334" y="622" class="m">  expense_date)</text>
+    <text x="334" y="642" class="m">covering index · &lt;10 ms</text>
+
+    <rect x="564" y="540" width="230" height="118" rx="12" fill="#fff" stroke="#CBD5E1"/>
+    <text x="580" y="566" font-weight="800" font-size="15" fill="#0F172A">claims</text>
+    <text x="580" y="588" class="m">claim + extraction (JSONB)</text>
+    <text x="580" y="606" class="m">bills.extraction: GIN</text>
+    <text x="580" y="622" class="m">(jsonb_path_ops) → GSTIN</text>
+    <text x="580" y="642" class="m">employees (grade, city)</text>
+
+    <rect x="810" y="540" width="226" height="118" rx="12" fill="#fff" stroke="#CBD5E1"/>
+    <text x="826" y="566" font-weight="800" font-size="15" fill="#0F172A">policy_rules</text>
+    <text x="826" y="588" class="m">versioned rule text</text>
+    <text x="826" y="606" class="m">tsvector + GIN</text>
+    <text x="826" y="622" class="m">websearch_to_tsquery</text>
+    <text x="826" y="642" class="m">→ policy search</text>
+
+    <rect x="72" y="676" width="476" height="116" rx="12" fill="#FFF4F0" stroke="#FE602F" stroke-width="2"/>
+    <text x="88" y="704" font-weight="800" font-size="15" fill="#0F172A">decisions + audit_log  (same transaction)</text>
+    <text x="88" y="728" class="m">decision, rule FK, reason, next step, route, model,</text>
+    <text x="88" y="746" class="m">policy version, trace, evidence, flags</text>
+    <text x="88" y="770" class="m">reviewer override = a NEW row; nothing overwritten</text>
+
+    <rect x="564" y="676" width="472" height="116" rx="12" fill="#fff" stroke="#CBD5E1"/>
+    <text x="580" y="704" font-weight="800" font-size="15" fill="#0F172A">Why it matters</text>
+    <text x="580" y="728" class="s">A duplicate is a constraint, not a suggestion.</text>
+    <text x="580" y="750" class="s">No decision can exist without its audit record:</text>
+    <text x="580" y="772" class="s">any failure rolls the whole claim back.</text>
+  </g>
+  <path class="ln" d="M1300 440 V470 H700 V514" marker-end="url(#ar)"/>
+  <text x="730" y="460" class="lab">one transaction per claim: insert · check · decide · audit</text>
+
+  <!-- route -->
+  <text x="1100" y="500" class="k">6 · ROUTE</text>
+  <rect x="1100" y="516" width="452" height="134" rx="16" fill="#ECFDF3" stroke="#15803D" stroke-width="2"/>
+  <text x="1122" y="550" class="t" fill="#15803D">Auto-decided  (84% on test)</text>
+  <text x="1122" y="576" class="s">No flags: every value verified on the bill.</text>
+  <text x="1122" y="598" class="s">Decision returned in seconds with rule + reason.</text>
+  <text x="1122" y="628" class="m">90.3% correct on auto-decided test claims (28 of 31)</text>
+
+  <rect x="1100" y="666" width="452" height="150" rx="16" fill="#FEF9E7" stroke="#A16207" stroke-width="2"/>
+  <text x="1122" y="700" class="t" fill="#A16207">Human review queue</text>
+  <text x="1122" y="726" class="s">A flag was raised (value not on the bill, readers</text>
+  <text x="1122" y="746" class="s">disagree, LLM down). The engine still proposes;</text>
+  <text x="1122" y="766" class="s">a reviewer confirms or overrides in the console.</text>
+  <text x="1122" y="796" class="m">GET /review-queue · POST …/resolve</text>
+  <path class="lo" d="M1058 600 H1098" marker-end="url(#aro)"/>
+  <path class="ln" d="M1058 740 H1098" marker-end="url(#ar)"/>
+
+  <!-- bottom band -->
+  <rect x="48" y="846" width="1504" height="118" rx="16" fill="#0F172A"/>
+  <text x="76" y="882" font-size="13" font-weight="800" letter-spacing=".12em" fill="#FE602F">7 · PROVE IT</text>
+  <text x="76" y="910" font-size="15" fill="#E2E8F0">Synthetic data (seeded) → test split hashed in the first commit → one sealed run vs 3 baselines: majority, regex + engine, LLM-only judge.</text>
+  <text x="76" y="936" font-size="15" fill="#E2E8F0">Docker Compose (Postgres + app) · GitHub Actions CI (ruff + 90 tests) · /health · /version (commit SHA) · EXPLAIN ANALYZE before/after indexes.</text>
+  <text x="1240" y="882" font-size="30" font-weight="800" fill="#FE602F">91.9%</text>
+  <text x="1240" y="906" font-size="13" fill="#CBD5E1">sealed-test accuracy</text>
+  <text x="1420" y="882" font-size="30" font-weight="800" fill="#FFFFFF">1</text>
+  <text x="1420" y="906" font-size="13" fill="#CBD5E1">false approval</text>
+  <text x="1240" y="944" font-size="12.5" fill="#94A3B8">LLM-only judge: 43.2%, 20 false approvals</text>
+</svg>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>ClaimLens · Project Report</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font: 8.9pt/1.45 "Plus Jakarta Sans", sans-serif; color: #0F172A; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { width: 210mm; height: 297mm; padding: 13mm 15mm 14mm; position: relative; overflow: hidden; page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .foot { position: absolute; left: 16mm; right: 16mm; bottom: 7mm; display: flex; justify-content: space-between; font-size: 7.5pt; color: #94A3B8; border-top: 1px solid #E2E8F0; padding-top: 2mm; }
+  h1 { font-size: 34pt; line-height: 1.02; letter-spacing: -.03em; margin: 0; font-weight: 800; }
+  h2 { font-size: 14pt; letter-spacing: -.02em; margin: 0 0 2.2mm; font-weight: 800; }
+  h2 .n { color: #FE602F; margin-right: 2mm; }
+  h3 { font-size: 9.8pt; margin: 2.4mm 0 1mm; font-weight: 800; }
+  p { margin: 0 0 1.8mm; }
+  em { color: #D9481C; font-style: normal; font-weight: 700; }
+  .k { font-size: 7.8pt; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #FE602F; margin-bottom: 2mm; }
+  .lead { font-size: 11pt; color: #334155; }
+  .muted { color: #64748B; }
+  .mono { font-family: "JetBrains Mono", monospace; font-size: 8pt; }
+  table { width: 100%; border-collapse: collapse; font-size: 8pt; margin: 1.2mm 0 2.4mm; line-height: 1.35; }
+  th { text-align: left; font-size: 7.2pt; letter-spacing: .06em; text-transform: uppercase; color: #64748B; border-bottom: 1.5px solid #CBD5E1; padding: 1mm 1.5mm; }
+  td { border-bottom: 1px solid #E2E8F0; padding: 1mm 1.5mm; vertical-align: top; }
+  tr.me td { background: #FFF4F0; font-weight: 700; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; }
+  .box { border: 1px solid #E2E8F0; border-radius: 3mm; padding: 3.5mm 4mm; background: #fff; }
+  .box.o { background: #FFF4F0; border-color: #FFD9CB; }
+  .stat b { display: block; font-size: 20pt; letter-spacing: -.03em; color: #FE602F; line-height: 1.05; }
+  .stat span { font-size: 8pt; color: #475569; }
+  ul { margin: 0 0 2.2mm; padding-left: 4.5mm; } li { margin-bottom: .8mm; }
+  img.full { width: 100%; border: 1px solid #E2E8F0; border-radius: 2.5mm; display: block; }
+  .sec { margin-bottom: 3.6mm; }
+  a { color: #D9481C; text-decoration: none; }
+  /* cover */
+  .cover { padding: 0; display: flex; flex-direction: column; }
+  .cover .top { padding: 16mm 16mm 0; display: flex; justify-content: space-between; align-items: center; }
+  .cover .top img { height: 13mm; }
+  .cover .hero { padding: 22mm 16mm 0; flex: 1; }
+  .cover .band { background: #0F172A; color: #E2E8F0; padding: 11mm 16mm 12mm; }
+  .cover .band .k { color: #FE602F; }
+  .who { display: grid; grid-template-columns: 1.05fr 1fr; gap: 8mm; }
+  .who b { color: #fff; }
+  .who .r div { margin-bottom: 1.6mm; font-size: 9.3pt; }
+  .who .r span { display: inline-block; width: 21mm; color: #94A3B8; font-size: 8pt; text-transform: uppercase; letter-spacing: .08em; }
+  .who a { color: #FFB79E; }
+  .cta { margin-top: 9mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+  .cta div { border: 1.5px solid #FE602F; border-radius: 3mm; padding: 3.5mm 4mm; background: #FFF4F0; }
+  .cta b { display: block; font-size: 8pt; letter-spacing: .1em; text-transform: uppercase; color: #D9481C; margin-bottom: 1mm; }
+  .cta a { font-family: "JetBrains Mono", monospace; font-size: 8pt; color: #0F172A; word-break: break-all; }
+  .lens { width: 26mm; height: 26mm; margin-bottom: 7mm; }
+  .pill { display: inline-block; font-size: 7.6pt; font-weight: 700; padding: .6mm 2.4mm; border-radius: 10mm; background: #FFF4F0; color: #D9481C; margin: 0 1mm 1mm 0; }
+</style></head>
+<body>
+
+<!-- ======================================================== PAGE 1: COVER -->
+<section class="page cover">
+  <div class="top"><img src="../assets/logos/amrita.svg" alt="Amrita Vishwa Vidyapeetham"><img src="../assets/logos/valuehealth.png" alt="Value Health"></div>
+  <div class="hero">
+    <svg class="lens" viewBox="0 0 32 32"><circle cx="14" cy="14" r="9" fill="none" stroke="#FE602F" stroke-width="3.6"/><path d="M21 21l7 7" stroke="#FE602F" stroke-width="3.6" stroke-linecap="round"/><path d="M10 14l3 3 5-6" fill="none" stroke="#0F172A" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="k">Hackathon project report · Track A: Expense Claim Checker</div>
+    <h1>Claim<span style="color:#FE602F">Lens</span></h1>
+    <p class="lead" style="font-size:15pt;margin-top:4mm;max-width:150mm;color:#0F172A;font-weight:600">Expense claims decided in seconds, with the policy rule that decided them.</p>
+    <p class="lead" style="max-width:155mm">An AI-led, human-assured claim checker. A local LLM reads the bill, a verification layer proves every value is printed on it, a rules-as-code engine decides, and PostgreSQL enforces duplicates and keeps an audit record of every decision. Claims the system cannot fully verify go to a person, with the reason.</p>
+    <div class="grid3" style="margin-top:8mm">
+      <div class="box stat"><b>91.9%</b><span>decision accuracy on a test set sealed before any code was written (37 claims)</span></div>
+      <div class="box stat"><b>1 vs 20</b><span>wrong approvals: ClaimLens vs the same LLM judging claims on its own</span></div>
+      <div class="box stat"><b>84%</b><span>of test claims decided with no human touch; the rest go to review with a reason</span></div>
+    </div>
+    <div class="cta">
+      <div><b>Live prototype</b><a href="{{DEMO_URL}}">{{DEMO_URL}}</a></div>
+      <div><b>Source code</b><a href="https://github.com/kirankishoreV-07/VALUE_HEALTH">github.com/kirankishoreV-07/VALUE_HEALTH</a></div>
+      <div><b>Demo video</b><a href="https://github.com/kirankishoreV-07/VALUE_HEALTH/blob/main/docs/media/ClaimLens-demo.mp4">…/VALUE_HEALTH/docs/media/ClaimLens-demo.mp4</a></div>
+    </div>
+  </div>
+  <div class="band">
+    <div class="who">
+      <div>
+        <div class="k">Submitted by</div>
+        <div style="font-size:17pt;font-weight:800;color:#fff;letter-spacing:-.02em">Kiran Kishore V</div>
+        <div style="font-size:10pt;margin-top:1mm">AI Developer · agentic AI, computer vision and cloud systems</div>
+        <div style="font-size:10pt">B.Tech student, Amrita Vishwa Vidyapeetham, Coimbatore</div>
+      </div>
+      <div class="r">
+        <div><span>GitHub</span><a href="https://github.com/kirankishoreV-07">github.com/kirankishoreV-07</a></div>
+        <div><span>Portfolio</span><a href="https://kiran-s-portfolio-theta.vercel.app/">kiran-s-portfolio-theta.vercel.app</a></div>
+        <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/v-kiran-kishore-370069317">linkedin.com/in/v-kiran-kishore-370069317</a></div>
+        <div><span>Event</span>ValueHealth AI/ML Intern Hiring Hackathon, Amrita campus</div>
+        <div><span>Date</span>December 2026</div>
+      </div>
+    </div>
+    <div style="margin-top:6mm;font-size:7.6pt;color:#94A3B8">Student hackathon prototype on synthetic data. Logos belong to their owners. This is not an official ValueHealth or Amrita publication or product.</div>
+  </div>
+</section>
+
+<!-- ======================================================== PAGE 2: PROBLEM, BUSINESS, POLICY -->
+<section class="page">
+  <div class="sec">
+    <h2><span class="n">1</span>The problem</h2>
+    <p>Finance teams still check expense bills by hand. The decision itself is quick; <em>the cost is in the messy claim</em>. GBTA puts the cost of processing one expense report at about <b>$58 and 20 minutes</b>, and <b>19%</b> of reports have errors or missing information, which costs another <b>$52 and 18 minutes</b> each. Duplicates and out-of-policy claims leak money, and AppZen reports that auditors cleared 10 out of 10 <i>correct</i> AI duplicate flags. In healthcare and pharma, where field staff travel daily and hospitality spend is regulated, every payment must also be <em>explainable</em> to an auditor.</p>
+    <p>Track A asks for a checker that answers <b>approve, reject or needs more info</b> for one claim, citing the policy rule. We set ourselves a stricter bar: every answer carries the rule number, a one-line reason, the next step for the employee, and the evidence read from the bill. Anything the system cannot verify goes to a person rather than being guessed.</p>
+  </div>
+  <div class="sec">
+    <h2><span class="n">2</span>Business model</h2>
+    <div class="grid2">
+      <div>
+        <h3 style="margin-top:0">Who buys it and why</h3>
+        <ul>
+          <li><b>Pharma and healthcare companies with field teams.</b> Medical reps claim travel, meals and hotels every day; hospitality and HCP-interaction spend must follow written rules and survive an audit.</li>
+          <li><b>Shared-services finance teams</b> processing thousands of claims a month across grades and cities.</li>
+          <li><b>Expense and HR platforms</b> that want a policy engine with evidence behind an API.</li>
+        </ul>
+        <h3>Value proposition</h3>
+        <p>Close the clear cases in seconds, send the uncertain ones to a person with the reason, and keep proof of every decision. It is the same principle ValueHealth applies to patient-support cases (automate the predictable, escalate the uncertain), applied to the finance back office.</p>
+      </div>
+      <div>
+        <h3 style="margin-top:0">Illustrative pricing</h3>
+        <table><tr><th>Plan</th><th>Price</th><th>Includes</th></tr>
+          <tr><td><b>Starter</b></td><td>Rs 6 / claim</td><td>API + review console, standard rules</td></tr>
+          <tr class="me"><td>Growth</td><td>Rs 35,000 / month</td><td>up to 10k claims, your policy as code, audit export</td></tr>
+          <tr><td><b>Enterprise</b></td><td>custom</td><td>on-prem LLM, SSO, ERP sync, SLA</td></tr></table>
+        <h3>Savings model (built into the prototype)</h3>
+        <p>Hours saved = claims × auto-close share × minutes per claim. With <b>3,000 claims/month</b>, 12 min each, Rs 600/hour and our measured <b>84%</b> auto-close rate, that is <b>504 reviewer hours</b>, about <b>Rs 3.0 lakh a month</b>, against a Rs 35k plan. Bills never leave the customer, because the LLM runs locally.</p>
+      </div>
+    </div>
+  </div>
+  <div class="sec">
+    <h2><span class="n">3</span>The policy: designed, versioned, executable</h2>
+    <p>ValueHealth does not publish an employee expense policy, so we wrote one for a fictional healthcare-analytics company, <b>Nimbus Care Analytics</b>, modelled on common Indian corporate practice (GST invoice rules, grade-based travel classes, city-tiered hotel caps). It is a numbered document (<span class="mono">policy/POLICY.md</span>) and the thresholds live in a versioned config file (<span class="mono">rules.yaml</span>), so finance can change a limit without touching code and every decision records the policy version in force.</p>
+    <table><tr><th>Family</th><th>What it checks</th><th>If it fails</th></tr>
+      <tr><td><b>R1 Document</b></td><td>bill complete (vendor, bill no, date, one total); submitted within 30 days; inside the trip dates; not a duplicate</td><td>needs more info / reject</td></tr>
+      <tr><td><b>R2 GST</b></td><td>bills of Rs 5,000 or more carry a valid GSTIN (state code + mod-36 checksum, computed)</td><td>needs more info</td></tr>
+      <tr><td><b>R3 Meals</b></td><td>daily meal cap by grade, summed across all of the employee's claims for that day; no alcohol</td><td>reject</td></tr>
+      <tr><td><b>R4 Local cab</b></td><td>only 21:00–05:59, or to/from an airport or railway station; start time must be shown</td><td>reject / needs more info</td></tr>
+      <tr><td><b>R5 Hotel</b></td><td>tariff above Rs 4,000/night needs a prior approval reference; hard cap by city tier</td><td>needs more info / reject</td></tr>
+      <tr><td><b>R6 Train</b></td><td>class allowed for the grade; 10-digit PNR shown</td><td>reject / needs more info</td></tr></table>
+    <p class="muted" style="font-size:8.4pt">Rules run in a fixed order and the first failing rule decides, so the same claim always gets the same answer and cites exactly one rule.</p>
+  </div>
+  <div class="foot"><span>ClaimLens · Kiran Kishore V</span><span>2</span></div>
+</section>
+
+<!-- ======================================================== PAGE 3: ARCHITECTURE -->
+<section class="page">
+  <h2><span class="n">4</span>Architecture</h2>
+  <p>One principle shaped every design decision: <b>the LLM reads, code decides, the database remembers.</b> The LLM does the one thing code can't do well, which is reading messy, OCR-damaged bills in many layouts. Code does what LLMs do badly: exact thresholds, arithmetic across many bills, the same answer every time. PostgreSQL enforces what must never be wrong.</p>
+  <img class="full" src="../assets/architecture.png" style="margin:3mm 0 4mm">
+  <div class="grid2">
+    <div>
+      <h3 style="margin-top:0">How one claim flows</h3>
+      <ul>
+        <li><b>Two independent readers.</b> The LLM (Ollama <span class="mono">qwen3:4b</span>, run locally) returns JSON constrained by a schema, with a quote from the bill for each field. A deterministic regex reader always runs too, as a cross-check, a fallback and our baseline.</li>
+        <li><b>Verify before trusting.</b> A value the LLM reports but the bill doesn't print is replaced by the grounded regex value or dropped, which leads to "needs more info", never a guess. Disagreements between the readers raise review flags.</li>
+        <li><b>Decide in one transaction.</b> Insert the claim and bill, check the duplicate constraint and the day's meal total in SQL, run the engine, then write the decision and audit record. Any failure rolls back everything.</li>
+        <li><b>Route.</b> No flags means the claim is decided automatically. Any flag sends it to the review queue, where the engine's proposal and the reason are shown to a person.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Key decisions and why</h3>
+      <table style="margin-top:0"><tr><th>Decision</th><th>Reason</th></tr>
+        <tr><td>LLM as reader, not judge</td><td>Judging alone, the same model approved 35 of 37 test claims (43% accuracy).</td></tr>
+        <tr><td>Evidence quote per field</td><td>Lets the code verify the model instead of trusting it.</td></tr>
+        <tr><td>Duplicate = UNIQUE index</td><td>A constraint can't be waved through by a busy reviewer.</td></tr>
+        <tr><td>Window function for the meal cap</td><td>The cap spans claims; SQL sums the day exactly.</td></tr>
+        <tr><td>Local LLM + response cache</td><td>Bills stay private; runs are free and repeatable.</td></tr>
+        <tr><td>Confidence from checks</td><td>A model's self-reported confidence is not calibrated; verified checks are.</td></tr></table>
+    </div>
+  </div>
+  <div class="foot"><span>ClaimLens · Kiran Kishore V</span><span>3</span></div>
+</section>
+
+<!-- ======================================================== PAGE 4: STACK + DATABASE -->
+<section class="page">
+  <div class="sec">
+    <h2><span class="n">5</span>Tech stack</h2>
+    <table><tr><th style="width:24%">Layer</th><th style="width:36%">Technology</th><th>Used for</th></tr>
+      <tr><td><b>Language &amp; tooling</b></td><td>Python 3.12, uv, ruff, pytest</td><td>reproducible installs from a lock file, lint, 90 tests</td></tr>
+      <tr><td><b>API &amp; UI</b></td><td>FastAPI, Pydantic 2, vanilla HTML/JS</td><td>typed endpoints with OpenAPI docs; reviewer console with no build step</td></tr>
+      <tr><td><b>LLM</b></td><td>Ollama + Qwen3 4B (local); Google Gemini (optional)</td><td>reading bills to a JSON schema with evidence quotes</td></tr>
+      <tr><td><b>Reading PDFs</b></td><td>pypdf</td><td>text layer of uploaded PDF bills</td></tr>
+      <tr><td><b>Database</b></td><td>PostgreSQL 17, psycopg 3 + pool</td><td>system of record (next section)</td></tr>
+      <tr><td><b>Data generation</b></td><td>seeded Python generator, reportlab</td><td>synthetic employees, 50k past bills, claims in 13 layouts with OCR noise, PDFs</td></tr>
+      <tr><td><b>Packaging</b></td><td>Docker, Docker Compose, Render blueprint</td><td>one-command run (<span class="mono">docker compose up</span>), hosted demo</td></tr>
+      <tr><td><b>Quality</b></td><td>GitHub Actions CI</td><td>ruff + all tests against a real Postgres on every push</td></tr>
+      <tr><td><b>Ops endpoints</b></td><td><span class="mono">/health</span>, <span class="mono">/version</span></td><td>liveness; commit SHA, policy, engine, model and prompt versions</td></tr></table>
+  </div>
+  <div class="sec">
+    <h2><span class="n">6</span>The database: which one, and where it is used</h2>
+    <p>We use <b>PostgreSQL 17</b> (Docker locally, managed Postgres in the hosted demo). It is not just storage: three of the policy checks are enforced or computed inside it.</p>
+    <table><tr><th style="width:22%">Table / feature</th><th style="width:43%">What it does</th><th>Where it matters</th></tr>
+      <tr><td><b>bills</b> (partitioned by month, 2025–27)</td><td><span class="mono">UNIQUE (vendor_norm, bill_no, expense_date, amount)</span>; insert with <span class="mono">ON CONFLICT DO NOTHING</span></td><td>R1.4 duplicate detection on every claim, over 50,014 history rows</td></tr>
+      <tr><td><b>Window function</b></td><td><span class="mono">SUM(amount) OVER (PARTITION BY employee_id, expense_date)</span></td><td>R3.1 daily meal cap across several claims</td></tr>
+      <tr><td><b>claims</b></td><td>claim form + the full extraction as JSONB</td><td>review console, re-processing, investigation</td></tr>
+      <tr><td><b>JSONB GIN index</b></td><td><span class="mono">jsonb_path_ops</span> on the bills' extraction</td><td>"every bill from this GSTIN" investigations</td></tr>
+      <tr><td><b>policy_rules</b></td><td>versioned rule text with a tsvector column + GIN, <span class="mono">websearch_to_tsquery</span></td><td>policy search in the UI; rule retrieval for the LLM-judge baseline</td></tr>
+      <tr><td><b>decisions + audit_log</b></td><td>written in the same transaction; reviewer overrides are new rows</td><td>no decision without its audit record; full history of who decided</td></tr>
+      <tr><td><b>employees</b></td><td>grade, home city</td><td>grade-based limits (meal cap, train class)</td></tr></table>
+    <h3>Indexes, proven with EXPLAIN ANALYZE (median of 7 runs)</h3>
+    <table><tr><th>Query</th><th>Index / structure</th><th>Before</th><th>After</th><th>Speed-up</th></tr>
+      <tr><td>Duplicate check (every claim)</td><td class="mono">bills_dedup_uq</td><td>0.109 ms</td><td>0.009 ms</td><td>12×</td></tr>
+      <tr><td>Daily meal cap (every meal claim)</td><td class="mono">bills_emp_date_idx</td><td>0.129 ms</td><td>0.019 ms</td><td>7×</td></tr>
+      <tr><td>Employee timeline (reviewer UI)</td><td class="mono">bills_emp_date_idx</td><td>0.597 ms</td><td>0.045 ms</td><td>13× (index-only)</td></tr>
+      <tr><td>Vendor investigation by GSTIN</td><td class="mono">bills_extraction_gin</td><td>3.601 ms</td><td>0.174 ms</td><td>21×</td></tr>
+      <tr><td>Monthly spend report</td><td>range partitions</td><td>2.166 ms</td><td>0.341 ms</td><td>6× (pruning)</td></tr></table>
+  </div>
+  <div class="foot"><span>ClaimLens · Kiran Kishore V</span><span>4</span></div>
+</section>
+
+<!-- ======================================================== PAGE 5: RESULTS -->
+<section class="page">
+  <div class="sec">
+    <h2><span class="n">7</span>Results</h2>
+    <p>No data was provided, so we generated it: a seeded generator writes realistic employees, 50,014 past bills and 124 claims in 13 bill layouts with three levels of OCR noise. A separate program re-derives every label from the policy to double-check them. The <b>test split was hashed in the first commit</b>, before any reading or decision code existed; 14 of its 37 claims use four layouts (one per category) never seen in development. We tuned only on the 87 dev claims, froze the system, and ran the test set <b>once</b>.</p>
+    <table><tr><th>System (sealed test, 37 claims)</th><th>Decision acc.</th><th>Decision + rule</th><th>False approvals</th><th>Auto-decided</th><th>Acc. when auto</th></tr>
+      <tr><td>Majority class ("always approve")</td><td>40.5%</td><td>10.8%</td><td>22</td><td>100%</td><td>40.5%</td></tr>
+      <tr><td>LLM-only judge (same model + retrieved policy)</td><td>43.2%</td><td>35.1%</td><td>20</td><td>100%</td><td>43.2%</td></tr>
+      <tr><td>Regex reader + the same policy engine</td><td>78.4%</td><td>78.4%</td><td>0</td><td>97%</td><td>77.8%</td></tr>
+      <tr class="me"><td>ClaimLens (LLM reader + verification + engine)</td><td>91.9%</td><td>91.9%</td><td>1</td><td>84%</td><td>90.3%</td></tr></table>
+    <div class="grid3">
+      <div class="box o"><b>On heavily damaged bills</b> (noise level 2), ClaimLens decided 6 of 6 correctly; the regex reader managed 3 of 6. This is what the LLM adds.</div>
+      <div class="box"><b>On unseen layouts</b> both scored 12 of 14. The LLM's flexibility cuts both ways, which is why verification exists.</div>
+      <div class="box"><b>On dev</b> (used for tuning, so optimistic): ClaimLens 100%, regex 89.7%, LLM judge 41.4%, majority 39.1%.</div>
+    </div>
+    <h3>Error analysis: the three test errors</h3>
+    <table><tr><th style="width:17%">Claim</th><th>What happened</th><th style="width:30%">Root cause</th></tr>
+      <tr><td class="mono">CLM-26-0023</td><td>OCR split "Airpo rt"; the LLM read "airport" correctly, but the keyword rule overruled it → wrong reject</td><td>verification too strict on an unseen noise pattern</td></tr>
+      <tr><td class="mono">CLM-26-0092</td><td>a ticket with no bill number: the train number was taken as the bill number → wrong approval (the only one)</td><td>grounding checked the value was printed, not what it was</td></tr>
+      <tr><td class="mono">CLM-26-0097</td><td>an unseen layout printed a subtotal and a total; the subtotal was taken</td><td>layout never seen in dev</td></tr></table>
+    <p class="muted" style="font-size:8.4pt">After the sealed run we added three review flags (readers disagree on airport; total or bill number found only by the LLM). Checked on dev, they would send all three cases to a person. We report the frozen score above, not a re-scored one.</p>
+  </div>
+  <div class="sec">
+    <h2><span class="n">8</span>Why this approach beats the alternatives</h2>
+    <table><tr><th style="width:21%">Approach</th><th>Strength</th><th>Weakness</th><th style="width:22%">Measured here</th></tr>
+      <tr><td><b>Manual review</b></td><td>judgement</td><td>$58 and 20 min per report; inconsistent; duplicates missed on busy days</td><td>(the status quo)</td></tr>
+      <tr><td><b>OCR + templates + rules</b></td><td>exact, explainable</td><td>breaks on new layouts and OCR noise</td><td>78.4%; 3/6 on noisy bills</td></tr>
+      <tr><td><b>LLM as the judge</b></td><td>reads anything</td><td>approves almost everything, inconsistent, no proof</td><td>43.2%; 20 wrong approvals</td></tr>
+      <tr class="me"><td>ClaimLens</td><td>LLM reading + code deciding + DB guarantees + a person for the uncertain</td><td>needs a policy written as rules (a one-time effort)</td><td>91.9%; 1 wrong approval</td></tr></table>
+    <p>The gain does not come from a bigger model: it is a 4B model on a laptop. It comes from the <b>division of labour</b>, and from refusing to let any part of the system guess.</p>
+  </div>
+  <div class="foot"><span>ClaimLens · Kiran Kishore V</span><span>5</span></div>
+</section>
+
+<!-- ======================================================== PAGE 6: PROTOTYPE, JOURNEY, NEXT -->
+<section class="page">
+  <div class="sec">
+    <h2><span class="n">9</span>The live prototype</h2>
+    <div class="grid2" style="grid-template-columns:1.15fr 1fr;align-items:start">
+      <img class="full" src="img/decide.jpg">
+      <div>
+        <p><b>Open it:</b> <a href="{{DEMO_URL}}">{{DEMO_URL}}</a><br><span class="muted" style="font-size:8.2pt">Free hosting: the first visit can take about a minute while the server wakes up.</span></p>
+        <ul>
+          <li><b>Overview</b>: the problem, the business model and a savings calculator.</li>
+          <li><b>Try a scenario</b>: 11 dev claims, one per rule; "Run all" checks each against its label. Run one twice to see the duplicate guard.</li>
+          <li><b>Decide a claim</b>: paste or upload any bill; see the decision, the evidence and every check.</li>
+          <li><b>Review queue</b>: confirm or override; each action is audited.</li>
+          <li><b>Results / Policy</b>: the evaluation and a searchable policy.</li>
+        </ul>
+        <p class="muted" style="font-size:8.2pt">The hosted demo has no GPU, so sample bills use the LLM readings saved from our evaluation run, and a new bill is read by the deterministic reader and sent to review. Locally, <span class="mono">docker compose up</span> with Ollama gives live reading.</p>
+      </div>
+    </div>
+  </div>
+  <div class="sec">
+    <h2><span class="n">10</span>What I felt, and how I got past it</h2>
+    <table><tr><th style="width:26%">Moment</th><th>What it felt like</th><th style="width:38%">What I did</th></tr>
+      <tr><td><b>Choosing a track</b></td><td>Tempted by the flashier tracks, unsure a "simple" checker could win</td><td>Researched the real pain point (rework, duplicates, audit) and chose the track where correctness can be proven</td></tr>
+      <tr><td><b>No data given</b></td><td>Worried that any score on my own data would look made up</td><td>Sealed the test split in the first commit; an independent label checker; unseen layouts in test only</td></tr>
+      <tr><td><b>Cloud LLM credits ran out mid-build</b></td><td>Panic: the core reader had stopped working</td><td>Switched to a local model behind a provider interface, plus a response cache, so runs became free and repeatable</td></tr>
+      <tr><td><b>OCR noise broke the reader</b></td><td>Every fix seemed to break something else</td><td>Fixed whole classes of errors (dates, split words, spaced times), never single bills, and re-ran all of dev each time</td></tr>
+      <tr><td><b>The LLM judge result</b></td><td>Surprised: it approved 35 of 37 claims</td><td>It confirmed the design: the LLM reads, code decides</td></tr>
+      <tr><td><b>Three test errors</b></td><td>Disappointed after 100% on dev</td><td>Reported the frozen score honestly, analysed each error and added review flags, without re-scoring</td></tr>
+</table>
+    <p style="font-size:8.6pt">I used AI coding assistants throughout and checked their work. <span class="mono">AI_USAGE.md</span> lists the mistakes they made that I caught, such as a “reproducible” dataset that was not reproducible, and approvals that carried the rejection’s next step.</p>
+  </div>
+  <div class="grid2">
+    <div class="sec">
+      <h2><span class="n">11</span>Limits and next steps</h2>
+      <ul>
+        <li>Synthetic data and our own layouts; real bills are more varied. Next: a pilot on anonymised real claims.</li>
+        <li>Image-only bills need OCR first. Next: add an OCR step before the readers.</li>
+        <li>37 test claims means wide confidence intervals; more labelled data is needed.</li>
+        <li>Next features: multi-bill trips, per-company rule editor, ERP export.</li>
+      </ul>
+    </div>
+    <div class="sec">
+      <h2><span class="n">12</span>Reproduce it</h2>
+      <p class="mono" style="background:#0F172A;color:#E2E8F0;padding:3mm;border-radius:2mm;line-height:1.7">git clone github.com/kirankishoreV-07/VALUE_HEALTH<br>docker compose up -d &amp;&amp; open localhost:8000<br>make evaluate   # rebuilds every table above</p>
+      <p style="font-size:8.4pt">Docs: <span class="mono">docs/architecture.md</span>, <span class="mono">evaluation.md</span>, <span class="mono">query_plans.md</span>, <span class="mono">DATA.md</span>, <span class="mono">AI_USAGE.md</span>.</p>
+    </div>
+  </div>
+  <div class="foot"><span>ClaimLens · Kiran Kishore V · github.com/kirankishoreV-07/VALUE_HEALTH</span><span>6</span></div>
+</section>
+</body></html>

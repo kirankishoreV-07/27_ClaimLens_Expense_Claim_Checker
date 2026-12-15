@@ -12,6 +12,10 @@ or sent to a person. The design follows one principle:
 
 ## Pipeline
 
+![ClaimLens architecture](assets/architecture.png)
+
+Source: [`assets/architecture.svg`](assets/architecture.svg).
+
 ```
  claim form (JSON)  +  bill (.txt, or .pdf -> pypdf text layer)
                          │
