@@ -1,0 +1,37 @@
+# Render Blueprint: one free web service (Docker) + one free PostgreSQL. Deploy: Render dashboard ->
+# New -> Blueprint -> pick this repo. The container runs `claimlens setup` (schema, policy, 50k history,
+# indexes) on start, then serves the API + console on $PORT.
+services:
+  - type: web
+    name: claimlens
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: claimlens-db
+          property: connectionString
+      # No GPU on the free plan: the committed cache answers the sample bills; any other bill falls back to
+      # the regex reader and is routed to human review. Point OLLAMA_URL at a reachable server (or set
+      # LLM_PROVIDER=gemini + GEMINI_API_KEY) for live LLM reading.
+      - key: LLM_PROVIDER
+        value: ollama
+      - key: OLLAMA_URL
+        value: http://127.0.0.1:11434
+      - key: OLLAMA_MODEL
+        value: qwen3:4b
+      - key: LLM_TIMEOUT_S
+        value: "5"
+      - key: LOG_LEVEL
+        value: INFO
+
+databases:
+  - name: claimlens-db
+    plan: free
+    region: singapore
+    databaseName: claimlens
+    user: claimlens
+    postgresMajorVersion: "17"

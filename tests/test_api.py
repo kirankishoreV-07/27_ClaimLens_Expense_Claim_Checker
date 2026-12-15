@@ -84,3 +84,12 @@ def test_unknown_claim_404_and_policy_search():
 def test_ui_served():
     r = client.get("/")
     assert r.status_code == 200 and "ClaimLens" in r.text
+
+
+@needs_db
+def test_demo_scenarios_and_metrics():
+    sc = client.get("/demo/scenarios").json()
+    assert len(sc) == 11 and all(s["claim_id"].startswith("CLM-26-") for s in sc)
+    m = client.get("/metrics").json()
+    assert m["test"]["claimlens"]["n"] == 37
+    assert "llm_live" in client.get("/version").json()

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import subprocess
 from functools import lru_cache
 from pathlib import Path
@@ -38,6 +39,8 @@ def git_sha() -> str:
     s = get_settings()
     if s.git_sha:
         return s.git_sha
+    if os.environ.get("RENDER_GIT_COMMIT"):  # set by Render at build/run time
+        return os.environ["RENDER_GIT_COMMIT"]
     try:
         return subprocess.check_output(
             ["git", "rev-parse", "HEAD"], cwd=ROOT, text=True, stderr=subprocess.DEVNULL

@@ -103,7 +103,23 @@ def version():
         "policy_version": load_policy(str(s.policy_path)).version,
         "model": provider.name if provider else "none (regex only)",
         "prompt_version": PROMPT_VERSION,
+        "llm_live": _llm_live(s),
     }
+
+
+def _llm_live(s) -> bool:
+    """False on the hosted demo (no GPU): sample bills use cached model readings; new bills use the regex
+    reader and go to human review (flag llm_unavailable)."""
+    if s.llm_provider == "gemini":
+        return bool(s.gemini_api_key)
+    if s.llm_provider != "ollama":
+        return False
+    try:
+        import httpx
+
+        return httpx.get(f"{s.ollama_url.rstrip('/')}/api/version", timeout=1.0).status_code == 200
+    except Exception:
+        return False
 
 
 # ------------------------------------------------------------------ claims
@@ -279,6 +295,63 @@ def samples(limit: int = Query(87, ge=1, le=200)):
     out = []
     for form, text in list(load_claim_inputs("dev"))[:limit]:
         out.append({"form": {k: v for k, v in form.items() if k != "bill_file"}, "bill_text": text})
+    return out
+
+
+# ------------------------------------------------------------------ demo (business walkthrough)
+DEMO_SCENARIOS = [  # dev-split claims (never test); "expected" is the dev label, shown so viewers can check
+    ("CLM-26-0006", "Team lunch within the daily cap", "meal", "approve", "R3.1"),
+    ("CLM-26-0053", "Dinner bill that includes alcohol", "meal", "reject", "R3.2"),
+    ("CLM-26-0018", "Second meal pushes the day over the cap", "meal", "reject", "R3.1"),
+    ("CLM-26-0063", "Late-night cab home after a client event", "cab", "approve", "R4.1"),
+    ("CLM-26-0106", "Daytime local cab", "cab", "reject", "R4.1"),
+    ("CLM-26-0022", "Hotel above Rs 4,000 with no approval", "hotel", "needs_more_info", "R5.1"),
+    ("CLM-26-0020", "Train ticket already reimbursed before", "train", "reject", "R1.4"),
+    ("CLM-26-0052", "Train class above the grade", "train", "reject", "R6.1"),
+    ("CLM-26-0036", "High-value bill with an invalid GSTIN", "hotel", "needs_more_info", "R2.1"),
+    ("CLM-26-0119", "Receipt printing two different totals", "cab", "needs_more_info", "R1.2"),
+    ("CLM-26-0003", "Bill submitted after 30 days", "cab", "reject", "R1.1"),
+]
+
+
+@app.get("/demo/scenarios", tags=["demo"], summary="Curated dev claims for the guided demo, with their dev labels")
+def demo_scenarios():
+    from claimlens.extraction.repository_free import load_claim_inputs
+
+    inputs = {f["claim_id"]: (f, t) for f, t in load_claim_inputs("dev")}
+    out = []
+    for cid, title, cat, dec, rule in DEMO_SCENARIOS:
+        form, text = inputs[cid]
+        out.append(
+            {
+                "claim_id": cid,
+                "title": title,
+                "category": cat,
+                "expected_decision": dec,
+                "expected_rule": rule,
+                "form": {k: v for k, v in form.items() if k != "bill_file"},
+                "bill_text": text,
+            }
+        )
+    return out
+
+
+@app.post("/demo/reset", tags=["demo"], summary="Remove all live demo claims (the 50k-bill history stays)")
+def demo_reset():
+    with db.connection() as conn:
+        n = conn.execute("SELECT count(*) AS n FROM claims").fetchone()["n"]
+        repo.reset_live(conn)
+    return {"removed_claims": n}
+
+
+@app.get("/metrics", tags=["meta"], summary="Committed evaluation results (dev and sealed test)")
+def metrics():
+    root = Path(get_settings().data_dir).parent / "predictions"
+    out = {}
+    for split in ("dev", "test"):
+        f = root / f"metrics_{split}.json"
+        if f.exists():
+            out[split] = json.loads(f.read_text(encoding="utf-8"))
     return out
 
 
