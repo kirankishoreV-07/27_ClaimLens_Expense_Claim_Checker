@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "All checks passed: bill shows vendor, date, number, total; no duplicates; within 30 days of 2026-11-14; within trip dates; claimed amount (480.7) <= bill total (480.7); E1 allows SL class; GSTIN provided for bill under Rs 5000",
+ "rule_id": "R6.1"
+}

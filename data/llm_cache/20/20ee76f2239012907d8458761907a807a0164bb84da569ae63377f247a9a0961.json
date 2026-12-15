@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "All policy checks passed: bill shows vendor, date, receipt number, and total; no duplicates; within 30 days of 2026-11-05 (submitted 2026-11-17); trip dates match; claimed amount (642) <= bill total (642); meal daily cap for E1 is 800 and 6",
+ "rule_id": "R3.1"
+}

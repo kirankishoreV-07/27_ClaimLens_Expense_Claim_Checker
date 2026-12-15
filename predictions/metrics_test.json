@@ -31,6 +31,22 @@
       "reject->reject": 9
     }
   },
+  "llm_judge": {
+    "n": 37,
+    "missing": 0,
+    "decision_accuracy": 0.43243243243243246,
+    "decision_rule_accuracy": 0.35135135135135137,
+    "false_approvals": 20,
+    "auto_rate": 1.0,
+    "auto_accuracy": 0.43243243243243246,
+    "confusion": {
+      "approve->approve": 15,
+      "needs_more_info->approve": 9,
+      "needs_more_info->reject": 1,
+      "reject->approve": 11,
+      "reject->reject": 1
+    }
+  },
   "claimlens": {
     "n": 37,
     "missing": 0,

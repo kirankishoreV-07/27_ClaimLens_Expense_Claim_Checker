@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "The cab bill meets all category rules for cab claims: valid operator, slip number, date within trip, submission within 30 days, no duplicates, claim <= total, and known pickup time (2:32 AM) for cab.",
+ "rule_id": "R4.1"
+}

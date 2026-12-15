@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "All policy checks passed: bill shows vendor, date, bill number, total; no duplicates; within 30 days of 2026-11-14; within trip dates 2026-11-13-17; claimed amount 627 <= bill total 627; meal cap for E3 is 800; bill has GSTIN for Rs 500+",
+ "rule_id": "R3.1"
+}

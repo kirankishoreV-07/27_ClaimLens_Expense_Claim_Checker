@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "All policy checks passed: bill shows vendor, date, number, total; no duplicates; within 30 days of 30-Oct-2026 (submitted 6-Nov-2026); within trip dates 30-Oct-2026 to 03-Nov-2026; claimed amount 4978.7 <= bill total 4978.7; E3 grade allows",
+ "rule_id": "R6.1"
+}

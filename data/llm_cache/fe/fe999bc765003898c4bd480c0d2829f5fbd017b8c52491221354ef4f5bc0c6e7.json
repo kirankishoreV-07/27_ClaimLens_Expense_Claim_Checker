@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "Hotel prior approval above Rs 4,000: The bill shows a room tariff of Rs 3,850 per night for 3 nights, totaling Rs 11,550 excluding taxes, which is below Rs 4,000 per night, so no prior approval is needed.",
+ "rule_id": "R5.1"
+}

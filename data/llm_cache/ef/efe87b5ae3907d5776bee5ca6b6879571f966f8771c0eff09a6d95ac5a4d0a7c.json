@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "The cab bill meets all category rules for cab claims with a known pickup time.",
+ "rule_id": "R4.1"
+}

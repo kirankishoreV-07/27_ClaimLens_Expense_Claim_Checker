@@ -31,7 +31,7 @@ CI re-checks this on every push.
 |---|---:|---:|---:|---:|---:|
 | B0 majority | 40.5% (15/37) | 10.8% | 22 | 100% | 40.5% |
 | B1 regex + engine | 78.4% (29/37) | 78.4% | 0 | 97% | 77.8% |
-| B2 LLM-only judge | <!-- JUDGE_TEST --> |
+| B2 LLM-only judge | 43.2% (16/37) | 35.1% | **20** | 100% | 43.2% |
 | **ClaimLens** | **91.9% (34/37)** | **91.9%** | **1** | 84% | 90.3% |
 
 With 37 claims, one claim is 2.7 points. ClaimLens beats the regex baseline by 5 claims and the majority
@@ -51,6 +51,12 @@ baseline by 19.
 - reject→reject 11, reject→approve **1**;
 - needs_more_info→needs_more_info 9, needs_more_info→reject 1.
 
+**What rules-as-code adds (B2 vs ClaimLens):** the *same* local model, given the retrieved rules and the
+employee's bills, decides only 43.2% correctly and approves 20 of the 22 claims it should not pay. It approved
+35 of 37 claims, rejected 2, and never answered "needs more info". With the full policy in its prompt,
+the small model collapses to "approve". Used only as a reader whose every value is checked, the same model reaches
+91.9% with one false approval. This is the core design result: **the LLM reads; code decides.**
+
 **What the LLM adds:** heavily OCR-damaged bills. At noise level 2, regex gets 3/6 and ClaimLens 6/6. Every
 regex error is a "needs more info" on a bill whose total or date it could not read. That is safe (no false
 approvals), but it is the rework the product exists to remove.
@@ -64,7 +70,7 @@ plus verification keep this to one false approval.
 |---|---:|---:|---:|---:|
 | B0 majority | 39.1% | 11.5% | 53 | 100% |
 | B1 regex + engine | 89.7% | 88.5% | 0 | 97% |
-| B2 LLM-only judge | <!-- JUDGE_DEV --> |
+| B2 LLM-only judge | 41.4% | 29.9% | 46 | 100% |
 | ClaimLens (frozen, `7d48cce`) | 100.0% | 100.0% | 0 | 91% |
 | ClaimLens (current, post-test review flags) | 100.0% | 100.0% | 0 | 75% |
 

@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "All checks passed: bill shows vendor, date, number, total; no duplicates; within 30 days (submitted 2026-11-05, bill date 2026-10-25); within trip dates; claimed amount (587.4) <= bill total (587.4); train class SL allowed for E1 grade; no ",
+ "rule_id": "R6.1"
+}

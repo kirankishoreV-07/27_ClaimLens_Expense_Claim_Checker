@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "All checks pass: bill shows vendor, date, number, total; no duplicates; within 30 days; within trip dates; claimed amount <= total; meal daily cap for E2 is 800 and 630 <= 800.",
+ "rule_id": "R3.1"
+}

@@ -1,0 +1,5 @@
+{
+ "decision": "reject",
+ "reason": "The amount claimed (1631.4) exceeds the bill total (1050.40)",
+ "rule_id": "R1.5"
+}

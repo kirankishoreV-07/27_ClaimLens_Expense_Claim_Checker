@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "The bill meets all policy rules: complete bill (R1.2), no duplicates (R1.4), within submission window (R1.1), within trip dates (R1.3), claim <= total (R1.5), meal daily caps not applicable (category is cab), and GSTIN not required for this",
+ "rule_id": "R6.1"
+}

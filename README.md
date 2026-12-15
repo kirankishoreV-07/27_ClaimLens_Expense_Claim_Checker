@@ -61,9 +61,10 @@ seen during development). Full tables, confusion matrices and error analysis: [`
 |---|---:|---:|---:|
 | Majority class (B0) | 40.5% (15/37) | 22 | 100% |
 | Regex reader + same policy engine (B1) | 78.4% (29/37) | 0 | 97% |
-| LLM-only judge with retrieved policy (B2) | <!-- JUDGE_README --> |
+| LLM-only judge with retrieved policy (B2) | 43.2% (16/37) | 20 | 100% |
 | **ClaimLens** | **91.9% (34/37)** | **1** | 84% |
 
+The same model that is a poor judge (B2) is a good reader once every value it reads is verified.
 At OCR noise level 2, ClaimLens scores 6/6 against the regex baseline's 3/6. All three test errors are
 explained in `docs/evaluation.md`. Each was a case where the two readers did not agree. A post-test
 change, validated on dev only, now sends exactly those cases to a reviewer. The submitted predictions are

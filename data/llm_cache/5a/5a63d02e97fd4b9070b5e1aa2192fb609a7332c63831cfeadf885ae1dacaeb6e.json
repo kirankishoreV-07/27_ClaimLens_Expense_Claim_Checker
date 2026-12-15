@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "Hotel prior approval above Rs 4,000: The claim form shows prior_approval_ref as null, but the hotel tariff per night (2,950) is below Rs 4,000, so no prior approval is needed.",
+ "rule_id": "R5.1"
+}

@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "All policy checks passed: bill shows vendor, date, number and total; no duplicates; within 30 days of 10-Nov-2026 (submitted 14-Nov-2026); within trip dates 09-Nov-2026 to 12-Nov-2026; claimed amount 903.00 <= bill total 903.00; meal daily ",
+ "rule_id": "R3.1"
+}

@@ -1,0 +1,5 @@
+{
+ "decision": "reject",
+ "reason": "Duplicate bill with same vendor, bill number, bill date and amount as already claimed bill",
+ "rule_id": "R1.4"
+}
