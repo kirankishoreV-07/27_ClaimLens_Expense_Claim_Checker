@@ -48,7 +48,7 @@
   .cta { margin-top: 9mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
   .cta div { border: 1.5px solid #FE602F; border-radius: 3mm; padding: 3.5mm 4mm; background: #FFF4F0; }
   .cta b { display: block; font-size: 8pt; letter-spacing: .1em; text-transform: uppercase; color: #D9481C; margin-bottom: 1mm; }
-  .cta a { font-family: "JetBrains Mono", monospace; font-size: 8pt; color: #0F172A; word-break: break-all; }
+  .cta a { font-family: "JetBrains Mono", monospace; font-size: 8pt; color: #0F172A; overflow-wrap: anywhere; }
   .lens { width: 26mm; height: 26mm; margin-bottom: 7mm; }
   .pill { display: inline-block; font-size: 7.6pt; font-weight: 700; padding: .6mm 2.4mm; border-radius: 10mm; background: #FFF4F0; color: #D9481C; margin: 0 1mm 1mm 0; }
 </style></head>
@@ -69,9 +69,9 @@
       <div class="box stat"><b>84%</b><span>of test claims decided with no human touch; the rest go to review with a reason</span></div>
     </div>
     <div class="cta">
-      <div><b>Live prototype</b><a href="{{DEMO_URL}}">{{DEMO_URL}}</a></div>
-      <div><b>Source code</b><a href="https://github.com/kirankishoreV-07/VALUE_HEALTH">github.com/kirankishoreV-07/VALUE_HEALTH</a></div>
-      <div><b>Demo video</b><a href="https://github.com/kirankishoreV-07/VALUE_HEALTH/blob/main/docs/media/ClaimLens-demo.mp4">…/VALUE_HEALTH/docs/media/ClaimLens-demo.mp4</a></div>
+      <div><b>Live prototype</b><a href="{{DEMO_URL}}">https://<wbr>{{DEMO_URL_HOST}}</a></div>
+      <div><b>Source code</b><a href="https://github.com/kirankishoreV-07/27_ClaimLens_Expense_Claim_Checker">github.com/kirankishoreV-07/<br>27_ClaimLens_Expense_<wbr>Claim_Checker</a></div>
+      <div><b>Demo video</b><a href="https://github.com/kirankishoreV-07/27_ClaimLens_Expense_Claim_Checker/blob/main/docs/media/ClaimLens-demo.mp4">…/docs/media/<wbr>ClaimLens-demo.mp4</a></div>
     </div>
   </div>
   <div class="band">
@@ -248,7 +248,7 @@
     <div class="grid2" style="grid-template-columns:1.15fr 1fr;align-items:start">
       <img class="full" src="img/decide.jpg">
       <div>
-        <p><b>Open it:</b> <a href="{{DEMO_URL}}">{{DEMO_URL}}</a><br><span class="muted" style="font-size:8.2pt">Free hosting: the first visit can take about a minute while the server wakes up.</span></p>
+        <p><b>Open it:</b> <a href="{{DEMO_URL}}">https://<wbr>{{DEMO_URL_HOST}}</a><br><span class="muted" style="font-size:8.2pt">Free hosting: the first visit can take about a minute while the server wakes up.</span></p>
         <ul>
           <li><b>Overview</b>: the problem, the business model and a savings calculator.</li>
           <li><b>Try a scenario</b>: 11 dev claims, one per rule; "Run all" checks each against its label. Run one twice to see the duplicate guard.</li>
@@ -284,10 +284,10 @@
     </div>
     <div class="sec">
       <h2><span class="n">12</span>Reproduce it</h2>
-      <p class="mono" style="background:#0F172A;color:#E2E8F0;padding:3mm;border-radius:2mm;line-height:1.7">git clone github.com/kirankishoreV-07/VALUE_HEALTH<br>docker compose up -d &amp;&amp; open localhost:8000<br>make evaluate   # rebuilds every table above</p>
+      <p class="mono" style="background:#0F172A;color:#E2E8F0;padding:3mm;border-radius:2mm;line-height:1.7">git clone github.com/kirankishoreV-07/27_ClaimLens_Expense_Claim_Checker<br>docker compose up -d &amp;&amp; open localhost:8000<br>make evaluate   # rebuilds every table above</p>
       <p style="font-size:8.4pt">Docs: <span class="mono">docs/architecture.md</span>, <span class="mono">evaluation.md</span>, <span class="mono">query_plans.md</span>, <span class="mono">DATA.md</span>, <span class="mono">AI_USAGE.md</span>.</p>
     </div>
   </div>
-  <div class="foot"><span>ClaimLens · Team 27 · Kiran Kishore V · github.com/kirankishoreV-07/VALUE_HEALTH</span><span>6</span></div>
+  <div class="foot"><span>ClaimLens · Team 27 · Kiran Kishore V · github.com/kirankishoreV-07/27_ClaimLens_Expense_Claim_Checker</span><span>6</span></div>
 </section>
 </body></html>

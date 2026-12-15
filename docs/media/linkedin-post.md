@@ -21,8 +21,8 @@ Our cloud LLM credits ran out mid-build, OCR noise broke every parser, and the t
 **Let AI read, let rules decide, let a human approve.**
 
 🎥 The video shows the real console (timing shortened).
-💻 Code: https://github.com/kirankishoreV-07/VALUE_HEALTH
+💻 Code: https://github.com/kirankishoreV-07/27_ClaimLens_Expense_Claim_Checker
 🌐 Live demo: https://claimlens-j64n.onrender.com
-📄 Report (PDF): https://github.com/kirankishoreV-07/VALUE_HEALTH/blob/main/docs/ClaimLens-Project-Report.pdf
+📄 Report (PDF): https://github.com/kirankishoreV-07/27_ClaimLens_Expense_Claim_Checker/blob/main/docs/ClaimLens-Project-Report.pdf
 
 #ValueHealth #Hackathon #AI #LLM #PostgreSQL #FinTech #HealthTech #AmritaUniversity
