@@ -45,6 +45,10 @@ REVIEW_FLAGS = {
     "bill_date_disagreement",
     "category_disagreement",
     "conflict_seen_by_one_reader",
+    # added after the sealed test run (docs/evaluation.md, "post-test changes"); validated on dev only
+    "airport_readers_disagree",
+    "total_only_llm",
+    "bill_no_only_llm",
 }
 
 
@@ -193,6 +197,10 @@ def verify(llm: BillFields, quotes: dict[str, str], rx: BillFields, text: str, s
         else:
             f.total = None
             flags.append("total_ungrounded")
+    if f.total is not None and rx.total is None:
+        flags.append("total_only_llm")  # e.g. a torn bill where the LLM took the subtotal as the total
+    if f.bill_no and rx.bill_no is None:
+        flags.append("bill_no_only_llm")  # e.g. a train number read as a bill number
     if f.total is not None and rx.total is not None and f.total != rx.total:
         flags.append("total_disagreement")
 

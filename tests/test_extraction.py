@@ -227,3 +227,13 @@ def test_llm_airport_claim_on_a_road_name_is_rejected(fake):
     bill = BILL.replace("Veg Thali", "Lower Parel Station Rd --> Powai\nVeg Thali")
     fake({**GOOD, "category": "cab", "airport_or_station": True})
     assert extract_bill(bill, mode="llm").fields.airport_or_station is False
+
+
+def test_value_found_by_only_one_reader_routes_to_review(fake):
+    """Post-test lesson (docs/evaluation.md): a printed value can still be the wrong field."""
+    from claimlens.extraction.verify import REVIEW_FLAGS
+
+    torn = BILL.replace("GRAND TOTAL                      Rs. 294.00", "~~ bill torn below this line ~~")
+    fake({**GOOD, "total": 280, "total_quote": "Sub Total Rs. 280.00"})  # LLM takes the subtotal
+    e = extract_bill(torn, mode="llm")
+    assert "total_only_llm" in e.flags and "total_only_llm" in REVIEW_FLAGS

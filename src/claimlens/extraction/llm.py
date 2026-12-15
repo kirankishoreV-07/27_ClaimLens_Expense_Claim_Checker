@@ -117,7 +117,7 @@ class OllamaProvider:
             "stream": False,
             "think": False,
             "format": schema,
-            "options": {"temperature": 0, "seed": 7, "num_ctx": 4096},
+            "options": {"temperature": 0, "seed": 7, "num_ctx": 4096, "num_predict": 600},
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
         }
         try:

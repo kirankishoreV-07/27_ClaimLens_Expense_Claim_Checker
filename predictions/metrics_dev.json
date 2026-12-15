@@ -35,7 +35,7 @@
     "decision_accuracy": 1.0,
     "decision_rule_accuracy": 1.0,
     "false_approvals": 0,
-    "auto_rate": 0.9080459770114943,
+    "auto_rate": 0.7471264367816092,
     "auto_accuracy": 1.0,
     "confusion": {
       "approve->approve": 34,

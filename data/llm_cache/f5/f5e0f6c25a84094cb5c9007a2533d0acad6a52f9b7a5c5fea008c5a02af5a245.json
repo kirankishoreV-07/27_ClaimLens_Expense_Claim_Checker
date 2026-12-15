@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "All checks passed: bill shows vendor, date, number, total; no duplicates; within 30 days; within trip dates; claimed amount <= bill total; train class allowed for E3 grade; no GSTIN check needed as bill < Rs 5000",
+ "rule_id": "R6.1"
+}

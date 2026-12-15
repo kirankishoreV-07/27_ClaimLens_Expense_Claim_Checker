@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "The hotel bill shows a total of Rs 20,650.00 for two nights, which is below the Rs 9,000 hard cap (R5.2) and has a prior approval reference (PA-2026-2672) for the tariff above Rs 4,000 per night (R5.1).",
+ "rule_id": "R5.1"
+}

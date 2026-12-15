@@ -24,13 +24,13 @@ JUDGE_VERSION = "judge-v1"
 JUDGE_SYSTEM = """You are a finance reviewer. Decide ONE expense claim using ONLY the policy rules given.
 Apply the checks strictly in the policy's order of checks; the FIRST failing check decides the claim and is
 the rule you cite. If every check passes, approve and cite the category rule (meal R3.1, cab R4.1, hotel R5.1,
-train R6.1). Decisions: approve | reject | needs_more_info. Return JSON only."""
+train R6.1). Decisions: approve | reject | needs_more_info. Give a one-sentence reason. Return JSON only."""
 JUDGE_SCHEMA = {
     "type": "object",
     "properties": {
         "decision": {"type": "string", "enum": ["approve", "reject", "needs_more_info"]},
         "rule_id": {"type": "string"},
-        "reason": {"type": "string"},
+        "reason": {"type": "string", "maxLength": 240},
     },
     "required": ["decision", "rule_id", "reason"],
 }

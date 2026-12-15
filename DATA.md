@@ -53,7 +53,7 @@ Label distribution:
 
 - **Stratified by scenario**, test fraction ⅓ (`datagen/split.py`), so every rule appears in both splits.
 - **Unseen layouts:** the last layout of each category (`test_kot_slip`, `test_meter_slip`, `test_ledger`,
-  `test_sms`) appears **only in test**. 17 of 37 test claims use them. The test set therefore measures whether
+  `test_sms`) appears **only in test**. 14 of 37 test claims use them. The test set therefore measures whether
   extraction generalises to formats nobody tuned on, not memorised templates.
 - **Sealed before any product code.** The test labels and truth were committed with their SHA-256
   (`SEAL.json`) in commit `0891eb2`, before any extraction or decision code existed.

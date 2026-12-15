@@ -18,7 +18,7 @@ uv sync                      # Python 3.12, pinned by uv.lock
 docker compose up -d db      # Postgres 17 on localhost:5433
 uv run claimlens setup       # schema, policy rules, employees, 50k history (COPY), indexes, VACUUM ANALYZE
 uv run claimlens serve       # http://127.0.0.1:8000
-uv run pytest -q             # 74 tests (DB tests are skipped if Postgres is not reachable)
+uv run pytest -q             # 89 tests (DB tests are skipped if Postgres is not reachable)
 ```
 
 ## Choosing the LLM

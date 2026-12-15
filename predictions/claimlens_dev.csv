@@ -1,10 +1,10 @@
 claim_id,decision,rule,route,reason
 CLM-26-0001,approve,R5.1,auto,"Room tariff Rs 2,150.00/night within the Rs 4,000 limit. All policy checks passed (R5.1)."
 CLM-26-0003,reject,R1.1,auto,Submitted 55 days after the bill date; the limit is 30 days (R1.1).
-CLM-26-0004,needs_more_info,R1.2,auto,Bill is incomplete: bill date not clearly shown (R1.2).
-CLM-26-0005,needs_more_info,R2.1,auto,"Bill total Rs 7,392.00 is Rs 5,000 or more and the vendor GSTIN is missing (R2.1)."
+CLM-26-0004,needs_more_info,R1.2,human_review,Bill is incomplete: bill date not clearly shown (R1.2).
+CLM-26-0005,needs_more_info,R2.1,human_review,"Bill total Rs 7,392.00 is Rs 5,000 or more and the vendor GSTIN is missing (R2.1)."
 CLM-26-0006,approve,R3.1,auto,Meal of Rs 614.00; day total Rs 614.00 within the E2 cap. All policy checks passed (R3.1).
-CLM-26-0007,reject,R4.1,auto,"Local cab started at 20:42, outside 21:00-05:59, and is not an airport or railway station trip (R4.1)."
+CLM-26-0007,reject,R4.1,human_review,"Local cab started at 20:42, outside 21:00-05:59, and is not an airport or railway station trip (R4.1)."
 CLM-26-0009,reject,R6.1,auto,Class 1A is above the E2 entitlement (SL/3E/3A/2A/CC) (R6.1).
 CLM-26-0010,needs_more_info,R1.2,auto,Bill is incomplete: bill number not clearly shown (R1.2).
 CLM-26-0011,approve,R6.1,auto,Class 3A within E3 entitlement; PNR shown. All policy checks passed (R6.1).
@@ -19,7 +19,7 @@ CLM-26-0021,reject,R1.1,auto,Submitted 64 days after the bill date; the limit is
 CLM-26-0022,needs_more_info,R5.1,auto,"Room tariff Rs 6,400.00 per night is above Rs 4,000.00 and the claim has no prior approval reference (R5.1)."
 CLM-26-0025,reject,R1.3,auto,Bill date 2026-10-13 is outside the trip dates 2026-10-15 to 2026-10-17 (R1.3).
 CLM-26-0027,approve,R5.1,auto,"Room tariff Rs 8,550.00/night with prior approval PA-2026-2099. All policy checks passed (R5.1)."
-CLM-26-0029,approve,R4.1,auto,"Ride started 00:45, within 21:00-05:59. All policy checks passed (R4.1)."
+CLM-26-0029,approve,R4.1,human_review,"Ride started 00:45, within 21:00-05:59. All policy checks passed (R4.1)."
 CLM-26-0030,needs_more_info,R2.1,human_review,"Bill total Rs 9,576.00 is Rs 5,000 or more and the vendor GSTIN is invalid (32IZNCB0503X2ZL fails the checksum) (R2.1)."
 CLM-26-0031,approve,R5.1,auto,"Room tariff Rs 2,250.00/night within the Rs 4,000 limit. All policy checks passed (R5.1)."
 CLM-26-0032,approve,R3.1,auto,Meal of Rs 923.00; day total Rs 923.00 within the M1 cap. All policy checks passed (R3.1).
@@ -34,7 +34,7 @@ CLM-26-0046,reject,R1.4,auto,"Duplicate of a past reimbursed bill (EMP-1300): sa
 CLM-26-0047,approve,R4.1,auto,Airport/railway station trip. All policy checks passed (R4.1).
 CLM-26-0049,approve,R3.1,auto,Meal of Rs 299.00; day total Rs 299.00 within the M2 cap. All policy checks passed (R3.1).
 CLM-26-0050,needs_more_info,R1.2,human_review,Bill is incomplete: total not clearly shown (R1.2).
-CLM-26-0051,reject,R1.5,auto,Amount claimed Rs 782.00 exceeds the bill total Rs 246.00 (R1.5).
+CLM-26-0051,reject,R1.5,human_review,Amount claimed Rs 782.00 exceeds the bill total Rs 246.00 (R1.5).
 CLM-26-0052,reject,R6.1,auto,Class 1A is above the E3 entitlement (SL/3E/3A/2A/CC) (R6.1).
 CLM-26-0053,reject,R3.2,auto,"Bill includes alcohol (Whisky), which is not reimbursable (R3.2)."
 CLM-26-0054,needs_more_info,R4.2,auto,"Cab bill shows no pickup time and is not an airport/railway trip, so R4.1 cannot be checked (R4.2)."
@@ -47,11 +47,11 @@ CLM-26-0067,approve,R4.1,auto,Airport/railway station trip. All policy checks pa
 CLM-26-0068,reject,R3.1,auto,"Meal spend on 2026-11-10 would be Rs 1,200.00, above the E1 daily cap of Rs 800.00 (R3.1)."
 CLM-26-0070,reject,R1.3,auto,Bill date 2026-10-01 is outside the trip dates 2026-10-03 to 2026-10-05 (R1.3).
 CLM-26-0071,approve,R4.1,auto,"Ride started 00:09, within 21:00-05:59. All policy checks passed (R4.1)."
-CLM-26-0072,approve,R4.1,auto,"Ride started 21:54, within 21:00-05:59. All policy checks passed (R4.1)."
-CLM-26-0073,approve,R3.1,auto,Meal of Rs 627.00; day total Rs 627.00 within the E3 cap. All policy checks passed (R3.1).
+CLM-26-0072,approve,R4.1,human_review,"Ride started 21:54, within 21:00-05:59. All policy checks passed (R4.1)."
+CLM-26-0073,approve,R3.1,human_review,Meal of Rs 627.00; day total Rs 627.00 within the E3 cap. All policy checks passed (R3.1).
 CLM-26-0075,reject,R6.1,auto,Class EC is above the E1 entitlement (SL/3E/3A/2A/CC) (R6.1).
 CLM-26-0077,reject,R1.4,auto,"Duplicate of a past reimbursed bill (EMP-1336): same vendor, bill no INV/26/544720, date 2026-11-13 and amount Rs 13,216.00 (R1.4)."
-CLM-26-0078,reject,R1.1,auto,Submitted 57 days after the bill date; the limit is 30 days (R1.1).
+CLM-26-0078,reject,R1.1,human_review,Submitted 57 days after the bill date; the limit is 30 days (R1.1).
 CLM-26-0080,needs_more_info,R2.1,auto,"Bill total Rs 7,952.00 is Rs 5,000 or more and the vendor GSTIN is missing (R2.1)."
 CLM-26-0081,approve,R3.1,auto,Meal of Rs 348.00; day total Rs 723.00 within the E1 cap. All policy checks passed (R3.1).
 CLM-26-0083,reject,R3.2,auto,"Bill includes alcohol (Rum), which is not reimbursable (R3.2)."
@@ -62,16 +62,16 @@ CLM-26-0087,reject,R1.3,auto,Bill date 2026-10-31 is outside the trip dates 2026
 CLM-26-0088,reject,R3.1,auto,"Meal spend on 2026-11-10 would be Rs 903.00, above the E2 daily cap of Rs 800.00 (R3.1)."
 CLM-26-0093,reject,R3.2,auto,"Bill includes alcohol (Whisky 60ml), which is not reimbursable (R3.2)."
 CLM-26-0096,approve,R5.1,human_review,"Room tariff Rs 6,800.00/night with prior approval PA-2026-2816. All policy checks passed (R5.1)."
-CLM-26-0098,reject,R4.1,auto,"Local cab started at 10:42, outside 21:00-05:59, and is not an airport or railway station trip (R4.1)."
+CLM-26-0098,reject,R4.1,human_review,"Local cab started at 10:42, outside 21:00-05:59, and is not an airport or railway station trip (R4.1)."
 CLM-26-0099,needs_more_info,R1.2,auto,Bill is incomplete: bill number not clearly shown (R1.2).
 CLM-26-0100,approve,R3.1,auto,Meal of Rs 665.00; day total Rs 665.00 within the E2 cap. All policy checks passed (R3.1).
 CLM-26-0101,approve,R6.1,auto,Class EC within M2 entitlement; PNR shown. All policy checks passed (R6.1).
 CLM-26-0102,approve,R3.1,auto,Meal of Rs 439.00; day total Rs 439.00 within the E2 cap. All policy checks passed (R3.1).
-CLM-26-0103,needs_more_info,R4.2,auto,"Cab bill shows no pickup time and is not an airport/railway trip, so R4.1 cannot be checked (R4.2)."
+CLM-26-0103,needs_more_info,R4.2,human_review,"Cab bill shows no pickup time and is not an airport/railway trip, so R4.1 cannot be checked (R4.2)."
 CLM-26-0104,needs_more_info,R5.1,auto,"Room tariff Rs 5,200.00 per night is above Rs 4,000.00 and the claim has no prior approval reference (R5.1)."
-CLM-26-0105,approve,R4.1,auto,Airport/railway station trip. All policy checks passed (R4.1).
+CLM-26-0105,approve,R4.1,human_review,Airport/railway station trip. All policy checks passed (R4.1).
 CLM-26-0106,reject,R4.1,auto,"Local cab started at 11:31, outside 21:00-05:59, and is not an airport or railway station trip (R4.1)."
-CLM-26-0108,needs_more_info,R4.2,auto,"Cab bill shows no pickup time and is not an airport/railway trip, so R4.1 cannot be checked (R4.2)."
+CLM-26-0108,needs_more_info,R4.2,human_review,"Cab bill shows no pickup time and is not an airport/railway trip, so R4.1 cannot be checked (R4.2)."
 CLM-26-0109,needs_more_info,R6.2,auto,Train ticket does not show a 10-digit PNR (R6.2).
 CLM-26-0110,reject,R5.2,human_review,"Room tariff Rs 9,900.00 per night is above the hard cap of Rs 9,000.00 (R5.2)."
 CLM-26-0111,approve,R3.1,auto,Meal of Rs 721.00; day total Rs 721.00 within the E2 cap. All policy checks passed (R3.1).
@@ -79,9 +79,9 @@ CLM-26-0112,reject,R3.1,auto,"Meal spend on 2026-11-07 would be Rs 935.00, above
 CLM-26-0113,approve,R6.1,auto,Class SL within E3 entitlement; PNR shown. All policy checks passed (R6.1).
 CLM-26-0114,approve,R6.1,auto,Class 3E within E1 entitlement; PNR shown. All policy checks passed (R6.1).
 CLM-26-0115,approve,R6.1,auto,Class 3E within E1 entitlement; PNR shown. All policy checks passed (R6.1).
-CLM-26-0116,reject,R4.1,auto,"Local cab started at 13:13, outside 21:00-05:59, and is not an airport or railway station trip (R4.1)."
+CLM-26-0116,reject,R4.1,human_review,"Local cab started at 13:13, outside 21:00-05:59, and is not an airport or railway station trip (R4.1)."
 CLM-26-0117,approve,R3.1,auto,Meal of Rs 252.00; day total Rs 976.00 within the M1 cap. All policy checks passed (R3.1).
-CLM-26-0118,reject,R1.5,auto,Amount claimed Rs 630.00 exceeds the bill total Rs 293.00 (R1.5).
+CLM-26-0118,reject,R1.5,human_review,Amount claimed Rs 630.00 exceeds the bill total Rs 293.00 (R1.5).
 CLM-26-0119,needs_more_info,R1.2,auto,Bill is incomplete: a single total (two different totals printed) not clearly shown (R1.2).
 CLM-26-0120,needs_more_info,R1.2,human_review,Bill is incomplete: a single total (two different totals printed) not clearly shown (R1.2).
 CLM-26-0122,reject,R1.5,auto,"Amount claimed Rs 1,631.40 exceeds the bill total Rs 1,050.40 (R1.5)."

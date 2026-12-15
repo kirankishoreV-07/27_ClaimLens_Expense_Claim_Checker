@@ -40,7 +40,17 @@ The engine took `next_action` from the cited rule. On an *approval* under R3.1, 
 **Fix:** approvals return "Reimburse the amount claimed."; failing rules keep their own action. A test now
 pins both (`test_next_action_on_approve_is_reimburse_and_on_fail_is_the_rules`).
 
+### 4. It over-trusted a rule it had tuned on dev, which cost a test claim
+During dev error analysis the agent made the keyword check the final word on "airport / railway station",
+because it fixed 8 dev mistakes where the LLM called "Station Rd" a station. On the sealed test, OCR split
+"Airpo rt", and the rule overruled a *correct* LLM answer (CLM-26-0023).
+**Caught by:** the single test run's error analysis.
+**Fix:** reader disagreement now routes to a human, instead of either reader silently winning. Validated on
+dev only. The test score reported is still the frozen system's.
+
 ### Also caught
+- **A wrong count in its own docs:** it wrote "17 of 37 test claims are in unseen layouts". Counting the
+  sealed labels gives 14. Corrected in README/DATA.md; the earlier commit message keeps the wrong number.
 - **Unrealistic data:** cab trips between cities (Mumbai → Hyderabad) and hotels in the employee's home
   city. Caught by reading bills by eye.
 - **A real brand name** ("Kingfisher-style Lager") in synthetic data. Renamed.

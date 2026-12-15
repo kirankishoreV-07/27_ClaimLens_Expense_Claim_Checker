@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "The bill meets R1.2 complete bill with vendor name, bill date, bill number, and total amount; no duplicates; within 30 days of 2026-11-10; within trip dates; claimed amount (519) <= bill total (519); meal category limit for E3 is 800; GSTIN",
+ "rule_id": "R3.1"
+}
