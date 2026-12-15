@@ -390,6 +390,7 @@ async function runScenario(i, show) {
 let lastResult = null;
 $("#runall").onclick = async () => {
   $("#runall").disabled = true; let ok = 0;
+  await post("/demo/reset", {}).catch(() => null); // a shared demo: earlier runs would otherwise be duplicates (R1.4)
   for (let i = 0; i < scenarios.length; i++) { $("#scen-sum").textContent = `running ${i + 1}/${scenarios.length}…`; if (await runScenario(i, false)) ok++; }
   $("#scen-sum").innerHTML = `<b>${ok}/${scenarios.length}</b> match the expected decision and rule.`; $("#runall").disabled = false;
 };
