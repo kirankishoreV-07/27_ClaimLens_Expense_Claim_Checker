@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-09",
+ "bill_date_quote": "09 October 2026",
+ "bill_no": "CRN346935",
+ "bill_no_quote": "Trip ID CRN346935",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "36ZJQPG4927R2ZM",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "10:34",
+ "start_time_quote": "started 10:34",
+ "total": 630,
+ "total_quote": "TOTAL FARE                         630/-",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "Trip on 09 October 2026, started 10:34\nTrip ID CRN346935\nGachibowli DLF  -->  Rajiv Gandhi Intl Airpo rt"
+}

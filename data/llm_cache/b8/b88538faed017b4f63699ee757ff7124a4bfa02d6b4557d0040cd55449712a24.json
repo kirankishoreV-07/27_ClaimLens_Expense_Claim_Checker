@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-29",
+ "bill_date_quote": "Dt Nov 29, 2026",
+ "bill_no": "B87995",
+ "bill_no_quote": "Receipt No : B87995",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "07ZKCTM6185Q3ZG",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "16:38",
+ "start_time_quote": "Dt Nov 29, 2026 @ 4:38 PM",
+ "total": 463.0,
+ "total_quote": "- 1 x Chicken Biryani .... 257\n(GSTIN 07ZKCTM6185Q3ZG)\n-------------------- --------------------\nSub Tota l                         463.00",
+ "travel_class": null,
+ "vendor": "Monsoon Kitchen",
+ "vendor_quote": "Outlet : Monsoon Kitchen"
+}

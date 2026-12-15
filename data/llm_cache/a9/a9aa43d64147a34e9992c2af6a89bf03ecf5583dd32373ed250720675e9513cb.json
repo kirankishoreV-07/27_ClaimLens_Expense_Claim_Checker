@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-10",
+ "bill_date_quote": "10/10/2026",
+ "bill_no": "CRN214863",
+ "bill_no_quote": "CRN214863",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "27IYGFJ0913W2Z4",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "13:41",
+ "start_time_quote": "13:41",
+ "total": 420.0,
+ "total_quote": "Trip to tal                        420.00",
+ "travel_class": null,
+ "vendor": "QuickGo Taxi Services",
+ "vendor_quote": "QuickGo Taxi Services"
+}

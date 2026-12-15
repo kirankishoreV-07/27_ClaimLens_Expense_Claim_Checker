@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "The cab bill meets all category rules for cab claims: R4.1 requires a known pickup time for cab bills, which is provided as 8:42 PM on 20/11/2026. The bill shows the vendor name (MetroCabs), bill date (2026-11-20), bill number (CRN157518), and total amount (\u20b9280.00). The submission window is within 30 days (submitted on 2026-11-29), the bill date falls within the trip dates (2026-11-20), the claimed amount (\u20b9280.00) matches the bill total, and the GSTIN is provided for a bill under Rs 5,000. No duplicate bills exist for this trip.",
+ "rule_id": "R4.1"
+}

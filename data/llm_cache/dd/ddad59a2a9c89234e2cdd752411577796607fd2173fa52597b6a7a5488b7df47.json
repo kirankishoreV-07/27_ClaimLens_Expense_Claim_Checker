@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "All checks passed: R1.2 complete bill (vendor name, bill date, bill number, total amount visible), R1.4 no duplicate (no prior bills), R1.1 submission window (submitted on 2026-11-18, bill date 08.11.26 within 30 days), R1.3 within trip (bill date 08.11.26 between trip dates 2026-11-07 to 2026-11-08), R1.5 claim <= total (1049.0 <= 1049.0), category limit for meal (M1: 1500) met, GSTIN on bill (29KOMHO9847E1ZE is 15 characters with correct check character).",
+ "rule_id": "R3.1"
+}

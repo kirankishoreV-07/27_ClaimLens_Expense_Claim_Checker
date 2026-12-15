@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-19",
+ "bill_date_quote": "Arrival: 2026-10-19",
+ "bill_no": "HTL-816657",
+ "bill_no_quote": "Folio No: HTL-816657",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "36IRPCC4618T2ZJ",
+ "nights": 1,
+ "pnr": null,
+ "room_tariff_per_night": 9900.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 11682.0,
+ "total_quote": "Grend Total                          11,682.00",
+ "travel_class": null,
+ "vendor": "The Teakwood Suites",
+ "vendor_quote": "THE TEAKW OOD SUITES"
+}

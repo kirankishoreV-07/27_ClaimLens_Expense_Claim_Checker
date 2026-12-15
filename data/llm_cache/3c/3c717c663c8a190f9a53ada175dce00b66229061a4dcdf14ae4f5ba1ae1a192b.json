@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-07",
+ "bill_date_quote": "Involce Date Nov 07, 2026",
+ "bill_no": "HTL-817230",
+ "bill_no_quote": "Invoice No HTL-817230",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "33XJJCG9006Z1ZH",
+ "nights": 1,
+ "pnr": null,
+ "room_tariff_per_night": 8450.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 9971.0,
+ "total_quote": "Net Payable                       Rs. 9,971.00",
+ "travel_class": null,
+ "vendor": "Grand Banyan Inn",
+ "vendor_quote": "Grand Banyan Inn - TAX INVOICE"
+}

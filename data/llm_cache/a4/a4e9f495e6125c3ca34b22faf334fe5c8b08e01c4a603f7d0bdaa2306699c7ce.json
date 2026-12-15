@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-20",
+ "bill_date_quote": "Arrival: 20-Nov-2026",
+ "bill_no": "HTL-339904",
+ "bill_no_quote": "Folio No: HTL-339904",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "32JTXCK7975M3Z1",
+ "nights": 1,
+ "pnr": null,
+ "room_tariff_per_night": 3250.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 3640.0,
+ "total_quote": "Total                                  3640.00",
+ "travel_class": null,
+ "vendor": "SILVER OAK",
+ "vendor_quote": "HOTEL SILVER OAK"
+}

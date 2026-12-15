@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-02",
+ "bill_date_quote": "DOJ:02 November 2026",
+ "bill_no": "12951",
+ "bill_no_quote": "TRN:12951",
+ "category": "train",
+ "conflicting_totals": false,
+ "gstin": "07IDQCR0592C2ZV",
+ "nights": null,
+ "pnr": "1204666324",
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 5193.7,
+ "total_quote": "Total Fare                       5193.70",
+ "travel_class": "1A",
+ "vendor": "RailConnect e-Ticketing Services",
+ "vendor_quote": "Issuer: RailConnect e-Ticketing Services"
+}

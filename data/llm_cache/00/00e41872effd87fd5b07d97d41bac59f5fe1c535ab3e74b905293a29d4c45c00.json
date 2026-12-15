@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-06",
+ "bill_date_quote": "06.10.26",
+ "bill_no": "INV/26/614985",
+ "bill_no_quote": "Bill No INV/26/614985",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "29KXKPR4840M1ZE",
+ "nights": 2,
+ "pnr": null,
+ "room_tariff_per_night": 8750.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 20650.0,
+ "total_quote": "Grand Total                           206 50.00",
+ "travel_class": null,
+ "vendor": "Silver Oak",
+ "vendor_quote": "Hotel  Silver Oak"
+}

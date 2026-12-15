@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-28",
+ "bill_date_quote": "28 November 2026",
+ "bill_no": "B795156",
+ "bill_no_quote": "B795156",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 468.0,
+ "total_quote": "Rs.468.00",
+ "travel_class": null,
+ "vendor": "Saffron Leaf Kitchen",
+ "vendor_quote": "Saffron Leaf Kitchen"
+}

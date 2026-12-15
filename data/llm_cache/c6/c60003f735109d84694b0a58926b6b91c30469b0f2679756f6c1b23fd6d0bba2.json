@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-21",
+ "bill_date_quote": "DOJ:Oct 21, 2026",
+ "bill_no": "TRN:12163",
+ "bill_no_quote": "TRN:12163",
+ "category": "train",
+ "conflicting_totals": false,
+ "gstin": "07IDQCR0592C2ZV",
+ "nights": null,
+ "pnr": "6571742025",
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 624.4,
+ "total_quote": "Amount Paid                      Rs.624.40",
+ "travel_class": "SL",
+ "vendor": "RailConnect e-Ticketing Services",
+ "vendor_quote": "Issuer: RailConnect e-Ticketing Services, GSTIN 07IDQCR0592C2ZV"
+}

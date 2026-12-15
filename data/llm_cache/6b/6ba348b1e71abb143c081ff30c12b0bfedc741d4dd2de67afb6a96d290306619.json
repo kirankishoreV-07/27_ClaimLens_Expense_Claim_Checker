@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-05",
+ "bill_date_quote": "Dt 2026-11-05",
+ "bill_no": "TKN720962",
+ "bill_no_quote": "Receipt No : TKN720962",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "27UFXPJ2591K2Z3",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "16:22",
+ "start_time_quote": "Dt 2026-11-05 @ 4:22 PM",
+ "total": 642.0,
+ "total_quote": "Am0unt Payable                    642.O0",
+ "travel_class": null,
+ "vendor": "Green Bowl Cafe",
+ "vendor_quote": "Outlet : Green Bowl Cafe"
+}

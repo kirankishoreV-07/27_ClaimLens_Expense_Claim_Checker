@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-12",
+ "bill_date_quote": "2026-10-12",
+ "bill_no": "RID-353500",
+ "bill_no_quote": "RID-353500",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "29HJIPO3436C2Z0",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "21:56",
+ "start_time_quote": "9:56 PM",
+ "total": 325.0,
+ "total_quote": "325.00",
+ "travel_class": null,
+ "vendor": "QuickGo Taxi Services",
+ "vendor_quote": "QuickGo Taxi Services"
+}

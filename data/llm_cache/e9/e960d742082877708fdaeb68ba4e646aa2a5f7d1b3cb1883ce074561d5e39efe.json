@@ -1,0 +1,23 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [
+  "House Red Wine (glass)"
+ ],
+ "bill_date": "2026-11-10",
+ "bill_date_quote": "Dt 10-Nov-2026",
+ "bill_no": "INV-61140",
+ "bill_no_quote": "Receipt No : INV-61140",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "19ZUCFU5715P1ZQ",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "20:17",
+ "start_time_quote": "Dt 10-Nov-2026 @ 8:17 PM",
+ "total": 519.0,
+ "total_quote": "NET AMOUNT                    Rs. 519.00",
+ "travel_class": null,
+ "vendor": "Green Bowl Cafe",
+ "vendor_quote": "Outlet : Green Bowl Cafe"
+}

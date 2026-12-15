@@ -1,0 +1,38 @@
+claim_id,decision,rule,route,reason
+CLM-26-0002,approve,R6.1,auto,Class 2A within E3 entitlement; PNR shown. All policy checks passed (R6.1).
+CLM-26-0008,needs_more_info,R5.1,human_review,"Room tariff Rs 6,328.00 per night is above Rs 4,000.00 and the claim has no prior approval reference (R5.1)."
+CLM-26-0014,approve,R3.1,auto,Meal of Rs 272.00; day total Rs 272.00 within the E1 cap. All policy checks passed (R3.1).
+CLM-26-0017,needs_more_info,R1.2,auto,"Bill is incomplete: vendor, total not clearly shown (R1.2)."
+CLM-26-0023,reject,R4.1,auto,"Local cab started at 10:34, outside 21:00-05:59, and is not an airport or railway station trip (R4.1)."
+CLM-26-0024,needs_more_info,R1.2,auto,Bill is incomplete: total not clearly shown (R1.2).
+CLM-26-0026,needs_more_info,R1.2,auto,"Bill is incomplete: bill number, total not clearly shown (R1.2)."
+CLM-26-0028,approve,R6.1,auto,Class 1A within M1 entitlement; PNR shown. All policy checks passed (R6.1).
+CLM-26-0034,reject,R3.1,auto,"Meal spend on 2026-11-07 would be Rs 9,971.00, above the E2 daily cap of Rs 800.00 (R3.1)."
+CLM-26-0035,needs_more_info,R2.1,auto,"Bill total Rs 10,752.00 is Rs 5,000 or more and the vendor GSTIN is invalid (19HKYHE1426L3Z8 fails the checksum) (R2.1)."
+CLM-26-0037,reject,R1.3,auto,Bill date 2026-11-30 is outside the trip dates 2026-12-05 to 2026-12-07 (R1.3).
+CLM-26-0038,needs_more_info,R1.2,auto,Bill is incomplete: a single total (two different totals printed) not clearly shown (R1.2).
+CLM-26-0040,approve,R3.1,auto,Meal of Rs 231.00; day total Rs 231.00 within the E1 cap. All policy checks passed (R3.1).
+CLM-26-0041,reject,R3.1,auto,"Meal spend on 2026-11-28 would be Rs 958.00 (Rs 490.00 already claimed that day), above the E2 daily cap of Rs 800.00 (R3.1)."
+CLM-26-0048,approve,R3.1,auto,Meal of Rs 226.00; day total Rs 379.00 within the E2 cap. All policy checks passed (R3.1).
+CLM-26-0055,reject,R4.1,auto,"Local cab started at 10:07, outside 21:00-05:59, and is not an airport or railway station trip (R4.1)."
+CLM-26-0056,reject,R3.2,auto,"Bill includes alcohol (Wine), which is not reimbursable (R3.2)."
+CLM-26-0058,approve,R5.1,auto,"Room tariff Rs 8,750.00/night with prior approval PA-2026-2672. All policy checks passed (R5.1)."
+CLM-26-0059,approve,R5.1,auto,"Room tariff Rs 8,950.00/night with prior approval PA-2026-6248. All policy checks passed (R5.1)."
+CLM-26-0061,approve,R5.1,auto,"Room tariff Rs 1,800.00/night within the Rs 4,000 limit. All policy checks passed (R5.1)."
+CLM-26-0062,reject,R6.1,auto,Class EC is above the E3 entitlement (SL/3E/3A/2A/CC) (R6.1).
+CLM-26-0064,needs_more_info,R2.1,auto,"Bill total Rs 7,840.00 is Rs 5,000 or more and the vendor GSTIN is missing (R2.1)."
+CLM-26-0069,needs_more_info,R1.2,auto,Bill is incomplete: total not clearly shown (R1.2).
+CLM-26-0074,needs_more_info,R6.2,auto,Train ticket does not show a 10-digit PNR (R6.2).
+CLM-26-0076,reject,R4.1,auto,"Local cab started at 12:16, outside 21:00-05:59, and is not an airport or railway station trip (R4.1)."
+CLM-26-0079,approve,R4.1,auto,Airport/railway station trip. All policy checks passed (R4.1).
+CLM-26-0082,reject,R3.1,auto,"Meal spend on 2026-10-16 would be Rs 1,318.00, above the E2 daily cap of Rs 800.00 (R3.1)."
+CLM-26-0089,approve,R4.1,auto,"Ride started 04:06, within 21:00-05:59. All policy checks passed (R4.1)."
+CLM-26-0090,needs_more_info,R1.2,auto,Bill is incomplete: total not clearly shown (R1.2).
+CLM-26-0091,reject,R1.4,auto,"Duplicate of a past reimbursed bill (EMP-1197): same vendor, bill no INV-902871, date 2026-10-02 and amount Rs 400.00 (R1.4)."
+CLM-26-0092,needs_more_info,R1.2,auto,Bill is incomplete: bill number not clearly shown (R1.2).
+CLM-26-0094,reject,R1.5,auto,Amount claimed Rs 688.00 exceeds the bill total Rs 334.00 (R1.5).
+CLM-26-0095,approve,R6.1,auto,Class 3E within E2 entitlement; PNR shown. All policy checks passed (R6.1).
+CLM-26-0097,needs_more_info,R1.2,auto,Bill is incomplete: total not clearly shown (R1.2).
+CLM-26-0107,needs_more_info,R4.2,auto,"Cab bill shows no pickup time and is not an airport/railway trip, so R4.1 cannot be checked (R4.2)."
+CLM-26-0121,needs_more_info,R1.2,auto,"Bill is incomplete: bill date, total not clearly shown (R1.2)."
+CLM-26-0124,needs_more_info,R1.2,auto,Bill is incomplete: total not clearly shown (R1.2).

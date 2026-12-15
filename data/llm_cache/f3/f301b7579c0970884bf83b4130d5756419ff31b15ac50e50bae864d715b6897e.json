@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "All checks passed: R1.2 complete bill (vendor name, bill date, bill number, total amount visible), R1.4 no duplicate (no prior claims), R1.1 submission window (submitted on 2026-12-15 within 30 days of bill date 2026-10-12), R1.3 within trip (bill date 2026-10-12 within trip dates 2026-10-12-13), R1.5 claim <= total (1757.4 <= 1757.4), R3.2 category limits (train class 2A allowed for E2), R6.1 train class allowed",
+ "rule_id": "R6.1"
+}

@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-30",
+ "bill_date_quote": "Dt 30 November 2026",
+ "bill_no": "B350116",
+ "bill_no_quote": "Receipt No : B350116",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": "19LHWTI4984Z1ZX",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "19:39",
+ "start_time_quote": "Dt 30 November 2026 @ 7:39 PM",
+ "total": 477,
+ "total_quote": "NET AMOUNT                         477/-",
+ "travel_class": null,
+ "vendor": "Udupi Grand Tiffins",
+ "vendor_quote": "Outlet : Udupi Grand Tiffins"
+}

@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-07",
+ "bill_date_quote": "2026-10-07",
+ "bill_no": "TKN55170",
+ "bill_no_quote": "Bill#TKN55170",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "18:14",
+ "start_time_quote": "18.14 hrs",
+ "total": 231.0,
+ "total_quote": "Amount Payable                    231.00",
+ "travel_class": null,
+ "vendor": "Saffron Leaf Kitchen",
+ "vendor_quote": "Saffron Leaf Kitchen | Bill#TKN55170"
+}

@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "All checks passed: R1.2 complete bill (vendor name, bill date, bill number, total amount), R1.4 no duplicate bills (no prior claims), R1.1 submission window (submitted on 2026-11-23 within 30 days of bill date 2026-11-20), R1.3 within trip (bill date 2026-11-20 within trip dates 2026-11-18 to 2026-11-20), R1.5 claim <= total (1359.7 <= 1359.70), R3.2 category limits (E3 allows train classes including 3A), R6.1 train class allowed (E3 allows 3A), R2.1 GSTIN on high-value bills (bill total 1359.70 < 5000, so no check needed)",
+ "rule_id": "R6.1"
+}

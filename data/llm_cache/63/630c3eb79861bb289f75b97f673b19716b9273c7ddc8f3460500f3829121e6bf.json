@@ -1,0 +1,5 @@
+{
+ "decision": "approve",
+ "reason": "The cab bill meets all policy rules: R1.2 complete bill (vendor name, date, bill number, total), R1.4 no duplicates, R1.1 within 30 days (submitted on 2026-12-14, bill date 2026-10-20), R1.3 within trip dates (2026-10-20), R1.5 claim (618.0) <= total (618.0), R4.1 cab with known pickup time (IGI Airport T3 3:27 PM), and R2.1 GSTIN not required as bill < Rs 5,000.",
+ "rule_id": "R4.1"
+}

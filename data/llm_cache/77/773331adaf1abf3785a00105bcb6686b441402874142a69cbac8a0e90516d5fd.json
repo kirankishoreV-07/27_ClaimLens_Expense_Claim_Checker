@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-11-25",
+ "bill_date_quote": "Datc: 25/11/2026",
+ "bill_no": "CRN759949",
+ "bill_no_quote": "Ride ID: CRN759949",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "04:06",
+ "start_time_quote": "Pickup : Bandra West  (4:06 AM)",
+ "total": 265.0,
+ "total_quote": "Trip total                        265.00",
+ "travel_class": null,
+ "vendor": "MetroCabs",
+ "vendor_quote": "MetroCabs"
+}

@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-29",
+ "bill_date_quote": "Arrive l: 29-Oct-2026",
+ "bill_no": null,
+ "bill_no_quote": null,
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "32HMHHO0020U2Z6",
+ "nights": 2,
+ "pnr": null,
+ "room_tariff_per_night": 2650.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 5936.0,
+ "total_quote": "Nef Payable                       Rs. 5,936.00",
+ "travel_class": null,
+ "vendor": "SILVER OAK",
+ "vendor_quote": "HOTEL SILVER OAK"
+}

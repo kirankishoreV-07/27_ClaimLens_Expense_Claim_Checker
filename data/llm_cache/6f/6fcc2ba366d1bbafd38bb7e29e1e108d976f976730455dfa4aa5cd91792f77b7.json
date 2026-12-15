@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-18",
+ "bill_date_quote": "18 October 2026",
+ "bill_no": "INV-881844",
+ "bill_no_quote": "INV-881844",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 272.0,
+ "total_quote": "Rs.272.00",
+ "travel_class": null,
+ "vendor": "Tandoor Tales",
+ "vendor_quote": "Tandoor Tales"
+}

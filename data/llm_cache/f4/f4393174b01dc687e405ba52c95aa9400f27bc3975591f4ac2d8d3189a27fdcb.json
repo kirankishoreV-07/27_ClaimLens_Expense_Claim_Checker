@@ -1,0 +1,5 @@
+{
+ "decision": "reject",
+ "reason": "Hotel room tariff above Rs 4,000 per night excluding taxes needs prior approval reference, but prior_approval_ref is null",
+ "rule_id": "R5.1"
+}

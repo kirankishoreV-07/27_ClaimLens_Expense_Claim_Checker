@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-11-25",
+ "bill_date_quote": "Date: Nov 25, 2026",
+ "bill_no": "TRP579385",
+ "bill_no_quote": "Ride ID: TRP579385",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "10:07",
+ "start_time_quote": "Pickup : Andheri East MIDC  (10:07)",
+ "total": 370.0,
+ "total_quote": "Amount charged                Rs. 370.00",
+ "travel_class": null,
+ "vendor": "CityHop Rides",
+ "vendor_quote": "CityHop Rides"
+}

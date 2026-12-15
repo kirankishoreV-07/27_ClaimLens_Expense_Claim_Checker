@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-10",
+ "bill_date_quote": "DT:10.10.26",
+ "bill_no": "TRP622533",
+ "bill_no_quote": "CRN/Slip: TRP622533",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "18:03",
+ "start_time_quote": "START:6:03 PM",
+ "total": 679,
+ "total_quote": "Amount charged                      679/-",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "Operator: ZipRide Mobility Pvt Ltd"
+}

@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-26",
+ "bill_date_quote": "26.10.26",
+ "bill_no": "HTL-450819",
+ "bill_no_quote": "Bill No HTL-450819",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "19HKYHE1426L3Z8",
+ "nights": 3,
+ "pnr": null,
+ "room_tariff_per_night": 3200.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 10752.0,
+ "total_quote": "Grand Total                       INR 10752.00",
+ "travel_class": null,
+ "vendor": "The Teakwood Suites",
+ "vendor_quote": "Guest Ledger :: The Teakwood Suites"
+}

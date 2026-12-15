@@ -1,0 +1,51 @@
+{
+  "majority": {
+    "n": 37,
+    "missing": 0,
+    "decision_accuracy": 0.40540540540540543,
+    "decision_rule_accuracy": 0.10810810810810811,
+    "false_approvals": 22,
+    "auto_rate": 1.0,
+    "auto_accuracy": 0.40540540540540543,
+    "confusion": {
+      "approve->approve": 15,
+      "needs_more_info->approve": 10,
+      "reject->approve": 12
+    }
+  },
+  "regex": {
+    "n": 37,
+    "missing": 0,
+    "decision_accuracy": 0.7837837837837838,
+    "decision_rule_accuracy": 0.7837837837837838,
+    "false_approvals": 0,
+    "auto_rate": 0.972972972972973,
+    "auto_accuracy": 0.7777777777777778,
+    "confusion": {
+      "approve->approve": 11,
+      "approve->needs_more_info": 3,
+      "approve->reject": 1,
+      "needs_more_info->needs_more_info": 9,
+      "needs_more_info->reject": 1,
+      "reject->needs_more_info": 3,
+      "reject->reject": 9
+    }
+  },
+  "claimlens": {
+    "n": 37,
+    "missing": 0,
+    "decision_accuracy": 0.918918918918919,
+    "decision_rule_accuracy": 0.918918918918919,
+    "false_approvals": 1,
+    "auto_rate": 0.8378378378378378,
+    "auto_accuracy": 0.9032258064516129,
+    "confusion": {
+      "approve->approve": 14,
+      "approve->reject": 1,
+      "needs_more_info->needs_more_info": 9,
+      "needs_more_info->reject": 1,
+      "reject->approve": 1,
+      "reject->reject": 11
+    }
+  }
+}

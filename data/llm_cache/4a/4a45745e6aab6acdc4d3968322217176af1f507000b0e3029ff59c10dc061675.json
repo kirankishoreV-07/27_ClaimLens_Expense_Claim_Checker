@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-16",
+ "bill_date_quote": "16 October 2026",
+ "bill_no": "TKN406659",
+ "bill_no_quote": "TKN406659",
+ "category": "meal",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 1318.0,
+ "total_quote": "1,318.00",
+ "travel_class": null,
+ "vendor": "Little Idli Co.",
+ "vendor_quote": "Little Idli Co."
+}

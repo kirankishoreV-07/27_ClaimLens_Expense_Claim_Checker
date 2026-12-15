@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-10-25",
+ "bill_date_quote": "DT:2026-10-25",
+ "bill_no": "RID-381691",
+ "bill_no_quote": "CRN/Slip: RID-381691",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": null,
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "02:32",
+ "start_time_quote": "START:2:32 AM",
+ "total": 334.0,
+ "total_quote": "Amount charged                INR 334.00",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "Operator: ZipRide Mobility Pvt Ltd"
+}

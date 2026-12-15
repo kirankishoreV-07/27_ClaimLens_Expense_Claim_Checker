@@ -1,0 +1,21 @@
+{
+ "airport_or_station": true,
+ "alcohol_items": [],
+ "bill_date": "2026-10-04",
+ "bill_date_quote": "DT:04 October 2026",
+ "bill_no": "TRP558958",
+ "bill_no_quote": "CRN/Slip: TRP558958",
+ "category": "cab",
+ "conflicting_totals": false,
+ "gstin": "32IIFHN0256C1Z4",
+ "nights": null,
+ "pnr": null,
+ "room_tariff_per_night": null,
+ "start_time": "12:16",
+ "start_time_quote": "START:12:16",
+ "total": 316.0,
+ "total_quote": "Total                         INR 316.00",
+ "travel_class": null,
+ "vendor": "ZipRide Mobility Pvt Ltd",
+ "vendor_quote": "Operator: ZipRide Mobility Pvt Ltd"
+}

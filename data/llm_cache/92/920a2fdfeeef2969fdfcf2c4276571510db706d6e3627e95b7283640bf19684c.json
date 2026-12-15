@@ -1,0 +1,21 @@
+{
+ "airport_or_station": false,
+ "alcohol_items": [],
+ "bill_date": "2026-12-01",
+ "bill_date_quote": "Inv0ice Date 01.12.26",
+ "bill_no": "HTL-94156",
+ "bill_no_quote": "Invoice No HTL-94156",
+ "category": "hotel",
+ "conflicting_totals": false,
+ "gstin": "29MJFPW4724R2ZU",
+ "nights": 1,
+ "pnr": null,
+ "room_tariff_per_night": 3750.0,
+ "start_time": null,
+ "start_time_quote": null,
+ "total": 4200.0,
+ "total_quote": "Totel Amount                          \u20b94,200.00",
+ "travel_class": null,
+ "vendor": "Hotel Lotus Residency",
+ "vendor_quote": "Hotel Lotus Residency - TAX INVOICE"
+}
